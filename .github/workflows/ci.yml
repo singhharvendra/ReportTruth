@@ -1,0 +1,41 @@
+# Builds and tests on every push and pull request. Read-only: it never publishes anything.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: "10.0.x"
+      - name: Test
+        working-directory: tool
+        run: dotnet test ReportTruth.slnx -c Release
+
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build the action image
+        run: docker build -t reporttruth:ci tool
+      - name: Smoke test (no network)
+        run: |
+          out=$(echo '{"title":"App crashes","body":"It crashes when I click save in the editor."}' \
+            | docker run --rm -i --network none reporttruth:ci triage --format json)
+          echo "$out"
+          echo "$out" | grep -q '"verdict": "needs-info"'

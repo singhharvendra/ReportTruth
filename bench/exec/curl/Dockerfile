@@ -10,7 +10,7 @@
 # test suite and local test servers; no third-party PoC code is executed.
 # trixie (GCC 14): the bookworm GCC 12 ASan runtime hangs at startup when
 # vm.mmap_rnd_bits=32, which the Docker Desktop WSL2 kernel uses.
-FROM debian:trixie-slim
+FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         ca-certificates git build-essential autoconf automake libtool \

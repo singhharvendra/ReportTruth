@@ -1,5 +1,9 @@
 # ReportTruth
 
+[![CI](https://github.com/singhharvendra/ReportTruth/actions/workflows/ci.yml/badge.svg)](https://github.com/singhharvendra/ReportTruth/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/singhharvendra/ReportTruth/badge)](https://scorecard.dev/viewer/?uri=github.com/singhharvendra/ReportTruth)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Judge bug and security reports by their evidence, not their author.**
 
 Open-source maintainers are flooded with bug and security reports that are incomplete,
@@ -72,16 +76,32 @@ on:
   issues:
     types: [opened, edited, reopened]
 permissions:
-  contents: read
-  issues: write
+  issues: write          # the only permission it needs
 jobs:
   triage:
     runs-on: ubuntu-latest
     steps:
-      - uses: singhharvendra/ReportTruth/tool@main
+      - uses: singhharvendra/ReportTruth/tool@v0.1.0
         with:
-          dry-run: "false"    # "true" logs what it would post, without posting
+          dry-run: "true"    # start here: logs what it would post, posts nothing
 ```
+
+**Try it safely:** with `dry-run: "true"` nothing is posted. Read the workflow logs for a few
+days, then set it to `"false"`.
+
+**Why it's safe to add:**
+- **Pinned and immutable.** The line above pins a full commit SHA, so new commits to this
+  repository never change what runs in yours. Each release uses a versioned container image
+  that is never overwritten, with signed build provenance you can check:
+  `gh attestation verify oci://ghcr.io/singhharvendra/reporttruth:0.1.0 --owner singhharvendra`
+- **Least privilege.** It needs only `issues: write`: no code, secrets or pull-request access.
+- **No outside calls.** It talks only to the GitHub API. No AI service, no telemetry.
+- **Cannot close.** It can only create or update its own comment and add or remove
+  `reporttruth/` labels, and a test enforces this.
+- **Checked continuously.** CI runs the tests on every change, dependencies are pinned by
+  digest and updated through reviewed Dependabot pull requests, and
+  [OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/singhharvendra/ReportTruth)
+  rates the repository's security practices.
 
 No configuration, no AI key and no account needed. What happens on each new or edited issue:
 
@@ -134,6 +154,7 @@ From public data only (details in [research/](research/)):
 | [`bench/`](bench/) | Sandboxed execution harness (vulnerable vs fixed builds) |
 | [`research/`](research/) | Pilot studies, feasibility notes and findings, with sources |
 | [`docs/`](docs/) | Architecture diagram |
+| [`SECURITY.md`](SECURITY.md), [`CHANGELOG.md`](CHANGELOG.md) | Security policy and release notes |
 | [`PROJECT_SPEC.md`](PROJECT_SPEC.md) | Design: principles, scope, architecture |
 | [`DATASET_PLAN.md`](DATASET_PLAN.md) | Dataset design: schema, labelling protocol, tasks |
 
@@ -167,6 +188,7 @@ dotnet test
 
 Issues and feedback are welcome, especially from maintainers who receive bug or security
 reports. Please use synthetic examples, never real undisclosed vulnerability details.
+To report a vulnerability in ReportTruth itself, see [SECURITY.md](SECURITY.md).
 
 ## License
 

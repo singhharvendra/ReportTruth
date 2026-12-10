@@ -18,7 +18,7 @@ jobs:
   triage:
     runs-on: ubuntu-latest
     steps:
-      - uses: singhharvendra/ReportTruth/tool@main
+      - uses: singhharvendra/ReportTruth/tool@v0.1.0
         with:
           dry-run: "false"          # "true" = only log what it would post
           # require-repro-link: "true"

@@ -1,0 +1,15 @@
+# Keeps pinned dependencies current. Every update arrives as a pull request a person reviews.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker
+    directories: [/tool, /bench/exec/curl]
+    schedule:
+      interval: weekly
+  - package-ecosystem: nuget
+    directory: /tool
+    schedule:
+      interval: weekly

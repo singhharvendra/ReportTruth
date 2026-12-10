@@ -10,7 +10,7 @@ branding:
 
 inputs:
   github-token:
-    description: Token used to comment and label. The job needs `permissions: issues: write`.
+    description: "Token used to comment and label. The job needs `permissions: issues: write`."
     default: ${{ github.token }}
   label-prefix:
     description: Prefix for the labels this action manages. Other labels are never touched.
@@ -33,5 +33,7 @@ outputs:
 
 runs:
   using: docker
-  image: Dockerfile
+  # Prebuilt, versioned image with signed build provenance (see .github/workflows/release.yml).
+  # Building from source instead: change this to "Dockerfile".
+  image: docker://ghcr.io/singhharvendra/reporttruth:0.1.0
   args: ["action"]
