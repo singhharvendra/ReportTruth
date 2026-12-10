@@ -7,7 +7,7 @@ COPY Directory.Build.props ./
 COPY src/ ./src/
 RUN dotnet publish src/ReportTruth.Cli -c Release -o /app --nologo -p:UseAppHost=false
 
-FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:521b9fe16b7ddb58d74c6b8c2a9a5cce1c1b75cfa9a76a51086a88362a10f4d8
+FROM mcr.microsoft.com/dotnet/runtime:11.0@sha256:2aab48e9619381d996363a9cdfc23d7f3b3c33a4d86f79e8c5c5b9be716ed7ab
 LABEL org.opencontainers.image.source="https://github.com/singhharvendra/ReportTruth" \
       org.opencontainers.image.description="ReportTruth: asks for missing evidence in bug and security reports; never closes issues" \
       org.opencontainers.image.licenses="MIT"
