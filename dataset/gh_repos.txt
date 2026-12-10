@@ -1,0 +1,20 @@
+# Pilot repo sample (research/github_issues_pilot.md). One owner/repo per line.
+# Repos publicly reported to face AI-slop pressure:
+curl/curl
+huggingface/transformers
+pallets/click
+godotengine/godot
+nodejs/node
+python/cpython
+rails/rails
+tldraw/tldraw
+# Large, active projects with public triage:
+kubernetes/kubernetes
+golang/go
+rust-lang/rust
+home-assistant/core
+microsoft/vscode
+react/react
+vercel/next.js
+ollama/ollama
+langchain-ai/langchain

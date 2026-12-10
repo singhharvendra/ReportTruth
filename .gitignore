@@ -1,0 +1,10 @@
+evidence/
+.env
+*.local.*
+__pycache__/
+.venv/
+dataset/raw/
+bench/exec/**/results/**/*.build.log
+tool/**/bin/
+tool/**/obj/
+

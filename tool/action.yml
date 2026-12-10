@@ -1,0 +1,37 @@
+name: ReportTruth triage
+description: >-
+  Checks new bug and security reports for missing information (version, steps, expected vs
+  actual, proof of concept) and asks the reporter for it in one comment, updated in place.
+  Never closes, locks or deletes anything. A maintainer decides.
+author: ReportTruth contributors
+branding:
+  icon: check-square
+  color: blue
+
+inputs:
+  github-token:
+    description: Token used to comment and label. The job needs `permissions: issues: write`.
+    default: ${{ github.token }}
+  label-prefix:
+    description: Prefix for the labels this action manages. Other labels are never touched.
+    default: reporttruth/
+  require-repro-link:
+    description: Require a link to a runnable reproduction for bug reports.
+    default: "false"
+  add-labels:
+    description: Apply labels (needs-info, empty, security-claim).
+    default: "true"
+  dry-run:
+    description: Log the comment and labels instead of posting them.
+    default: "false"
+
+outputs:
+  verdict:
+    description: complete | needs-info | empty | not-applicable
+  kind:
+    description: bug | security | feature | question | unknown
+
+runs:
+  using: docker
+  image: Dockerfile
+  args: ["action"]

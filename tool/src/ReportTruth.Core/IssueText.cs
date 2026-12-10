@@ -1,0 +1,83 @@
+using System.Text.RegularExpressions;
+
+namespace ReportTruth.Core;
+
+/// <summary>
+/// Issue text with template noise removed and markdown sections indexed.
+/// Handles GitHub issue forms ("### Heading" + "_No response_") and classic templates
+/// (HTML comments as instructions, unticked checklists).
+/// </summary>
+public sealed partial class IssueText
+{
+    public string Title { get; }
+    /// <summary>Body without HTML comments and "no response" placeholders.</summary>
+    public string Clean { get; }
+    /// <summary>Clean body with headings and checklist lines removed: what the reporter wrote.</summary>
+    public string Prose { get; }
+    /// <summary>Markdown sections: heading (lower-case) → content (trimmed, may be empty).</summary>
+    public IReadOnlyList<(string Heading, string Content)> Sections { get; }
+    /// <summary>Fenced code blocks.</summary>
+    public IReadOnlyList<string> CodeBlocks { get; }
+
+    public IssueText(string title, string? body)
+    {
+        Title = title.Trim();
+        var text = (body ?? "").Replace("\r\n", "\n");
+        text = HtmlComment().Replace(text, "");
+        text = NoResponse().Replace(text, "");
+        Clean = text.Trim();
+
+        CodeBlocks = CodeFence().Matches(Clean).Select(m => m.Groups[1].Value.Trim()).ToList();
+
+        var sections = new List<(string, string)>();
+        string? heading = null;
+        var buffer = new List<string>();
+        foreach (var line in Clean.Split('\n'))
+        {
+            var h = Heading().Match(line);
+            if (h.Success)
+            {
+                if (heading is not null) sections.Add((heading, string.Join('\n', buffer).Trim()));
+                heading = h.Groups[1].Value.Trim().TrimEnd(':').ToLowerInvariant();
+                buffer.Clear();
+            }
+            else buffer.Add(line);
+        }
+        if (heading is not null) sections.Add((heading, string.Join('\n', buffer).Trim()));
+        Sections = sections;
+
+        var prose = Clean.Split('\n')
+            .Where(l => !Heading().IsMatch(l) && !Checklist().IsMatch(l) && !EmptyField().IsMatch(l))
+            .Select(l => l.Trim());
+        Prose = string.Join('\n', prose).Trim();
+    }
+
+    /// <summary>
+    /// Content of the first section whose heading contains any of the keywords.
+    /// Returns null if no such section exists, "" if it exists but is empty.
+    /// </summary>
+    public string? Section(params string[] keywords)
+    {
+        foreach (var (h, c) in Sections)
+            if (keywords.Any(k => h.Contains(k, StringComparison.Ordinal))) return c;
+        return null;
+    }
+
+    /// <summary>Number of letters or digits the reporter wrote (title excluded).</summary>
+    public int SubstantiveLength => Prose.Count(char.IsLetterOrDigit);
+
+    [GeneratedRegex(@"<!--.*?-->", RegexOptions.Singleline)]
+    private static partial Regex HtmlComment();
+    [GeneratedRegex(@"^\s*_?No response_?\s*$", RegexOptions.Multiline | RegexOptions.IgnoreCase)]
+    private static partial Regex NoResponse();
+    // Headings are short; a 100+ character "heading" is a malformed body, not a section title.
+    [GeneratedRegex(@"^\s{0,3}#{1,6}\s+(.{1,100}?)\s*#*\s*$")]
+    private static partial Regex Heading();
+    [GeneratedRegex(@"^\s*[-*]\s*\[[ xX✅❌]*\]")]
+    private static partial Regex Checklist();
+    // Unfilled template fields: "VS Code Version:", "Yes/No", bare list markers "1." or "-".
+    [GeneratedRegex(@"^\s*([-*]|\d+[.)]|[\w .()/'?-]{1,60}:|yes\s*/\s*no|[\w .()/'?-]{1,60}:\s*yes\s*/\s*no)\s*$", RegexOptions.IgnoreCase)]
+    private static partial Regex EmptyField();
+    [GeneratedRegex(@"```[^\n]*\n(.*?)```", RegexOptions.Singleline)]
+    private static partial Regex CodeFence();
+}

@@ -1,0 +1,965 @@
+repo,query,tier,year,count
+curl/curl,"label:""spam""",spam,2023,0
+curl/curl,"label:""spam""",spam,2024,0
+curl/curl,"label:""spam""",spam,2025,0
+curl/curl,"label:""spam""",spam,2026,0
+curl/curl,"reason:""not planned""",closed-not-planned,2023,40
+curl/curl,"reason:""not planned""",closed-not-planned,2024,21
+curl/curl,"reason:""not planned""",closed-not-planned,2025,19
+curl/curl,"reason:""not planned""",closed-not-planned,2026,19
+curl/curl,reason:completed,closed-completed,2023,598
+curl/curl,reason:completed,closed-completed,2024,557
+curl/curl,reason:completed,closed-completed,2025,450
+curl/curl,reason:completed,closed-completed,2026,456
+huggingface/transformers,"label:""Code agent slop""",ai-junk,2023,0
+huggingface/transformers,"label:""Code agent slop""",ai-junk,2024,0
+huggingface/transformers,"label:""Code agent slop""",ai-junk,2025,3
+huggingface/transformers,"label:""Code agent slop""",ai-junk,2026,24
+huggingface/transformers,"label:""spam""",spam,2023,0
+huggingface/transformers,"label:""spam""",spam,2024,0
+huggingface/transformers,"label:""spam""",spam,2025,0
+huggingface/transformers,"label:""spam""",spam,2026,0
+huggingface/transformers,"label:""wontfix""",declined,2023,6
+huggingface/transformers,"label:""wontfix""",declined,2024,0
+huggingface/transformers,"label:""wontfix""",declined,2025,1
+huggingface/transformers,"label:""wontfix""",declined,2026,0
+huggingface/transformers,"reason:""not planned""",closed-not-planned,2023,140
+huggingface/transformers,"reason:""not planned""",closed-not-planned,2024,181
+huggingface/transformers,"reason:""not planned""",closed-not-planned,2025,121
+huggingface/transformers,"reason:""not planned""",closed-not-planned,2026,204
+huggingface/transformers,reason:completed,closed-completed,2023,2857
+huggingface/transformers,reason:completed,closed-completed,2024,2502
+huggingface/transformers,reason:completed,closed-completed,2025,1826
+huggingface/transformers,reason:completed,closed-completed,2026,1252
+pallets/click,"label:""invalid""",invalid,2023,5
+pallets/click,"label:""invalid""",invalid,2024,0
+pallets/click,"label:""invalid""",invalid,2025,8
+pallets/click,"label:""invalid""",invalid,2026,5
+pallets/click,"reason:""not planned""",closed-not-planned,2023,35
+pallets/click,"reason:""not planned""",closed-not-planned,2024,23
+pallets/click,"reason:""not planned""",closed-not-planned,2025,27
+pallets/click,"reason:""not planned""",closed-not-planned,2026,43
+pallets/click,reason:completed,closed-completed,2023,67
+pallets/click,reason:completed,closed-completed,2024,40
+pallets/click,reason:completed,closed-completed,2025,84
+pallets/click,reason:completed,closed-completed,2026,37
+godotengine/godot,"label:""spam""",spam,2023,0
+godotengine/godot,"label:""spam""",spam,2024,1
+godotengine/godot,"label:""spam""",spam,2025,7
+godotengine/godot,"label:""spam""",spam,2026,39
+godotengine/godot,"reason:""not planned""",closed-not-planned,2023,1310
+godotengine/godot,"reason:""not planned""",closed-not-planned,2024,744
+godotengine/godot,"reason:""not planned""",closed-not-planned,2025,371
+godotengine/godot,"reason:""not planned""",closed-not-planned,2026,459
+godotengine/godot,reason:completed,closed-completed,2023,5141
+godotengine/godot,reason:completed,closed-completed,2024,3761
+godotengine/godot,reason:completed,closed-completed,2025,2963
+godotengine/godot,reason:completed,closed-completed,2026,1860
+nodejs/node,"label:""invalid""",invalid,2023,60
+nodejs/node,"label:""invalid""",invalid,2024,109
+nodejs/node,"label:""invalid""",invalid,2025,36
+nodejs/node,"label:""invalid""",invalid,2026,20
+nodejs/node,"label:""wontfix""",declined,2023,3
+nodejs/node,"label:""wontfix""",declined,2024,17
+nodejs/node,"label:""wontfix""",declined,2025,4
+nodejs/node,"label:""wontfix""",declined,2026,8
+nodejs/node,"reason:""not planned""",closed-not-planned,2023,684
+nodejs/node,"reason:""not planned""",closed-not-planned,2024,653
+nodejs/node,"reason:""not planned""",closed-not-planned,2025,546
+nodejs/node,"reason:""not planned""",closed-not-planned,2026,303
+nodejs/node,reason:completed,closed-completed,2023,951
+nodejs/node,reason:completed,closed-completed,2024,771
+nodejs/node,reason:completed,closed-completed,2025,691
+nodejs/node,reason:completed,closed-completed,2026,737
+python/cpython,"label:""invalid""",invalid,2023,48
+python/cpython,"label:""invalid""",invalid,2024,63
+python/cpython,"label:""invalid""",invalid,2025,184
+python/cpython,"label:""invalid""",invalid,2026,95
+python/cpython,"reason:""not planned""",closed-not-planned,2023,1095
+python/cpython,"reason:""not planned""",closed-not-planned,2024,1343
+python/cpython,"reason:""not planned""",closed-not-planned,2025,1068
+python/cpython,"reason:""not planned""",closed-not-planned,2026,776
+python/cpython,reason:completed,closed-completed,2023,2412
+python/cpython,reason:completed,closed-completed,2024,2652
+python/cpython,reason:completed,closed-completed,2025,2298
+python/cpython,reason:completed,closed-completed,2026,2302
+rails/rails,"reason:""not planned""",closed-not-planned,2023,167
+rails/rails,"reason:""not planned""",closed-not-planned,2024,249
+rails/rails,"reason:""not planned""",closed-not-planned,2025,160
+rails/rails,"reason:""not planned""",closed-not-planned,2026,114
+rails/rails,reason:completed,closed-completed,2023,664
+rails/rails,reason:completed,closed-completed,2024,590
+rails/rails,reason:completed,closed-completed,2025,336
+rails/rails,reason:completed,closed-completed,2026,194
+tldraw/tldraw,"label:""wontfix""",declined,2023,1
+tldraw/tldraw,"label:""wontfix""",declined,2024,1
+tldraw/tldraw,"label:""wontfix""",declined,2025,1
+tldraw/tldraw,"label:""wontfix""",declined,2026,0
+tldraw/tldraw,"reason:""not planned""",closed-not-planned,2023,5
+tldraw/tldraw,"reason:""not planned""",closed-not-planned,2024,77
+tldraw/tldraw,"reason:""not planned""",closed-not-planned,2025,160
+tldraw/tldraw,"reason:""not planned""",closed-not-planned,2026,108
+tldraw/tldraw,reason:completed,closed-completed,2023,408
+tldraw/tldraw,reason:completed,closed-completed,2024,810
+tldraw/tldraw,reason:completed,closed-completed,2025,384
+tldraw/tldraw,reason:completed,closed-completed,2026,589
+kubernetes/kubernetes,"reason:""not planned""",closed-not-planned,2023,443
+kubernetes/kubernetes,"reason:""not planned""",closed-not-planned,2024,426
+kubernetes/kubernetes,"reason:""not planned""",closed-not-planned,2025,386
+kubernetes/kubernetes,"reason:""not planned""",closed-not-planned,2026,93
+kubernetes/kubernetes,reason:completed,closed-completed,2023,1693
+kubernetes/kubernetes,reason:completed,closed-completed,2024,1430
+kubernetes/kubernetes,reason:completed,closed-completed,2025,1214
+kubernetes/kubernetes,reason:completed,closed-completed,2026,987
+golang/go,"label:""invalid""",invalid,2023,2
+golang/go,"label:""invalid""",invalid,2024,14
+golang/go,"label:""invalid""",invalid,2025,36
+golang/go,"label:""invalid""",invalid,2026,31
+golang/go,"reason:""not planned""",closed-not-planned,2023,1866
+golang/go,"reason:""not planned""",closed-not-planned,2024,1913
+golang/go,"reason:""not planned""",closed-not-planned,2025,1349
+golang/go,"reason:""not planned""",closed-not-planned,2026,899
+golang/go,reason:completed,closed-completed,2023,3154
+golang/go,reason:completed,closed-completed,2024,2422
+golang/go,reason:completed,closed-completed,2025,1947
+golang/go,reason:completed,closed-completed,2026,2591
+rust-lang/rust,"reason:""not planned""",closed-not-planned,2023,449
+rust-lang/rust,"reason:""not planned""",closed-not-planned,2024,581
+rust-lang/rust,"reason:""not planned""",closed-not-planned,2025,324
+rust-lang/rust,"reason:""not planned""",closed-not-planned,2026,286
+rust-lang/rust,reason:completed,closed-completed,2023,2649
+rust-lang/rust,reason:completed,closed-completed,2024,2870
+rust-lang/rust,reason:completed,closed-completed,2025,2509
+rust-lang/rust,reason:completed,closed-completed,2026,1874
+home-assistant/core,"label:""wontfix""",declined,2023,15
+home-assistant/core,"label:""wontfix""",declined,2024,29
+home-assistant/core,"label:""wontfix""",declined,2025,46
+home-assistant/core,"label:""wontfix""",declined,2026,13
+home-assistant/core,"label:""invalid""",invalid,2023,4
+home-assistant/core,"label:""invalid""",invalid,2024,0
+home-assistant/core,"label:""invalid""",invalid,2025,0
+home-assistant/core,"label:""invalid""",invalid,2026,0
+home-assistant/core,"label:""spam""",spam,2023,0
+home-assistant/core,"label:""spam""",spam,2024,0
+home-assistant/core,"label:""spam""",spam,2025,0
+home-assistant/core,"label:""spam""",spam,2026,0
+home-assistant/core,"reason:""not planned""",closed-not-planned,2023,4373
+home-assistant/core,"reason:""not planned""",closed-not-planned,2024,5282
+home-assistant/core,"reason:""not planned""",closed-not-planned,2025,4606
+home-assistant/core,"reason:""not planned""",closed-not-planned,2026,2335
+home-assistant/core,reason:completed,closed-completed,2023,5130
+home-assistant/core,reason:completed,closed-completed,2024,5730
+home-assistant/core,reason:completed,closed-completed,2025,5712
+home-assistant/core,reason:completed,closed-completed,2026,5924
+microsoft/vscode,"label:""invalid""",invalid,2023,289
+microsoft/vscode,"label:""invalid""",invalid,2024,149
+microsoft/vscode,"label:""invalid""",invalid,2025,346
+microsoft/vscode,"label:""invalid""",invalid,2026,253
+microsoft/vscode,"label:""spam""",spam,2023,2
+microsoft/vscode,"label:""spam""",spam,2024,12
+microsoft/vscode,"label:""spam""",spam,2025,765
+microsoft/vscode,"label:""spam""",spam,2026,1668
+microsoft/vscode,"label:""wont-fix""",declined,2023,48
+microsoft/vscode,"label:""wont-fix""",declined,2024,39
+microsoft/vscode,"label:""wont-fix""",declined,2025,50
+microsoft/vscode,"label:""wont-fix""",declined,2026,31
+microsoft/vscode,"reason:""not planned""",closed-not-planned,2023,9085
+microsoft/vscode,"reason:""not planned""",closed-not-planned,2024,8151
+microsoft/vscode,"reason:""not planned""",closed-not-planned,2025,15817
+microsoft/vscode,"reason:""not planned""",closed-not-planned,2026,12618
+microsoft/vscode,reason:completed,closed-completed,2023,11011
+microsoft/vscode,reason:completed,closed-completed,2024,9322
+microsoft/vscode,reason:completed,closed-completed,2025,13905
+microsoft/vscode,reason:completed,closed-completed,2026,12842
+react/react,"label:""invalid""",invalid,2023,0
+react/react,"label:""invalid""",invalid,2024,0
+react/react,"label:""invalid""",invalid,2025,0
+react/react,"label:""invalid""",invalid,2026,2
+react/react,"label:""Resolution: Invalid""",invalid,2023,0
+react/react,"label:""Resolution: Invalid""",invalid,2024,0
+react/react,"label:""Resolution: Invalid""",invalid,2025,0
+react/react,"label:""Resolution: Invalid""",invalid,2026,0
+react/react,"label:""Resolution: Wontfix""",declined,2023,0
+react/react,"label:""Resolution: Wontfix""",declined,2024,3
+react/react,"label:""Resolution: Wontfix""",declined,2025,1
+react/react,"label:""Resolution: Wontfix""",declined,2026,0
+react/react,"reason:""not planned""",closed-not-planned,2023,289
+react/react,"reason:""not planned""",closed-not-planned,2024,347
+react/react,"reason:""not planned""",closed-not-planned,2025,328
+react/react,"reason:""not planned""",closed-not-planned,2026,207
+react/react,reason:completed,closed-completed,2023,343
+react/react,reason:completed,closed-completed,2024,322
+react/react,reason:completed,closed-completed,2025,466
+react/react,reason:completed,closed-completed,2026,141
+vercel/next.js,"label:""invalid link""",incomplete,2023,198
+vercel/next.js,"label:""invalid link""",incomplete,2024,505
+vercel/next.js,"label:""invalid link""",incomplete,2025,538
+vercel/next.js,"label:""invalid link""",incomplete,2026,745
+vercel/next.js,"reason:""not planned""",closed-not-planned,2023,954
+vercel/next.js,"reason:""not planned""",closed-not-planned,2024,552
+vercel/next.js,"reason:""not planned""",closed-not-planned,2025,137
+vercel/next.js,"reason:""not planned""",closed-not-planned,2026,34
+vercel/next.js,reason:completed,closed-completed,2023,3195
+vercel/next.js,reason:completed,closed-completed,2024,2181
+vercel/next.js,reason:completed,closed-completed,2025,1530
+vercel/next.js,reason:completed,closed-completed,2026,1223
+ollama/ollama,"reason:""not planned""",closed-not-planned,2023,40
+ollama/ollama,"reason:""not planned""",closed-not-planned,2024,148
+ollama/ollama,"reason:""not planned""",closed-not-planned,2025,198
+ollama/ollama,"reason:""not planned""",closed-not-planned,2026,187
+ollama/ollama,reason:completed,closed-completed,2023,901
+ollama/ollama,reason:completed,closed-completed,2024,3434
+ollama/ollama,reason:completed,closed-completed,2025,2296
+ollama/ollama,reason:completed,closed-completed,2026,1123
+langchain-ai/langchain,"reason:""not planned""",closed-not-planned,2023,3632
+langchain-ai/langchain,"reason:""not planned""",closed-not-planned,2024,1744
+langchain-ai/langchain,"reason:""not planned""",closed-not-planned,2025,246
+langchain-ai/langchain,"reason:""not planned""",closed-not-planned,2026,888
+langchain-ai/langchain,reason:completed,closed-completed,2023,1609
+langchain-ai/langchain,reason:completed,closed-completed,2024,886
+langchain-ai/langchain,reason:completed,closed-completed,2025,617
+langchain-ai/langchain,reason:completed,closed-completed,2026,347
+FinMind/FinMind,"label:""invalid""",invalid,2023,0
+FinMind/FinMind,"label:""invalid""",invalid,2024,0
+FinMind/FinMind,"label:""invalid""",invalid,2025,0
+FinMind/FinMind,"label:""invalid""",invalid,2026,0
+FinMind/FinMind,"label:""wontfix""",declined,2023,0
+FinMind/FinMind,"label:""wontfix""",declined,2024,0
+FinMind/FinMind,"label:""wontfix""",declined,2025,0
+FinMind/FinMind,"label:""wontfix""",declined,2026,0
+FinMind/FinMind,"reason:""not planned""",closed-not-planned,2023,0
+FinMind/FinMind,"reason:""not planned""",closed-not-planned,2024,0
+FinMind/FinMind,"reason:""not planned""",closed-not-planned,2025,0
+FinMind/FinMind,"reason:""not planned""",closed-not-planned,2026,0
+FinMind/FinMind,reason:completed,closed-completed,2023,30
+FinMind/FinMind,reason:completed,closed-completed,2024,21
+FinMind/FinMind,reason:completed,closed-completed,2025,20
+FinMind/FinMind,reason:completed,closed-completed,2026,30
+DLLXW/baby-llama2-chinese,"label:""invalid""",invalid,2023,0
+DLLXW/baby-llama2-chinese,"label:""invalid""",invalid,2024,0
+DLLXW/baby-llama2-chinese,"label:""invalid""",invalid,2025,0
+DLLXW/baby-llama2-chinese,"label:""invalid""",invalid,2026,0
+DLLXW/baby-llama2-chinese,"label:""wontfix""",declined,2023,0
+DLLXW/baby-llama2-chinese,"label:""wontfix""",declined,2024,0
+DLLXW/baby-llama2-chinese,"label:""wontfix""",declined,2025,0
+DLLXW/baby-llama2-chinese,"label:""wontfix""",declined,2026,0
+DLLXW/baby-llama2-chinese,"reason:""not planned""",closed-not-planned,2023,0
+DLLXW/baby-llama2-chinese,"reason:""not planned""",closed-not-planned,2024,0
+DLLXW/baby-llama2-chinese,"reason:""not planned""",closed-not-planned,2025,0
+DLLXW/baby-llama2-chinese,"reason:""not planned""",closed-not-planned,2026,0
+DLLXW/baby-llama2-chinese,reason:completed,closed-completed,2023,26
+DLLXW/baby-llama2-chinese,reason:completed,closed-completed,2024,13
+DLLXW/baby-llama2-chinese,reason:completed,closed-completed,2025,1
+DLLXW/baby-llama2-chinese,reason:completed,closed-completed,2026,0
+deepseek-ai/deepseek-recipe,"label:""invalid""",invalid,2023,0
+deepseek-ai/deepseek-recipe,"label:""invalid""",invalid,2024,0
+deepseek-ai/deepseek-recipe,"label:""invalid""",invalid,2025,0
+deepseek-ai/deepseek-recipe,"label:""invalid""",invalid,2026,0
+deepseek-ai/deepseek-recipe,"label:""wontfix""",declined,2023,0
+deepseek-ai/deepseek-recipe,"label:""wontfix""",declined,2024,0
+deepseek-ai/deepseek-recipe,"label:""wontfix""",declined,2025,0
+deepseek-ai/deepseek-recipe,"label:""wontfix""",declined,2026,0
+deepseek-ai/deepseek-recipe,"reason:""not planned""",closed-not-planned,2023,0
+deepseek-ai/deepseek-recipe,"reason:""not planned""",closed-not-planned,2024,0
+deepseek-ai/deepseek-recipe,"reason:""not planned""",closed-not-planned,2025,0
+deepseek-ai/deepseek-recipe,"reason:""not planned""",closed-not-planned,2026,4
+deepseek-ai/deepseek-recipe,reason:completed,closed-completed,2023,0
+deepseek-ai/deepseek-recipe,reason:completed,closed-completed,2024,0
+deepseek-ai/deepseek-recipe,reason:completed,closed-completed,2025,0
+deepseek-ai/deepseek-recipe,reason:completed,closed-completed,2026,12
+DatabaseCleaner/database_cleaner,"reason:""not planned""",closed-not-planned,2023,0
+DatabaseCleaner/database_cleaner,"reason:""not planned""",closed-not-planned,2024,0
+DatabaseCleaner/database_cleaner,"reason:""not planned""",closed-not-planned,2025,0
+DatabaseCleaner/database_cleaner,"reason:""not planned""",closed-not-planned,2026,0
+DatabaseCleaner/database_cleaner,reason:completed,closed-completed,2023,5
+DatabaseCleaner/database_cleaner,reason:completed,closed-completed,2024,3
+DatabaseCleaner/database_cleaner,reason:completed,closed-completed,2025,0
+DatabaseCleaner/database_cleaner,reason:completed,closed-completed,2026,2
+ghdl/ghdl,"label:""WontFix""",declined,2023,1
+ghdl/ghdl,"label:""WontFix""",declined,2024,0
+ghdl/ghdl,"label:""WontFix""",declined,2025,0
+ghdl/ghdl,"label:""WontFix""",declined,2026,0
+ghdl/ghdl,"reason:""not planned""",closed-not-planned,2023,1
+ghdl/ghdl,"reason:""not planned""",closed-not-planned,2024,0
+ghdl/ghdl,"reason:""not planned""",closed-not-planned,2025,0
+ghdl/ghdl,"reason:""not planned""",closed-not-planned,2026,1
+ghdl/ghdl,reason:completed,closed-completed,2023,212
+ghdl/ghdl,reason:completed,closed-completed,2024,202
+ghdl/ghdl,reason:completed,closed-completed,2025,178
+ghdl/ghdl,reason:completed,closed-completed,2026,148
+pass-with-high-score/blockads-android,"label:""invalid""",invalid,2023,0
+pass-with-high-score/blockads-android,"label:""invalid""",invalid,2024,0
+pass-with-high-score/blockads-android,"label:""invalid""",invalid,2025,0
+pass-with-high-score/blockads-android,"label:""invalid""",invalid,2026,0
+pass-with-high-score/blockads-android,"label:""wontfix""",declined,2023,0
+pass-with-high-score/blockads-android,"label:""wontfix""",declined,2024,0
+pass-with-high-score/blockads-android,"label:""wontfix""",declined,2025,0
+pass-with-high-score/blockads-android,"label:""wontfix""",declined,2026,1
+pass-with-high-score/blockads-android,"reason:""not planned""",closed-not-planned,2023,0
+pass-with-high-score/blockads-android,"reason:""not planned""",closed-not-planned,2024,0
+pass-with-high-score/blockads-android,"reason:""not planned""",closed-not-planned,2025,0
+pass-with-high-score/blockads-android,"reason:""not planned""",closed-not-planned,2026,50
+pass-with-high-score/blockads-android,reason:completed,closed-completed,2023,0
+pass-with-high-score/blockads-android,reason:completed,closed-completed,2024,0
+pass-with-high-score/blockads-android,reason:completed,closed-completed,2025,0
+pass-with-high-score/blockads-android,reason:completed,closed-completed,2026,104
+DefGuard/defguard,"label:""invalid""",invalid,2023,0
+DefGuard/defguard,"label:""invalid""",invalid,2024,0
+DefGuard/defguard,"label:""invalid""",invalid,2025,0
+DefGuard/defguard,"label:""invalid""",invalid,2026,0
+DefGuard/defguard,"label:""wontfix""",declined,2023,0
+DefGuard/defguard,"label:""wontfix""",declined,2024,0
+DefGuard/defguard,"label:""wontfix""",declined,2025,0
+DefGuard/defguard,"label:""wontfix""",declined,2026,0
+DefGuard/defguard,"reason:""not planned""",closed-not-planned,2023,0
+DefGuard/defguard,"reason:""not planned""",closed-not-planned,2024,8
+DefGuard/defguard,"reason:""not planned""",closed-not-planned,2025,4
+DefGuard/defguard,"reason:""not planned""",closed-not-planned,2026,10
+DefGuard/defguard,reason:completed,closed-completed,2023,106
+DefGuard/defguard,reason:completed,closed-completed,2024,183
+DefGuard/defguard,reason:completed,closed-completed,2025,330
+DefGuard/defguard,reason:completed,closed-completed,2026,919
+seemoo-lab/nexmon,"label:""invalid""",invalid,2023,0
+seemoo-lab/nexmon,"label:""invalid""",invalid,2024,0
+seemoo-lab/nexmon,"label:""invalid""",invalid,2025,0
+seemoo-lab/nexmon,"label:""invalid""",invalid,2026,0
+seemoo-lab/nexmon,"label:""wontfix""",declined,2023,0
+seemoo-lab/nexmon,"label:""wontfix""",declined,2024,0
+seemoo-lab/nexmon,"label:""wontfix""",declined,2025,0
+seemoo-lab/nexmon,"label:""wontfix""",declined,2026,0
+seemoo-lab/nexmon,"reason:""not planned""",closed-not-planned,2023,2
+seemoo-lab/nexmon,"reason:""not planned""",closed-not-planned,2024,3
+seemoo-lab/nexmon,"reason:""not planned""",closed-not-planned,2025,2
+seemoo-lab/nexmon,"reason:""not planned""",closed-not-planned,2026,4
+seemoo-lab/nexmon,reason:completed,closed-completed,2023,10
+seemoo-lab/nexmon,reason:completed,closed-completed,2024,20
+seemoo-lab/nexmon,reason:completed,closed-completed,2025,19
+seemoo-lab/nexmon,reason:completed,closed-completed,2026,1
+Tecnativa/docker-socket-proxy,"label:""invalid""",invalid,2023,0
+Tecnativa/docker-socket-proxy,"label:""invalid""",invalid,2024,0
+Tecnativa/docker-socket-proxy,"label:""invalid""",invalid,2025,0
+Tecnativa/docker-socket-proxy,"label:""invalid""",invalid,2026,0
+Tecnativa/docker-socket-proxy,"label:""wontfix""",declined,2023,0
+Tecnativa/docker-socket-proxy,"label:""wontfix""",declined,2024,0
+Tecnativa/docker-socket-proxy,"label:""wontfix""",declined,2025,0
+Tecnativa/docker-socket-proxy,"label:""wontfix""",declined,2026,0
+Tecnativa/docker-socket-proxy,"reason:""not planned""",closed-not-planned,2023,0
+Tecnativa/docker-socket-proxy,"reason:""not planned""",closed-not-planned,2024,1
+Tecnativa/docker-socket-proxy,"reason:""not planned""",closed-not-planned,2025,0
+Tecnativa/docker-socket-proxy,"reason:""not planned""",closed-not-planned,2026,0
+Tecnativa/docker-socket-proxy,reason:completed,closed-completed,2023,9
+Tecnativa/docker-socket-proxy,reason:completed,closed-completed,2024,7
+Tecnativa/docker-socket-proxy,reason:completed,closed-completed,2025,3
+Tecnativa/docker-socket-proxy,reason:completed,closed-completed,2026,4
+angularsen/UnitsNet,"label:""wontfix""",declined,2023,2
+angularsen/UnitsNet,"label:""wontfix""",declined,2024,0
+angularsen/UnitsNet,"label:""wontfix""",declined,2025,0
+angularsen/UnitsNet,"label:""wontfix""",declined,2026,0
+angularsen/UnitsNet,"reason:""not planned""",closed-not-planned,2023,6
+angularsen/UnitsNet,"reason:""not planned""",closed-not-planned,2024,5
+angularsen/UnitsNet,"reason:""not planned""",closed-not-planned,2025,1
+angularsen/UnitsNet,"reason:""not planned""",closed-not-planned,2026,0
+angularsen/UnitsNet,reason:completed,closed-completed,2023,51
+angularsen/UnitsNet,reason:completed,closed-completed,2024,35
+angularsen/UnitsNet,reason:completed,closed-completed,2025,32
+angularsen/UnitsNet,reason:completed,closed-completed,2026,13
+crynta/terax-ai,"label:""invalid""",invalid,2023,0
+crynta/terax-ai,"label:""invalid""",invalid,2024,0
+crynta/terax-ai,"label:""invalid""",invalid,2025,0
+crynta/terax-ai,"label:""invalid""",invalid,2026,0
+crynta/terax-ai,"label:""wontfix""",declined,2023,0
+crynta/terax-ai,"label:""wontfix""",declined,2024,0
+crynta/terax-ai,"label:""wontfix""",declined,2025,0
+crynta/terax-ai,"label:""wontfix""",declined,2026,0
+crynta/terax-ai,"reason:""not planned""",closed-not-planned,2023,0
+crynta/terax-ai,"reason:""not planned""",closed-not-planned,2024,0
+crynta/terax-ai,"reason:""not planned""",closed-not-planned,2025,0
+crynta/terax-ai,"reason:""not planned""",closed-not-planned,2026,11
+crynta/terax-ai,reason:completed,closed-completed,2023,0
+crynta/terax-ai,reason:completed,closed-completed,2024,0
+crynta/terax-ai,reason:completed,closed-completed,2025,0
+crynta/terax-ai,reason:completed,closed-completed,2026,260
+cloudflare/vinext,"label:""invalid""",invalid,2023,0
+cloudflare/vinext,"label:""invalid""",invalid,2024,0
+cloudflare/vinext,"label:""invalid""",invalid,2025,0
+cloudflare/vinext,"label:""invalid""",invalid,2026,0
+cloudflare/vinext,"label:""spam""",spam,2023,0
+cloudflare/vinext,"label:""spam""",spam,2024,0
+cloudflare/vinext,"label:""spam""",spam,2025,0
+cloudflare/vinext,"label:""spam""",spam,2026,2
+cloudflare/vinext,"label:""wontfix""",declined,2023,0
+cloudflare/vinext,"label:""wontfix""",declined,2024,0
+cloudflare/vinext,"label:""wontfix""",declined,2025,0
+cloudflare/vinext,"label:""wontfix""",declined,2026,0
+cloudflare/vinext,"reason:""not planned""",closed-not-planned,2023,0
+cloudflare/vinext,"reason:""not planned""",closed-not-planned,2024,0
+cloudflare/vinext,"reason:""not planned""",closed-not-planned,2025,0
+cloudflare/vinext,"reason:""not planned""",closed-not-planned,2026,29
+cloudflare/vinext,reason:completed,closed-completed,2023,0
+cloudflare/vinext,reason:completed,closed-completed,2024,0
+cloudflare/vinext,reason:completed,closed-completed,2025,0
+cloudflare/vinext,reason:completed,closed-completed,2026,671
+modem-dev/hunk,"label:""invalid""",invalid,2023,0
+modem-dev/hunk,"label:""invalid""",invalid,2024,0
+modem-dev/hunk,"label:""invalid""",invalid,2025,0
+modem-dev/hunk,"label:""invalid""",invalid,2026,0
+modem-dev/hunk,"label:""wontfix""",declined,2023,0
+modem-dev/hunk,"label:""wontfix""",declined,2024,0
+modem-dev/hunk,"label:""wontfix""",declined,2025,0
+modem-dev/hunk,"label:""wontfix""",declined,2026,0
+modem-dev/hunk,"reason:""not planned""",closed-not-planned,2023,0
+modem-dev/hunk,"reason:""not planned""",closed-not-planned,2024,0
+modem-dev/hunk,"reason:""not planned""",closed-not-planned,2025,0
+modem-dev/hunk,"reason:""not planned""",closed-not-planned,2026,1
+modem-dev/hunk,reason:completed,closed-completed,2023,0
+modem-dev/hunk,reason:completed,closed-completed,2024,0
+modem-dev/hunk,reason:completed,closed-completed,2025,0
+modem-dev/hunk,reason:completed,closed-completed,2026,163
+BlinkDL/ChatRWKV,"label:""invalid""",invalid,2023,0
+BlinkDL/ChatRWKV,"label:""invalid""",invalid,2024,0
+BlinkDL/ChatRWKV,"label:""invalid""",invalid,2025,0
+BlinkDL/ChatRWKV,"label:""invalid""",invalid,2026,0
+BlinkDL/ChatRWKV,"label:""wontfix""",declined,2023,0
+BlinkDL/ChatRWKV,"label:""wontfix""",declined,2024,0
+BlinkDL/ChatRWKV,"label:""wontfix""",declined,2025,0
+BlinkDL/ChatRWKV,"label:""wontfix""",declined,2026,0
+BlinkDL/ChatRWKV,"reason:""not planned""",closed-not-planned,2023,2
+BlinkDL/ChatRWKV,"reason:""not planned""",closed-not-planned,2024,0
+BlinkDL/ChatRWKV,"reason:""not planned""",closed-not-planned,2025,0
+BlinkDL/ChatRWKV,"reason:""not planned""",closed-not-planned,2026,0
+BlinkDL/ChatRWKV,reason:completed,closed-completed,2023,83
+BlinkDL/ChatRWKV,reason:completed,closed-completed,2024,3
+BlinkDL/ChatRWKV,reason:completed,closed-completed,2025,0
+BlinkDL/ChatRWKV,reason:completed,closed-completed,2026,1
+streamaserver/streama,"label:""Invalid""",invalid,2023,0
+streamaserver/streama,"label:""Invalid""",invalid,2024,0
+streamaserver/streama,"label:""Invalid""",invalid,2025,0
+streamaserver/streama,"label:""Invalid""",invalid,2026,0
+streamaserver/streama,"label:""Wontfix""",declined,2023,0
+streamaserver/streama,"label:""Wontfix""",declined,2024,0
+streamaserver/streama,"label:""Wontfix""",declined,2025,0
+streamaserver/streama,"label:""Wontfix""",declined,2026,0
+streamaserver/streama,"reason:""not planned""",closed-not-planned,2023,0
+streamaserver/streama,"reason:""not planned""",closed-not-planned,2024,4
+streamaserver/streama,"reason:""not planned""",closed-not-planned,2025,0
+streamaserver/streama,"reason:""not planned""",closed-not-planned,2026,0
+streamaserver/streama,reason:completed,closed-completed,2023,4
+streamaserver/streama,reason:completed,closed-completed,2024,1
+streamaserver/streama,reason:completed,closed-completed,2025,0
+streamaserver/streama,reason:completed,closed-completed,2026,1
+X-PLUG/MobileAgent,"label:""invalid""",invalid,2023,0
+X-PLUG/MobileAgent,"label:""invalid""",invalid,2024,0
+X-PLUG/MobileAgent,"label:""invalid""",invalid,2025,0
+X-PLUG/MobileAgent,"label:""invalid""",invalid,2026,0
+X-PLUG/MobileAgent,"label:""wontfix""",declined,2023,0
+X-PLUG/MobileAgent,"label:""wontfix""",declined,2024,0
+X-PLUG/MobileAgent,"label:""wontfix""",declined,2025,0
+X-PLUG/MobileAgent,"label:""wontfix""",declined,2026,0
+X-PLUG/MobileAgent,"reason:""not planned""",closed-not-planned,2023,0
+X-PLUG/MobileAgent,"reason:""not planned""",closed-not-planned,2024,0
+X-PLUG/MobileAgent,"reason:""not planned""",closed-not-planned,2025,0
+X-PLUG/MobileAgent,"reason:""not planned""",closed-not-planned,2026,0
+X-PLUG/MobileAgent,reason:completed,closed-completed,2023,0
+X-PLUG/MobileAgent,reason:completed,closed-completed,2024,20
+X-PLUG/MobileAgent,reason:completed,closed-completed,2025,38
+X-PLUG/MobileAgent,reason:completed,closed-completed,2026,9
+mattpocock/sandcastle,"label:""wontfix""",declined,2023,0
+mattpocock/sandcastle,"label:""wontfix""",declined,2024,0
+mattpocock/sandcastle,"label:""wontfix""",declined,2025,0
+mattpocock/sandcastle,"label:""wontfix""",declined,2026,8
+mattpocock/sandcastle,"reason:""not planned""",closed-not-planned,2023,0
+mattpocock/sandcastle,"reason:""not planned""",closed-not-planned,2024,0
+mattpocock/sandcastle,"reason:""not planned""",closed-not-planned,2025,0
+mattpocock/sandcastle,"reason:""not planned""",closed-not-planned,2026,63
+mattpocock/sandcastle,reason:completed,closed-completed,2023,0
+mattpocock/sandcastle,reason:completed,closed-completed,2024,0
+mattpocock/sandcastle,reason:completed,closed-completed,2025,0
+mattpocock/sandcastle,reason:completed,closed-completed,2026,725
+mulaRahul/keyviz,"label:""invalid""",invalid,2023,0
+mulaRahul/keyviz,"label:""invalid""",invalid,2024,0
+mulaRahul/keyviz,"label:""invalid""",invalid,2025,0
+mulaRahul/keyviz,"label:""invalid""",invalid,2026,0
+mulaRahul/keyviz,"label:""🤞 wontfix""",declined,2023,0
+mulaRahul/keyviz,"label:""🤞 wontfix""",declined,2024,0
+mulaRahul/keyviz,"label:""🤞 wontfix""",declined,2025,2
+mulaRahul/keyviz,"label:""🤞 wontfix""",declined,2026,1
+mulaRahul/keyviz,"reason:""not planned""",closed-not-planned,2023,0
+mulaRahul/keyviz,"reason:""not planned""",closed-not-planned,2024,3
+mulaRahul/keyviz,"reason:""not planned""",closed-not-planned,2025,0
+mulaRahul/keyviz,"reason:""not planned""",closed-not-planned,2026,0
+mulaRahul/keyviz,reason:completed,closed-completed,2023,52
+mulaRahul/keyviz,reason:completed,closed-completed,2024,66
+mulaRahul/keyviz,reason:completed,closed-completed,2025,56
+mulaRahul/keyviz,reason:completed,closed-completed,2026,44
+litedb-org/LiteDB,"reason:""not planned""",closed-not-planned,2023,15
+litedb-org/LiteDB,"reason:""not planned""",closed-not-planned,2024,6
+litedb-org/LiteDB,"reason:""not planned""",closed-not-planned,2025,5
+litedb-org/LiteDB,"reason:""not planned""",closed-not-planned,2026,6
+litedb-org/LiteDB,reason:completed,closed-completed,2023,55
+litedb-org/LiteDB,reason:completed,closed-completed,2024,70
+litedb-org/LiteDB,reason:completed,closed-completed,2025,29
+litedb-org/LiteDB,reason:completed,closed-completed,2026,111
+ctf-wiki/ctf-wiki,"label:""invalid""",invalid,2023,0
+ctf-wiki/ctf-wiki,"label:""invalid""",invalid,2024,0
+ctf-wiki/ctf-wiki,"label:""invalid""",invalid,2025,0
+ctf-wiki/ctf-wiki,"label:""invalid""",invalid,2026,0
+ctf-wiki/ctf-wiki,"label:""spam""",spam,2023,0
+ctf-wiki/ctf-wiki,"label:""spam""",spam,2024,0
+ctf-wiki/ctf-wiki,"label:""spam""",spam,2025,0
+ctf-wiki/ctf-wiki,"label:""spam""",spam,2026,0
+ctf-wiki/ctf-wiki,"label:""wontfix""",declined,2023,0
+ctf-wiki/ctf-wiki,"label:""wontfix""",declined,2024,0
+ctf-wiki/ctf-wiki,"label:""wontfix""",declined,2025,0
+ctf-wiki/ctf-wiki,"label:""wontfix""",declined,2026,0
+ctf-wiki/ctf-wiki,"reason:""not planned""",closed-not-planned,2023,0
+ctf-wiki/ctf-wiki,"reason:""not planned""",closed-not-planned,2024,1
+ctf-wiki/ctf-wiki,"reason:""not planned""",closed-not-planned,2025,0
+ctf-wiki/ctf-wiki,"reason:""not planned""",closed-not-planned,2026,0
+ctf-wiki/ctf-wiki,reason:completed,closed-completed,2023,4
+ctf-wiki/ctf-wiki,reason:completed,closed-completed,2024,6
+ctf-wiki/ctf-wiki,reason:completed,closed-completed,2025,4
+ctf-wiki/ctf-wiki,reason:completed,closed-completed,2026,3
+gocolly/colly,"label:""invalid""",invalid,2023,0
+gocolly/colly,"label:""invalid""",invalid,2024,0
+gocolly/colly,"label:""invalid""",invalid,2025,0
+gocolly/colly,"label:""invalid""",invalid,2026,0
+gocolly/colly,"label:""wontfix""",declined,2023,0
+gocolly/colly,"label:""wontfix""",declined,2024,0
+gocolly/colly,"label:""wontfix""",declined,2025,0
+gocolly/colly,"label:""wontfix""",declined,2026,0
+gocolly/colly,"reason:""not planned""",closed-not-planned,2023,3
+gocolly/colly,"reason:""not planned""",closed-not-planned,2024,0
+gocolly/colly,"reason:""not planned""",closed-not-planned,2025,0
+gocolly/colly,"reason:""not planned""",closed-not-planned,2026,13
+gocolly/colly,reason:completed,closed-completed,2023,12
+gocolly/colly,reason:completed,closed-completed,2024,9
+gocolly/colly,reason:completed,closed-completed,2025,8
+gocolly/colly,reason:completed,closed-completed,2026,2
+phuryn/pm-skills,"label:""invalid""",invalid,2023,0
+phuryn/pm-skills,"label:""invalid""",invalid,2024,0
+phuryn/pm-skills,"label:""invalid""",invalid,2025,0
+phuryn/pm-skills,"label:""invalid""",invalid,2026,0
+phuryn/pm-skills,"label:""wontfix""",declined,2023,0
+phuryn/pm-skills,"label:""wontfix""",declined,2024,0
+phuryn/pm-skills,"label:""wontfix""",declined,2025,0
+phuryn/pm-skills,"label:""wontfix""",declined,2026,0
+phuryn/pm-skills,"reason:""not planned""",closed-not-planned,2023,0
+phuryn/pm-skills,"reason:""not planned""",closed-not-planned,2024,0
+phuryn/pm-skills,"reason:""not planned""",closed-not-planned,2025,0
+phuryn/pm-skills,"reason:""not planned""",closed-not-planned,2026,1
+phuryn/pm-skills,reason:completed,closed-completed,2023,0
+phuryn/pm-skills,reason:completed,closed-completed,2024,0
+phuryn/pm-skills,reason:completed,closed-completed,2025,0
+phuryn/pm-skills,reason:completed,closed-completed,2026,0
+manaflow-ai/cmux,"label:""invalid""",invalid,2023,0
+manaflow-ai/cmux,"label:""invalid""",invalid,2024,0
+manaflow-ai/cmux,"label:""invalid""",invalid,2025,0
+manaflow-ai/cmux,"label:""invalid""",invalid,2026,0
+manaflow-ai/cmux,"label:""wontfix""",declined,2023,0
+manaflow-ai/cmux,"label:""wontfix""",declined,2024,0
+manaflow-ai/cmux,"label:""wontfix""",declined,2025,0
+manaflow-ai/cmux,"label:""wontfix""",declined,2026,0
+manaflow-ai/cmux,"reason:""not planned""",closed-not-planned,2023,0
+manaflow-ai/cmux,"reason:""not planned""",closed-not-planned,2024,0
+manaflow-ai/cmux,"reason:""not planned""",closed-not-planned,2025,0
+manaflow-ai/cmux,"reason:""not planned""",closed-not-planned,2026,143
+manaflow-ai/cmux,reason:completed,closed-completed,2023,0
+manaflow-ai/cmux,reason:completed,closed-completed,2024,0
+manaflow-ai/cmux,reason:completed,closed-completed,2025,0
+manaflow-ai/cmux,reason:completed,closed-completed,2026,5556
+deezer/spleeter,"label:""invalid""",invalid,2023,26
+deezer/spleeter,"label:""invalid""",invalid,2024,8
+deezer/spleeter,"label:""invalid""",invalid,2025,13
+deezer/spleeter,"label:""invalid""",invalid,2026,1
+deezer/spleeter,"label:""wontfix""",declined,2023,0
+deezer/spleeter,"label:""wontfix""",declined,2024,0
+deezer/spleeter,"label:""wontfix""",declined,2025,0
+deezer/spleeter,"label:""wontfix""",declined,2026,0
+deezer/spleeter,"reason:""not planned""",closed-not-planned,2023,3
+deezer/spleeter,"reason:""not planned""",closed-not-planned,2024,1
+deezer/spleeter,"reason:""not planned""",closed-not-planned,2025,0
+deezer/spleeter,"reason:""not planned""",closed-not-planned,2026,1
+deezer/spleeter,reason:completed,closed-completed,2023,12
+deezer/spleeter,reason:completed,closed-completed,2024,1
+deezer/spleeter,reason:completed,closed-completed,2025,1
+deezer/spleeter,reason:completed,closed-completed,2026,0
+lucidrains/vit-pytorch,"label:""invalid""",invalid,2023,0
+lucidrains/vit-pytorch,"label:""invalid""",invalid,2024,0
+lucidrains/vit-pytorch,"label:""invalid""",invalid,2025,0
+lucidrains/vit-pytorch,"label:""invalid""",invalid,2026,0
+lucidrains/vit-pytorch,"label:""wontfix""",declined,2023,0
+lucidrains/vit-pytorch,"label:""wontfix""",declined,2024,0
+lucidrains/vit-pytorch,"label:""wontfix""",declined,2025,0
+lucidrains/vit-pytorch,"label:""wontfix""",declined,2026,0
+lucidrains/vit-pytorch,"reason:""not planned""",closed-not-planned,2023,0
+lucidrains/vit-pytorch,"reason:""not planned""",closed-not-planned,2024,0
+lucidrains/vit-pytorch,"reason:""not planned""",closed-not-planned,2025,0
+lucidrains/vit-pytorch,"reason:""not planned""",closed-not-planned,2026,0
+lucidrains/vit-pytorch,reason:completed,closed-completed,2023,19
+lucidrains/vit-pytorch,reason:completed,closed-completed,2024,11
+lucidrains/vit-pytorch,reason:completed,closed-completed,2025,4
+lucidrains/vit-pytorch,reason:completed,closed-completed,2026,5
+posquit0/Awesome-CV,"label:"":pray: invalid""",invalid,2023,0
+posquit0/Awesome-CV,"label:"":pray: invalid""",invalid,2024,0
+posquit0/Awesome-CV,"label:"":pray: invalid""",invalid,2025,0
+posquit0/Awesome-CV,"label:"":pray: invalid""",invalid,2026,0
+posquit0/Awesome-CV,"label:"":pray: wontfix""",declined,2023,1
+posquit0/Awesome-CV,"label:"":pray: wontfix""",declined,2024,0
+posquit0/Awesome-CV,"label:"":pray: wontfix""",declined,2025,0
+posquit0/Awesome-CV,"label:"":pray: wontfix""",declined,2026,0
+posquit0/Awesome-CV,"reason:""not planned""",closed-not-planned,2023,2
+posquit0/Awesome-CV,"reason:""not planned""",closed-not-planned,2024,1
+posquit0/Awesome-CV,"reason:""not planned""",closed-not-planned,2025,1
+posquit0/Awesome-CV,"reason:""not planned""",closed-not-planned,2026,1
+posquit0/Awesome-CV,reason:completed,closed-completed,2023,11
+posquit0/Awesome-CV,reason:completed,closed-completed,2024,12
+posquit0/Awesome-CV,reason:completed,closed-completed,2025,7
+posquit0/Awesome-CV,reason:completed,closed-completed,2026,5
+stretchr/testify,"label:""AI slop""",ai-junk,2023,0
+stretchr/testify,"label:""AI slop""",ai-junk,2024,0
+stretchr/testify,"label:""AI slop""",ai-junk,2025,0
+stretchr/testify,"label:""AI slop""",ai-junk,2026,0
+stretchr/testify,"label:""rejected/invalid""",invalid,2023,9
+stretchr/testify,"label:""rejected/invalid""",invalid,2024,1
+stretchr/testify,"label:""rejected/invalid""",invalid,2025,3
+stretchr/testify,"label:""rejected/invalid""",invalid,2026,0
+stretchr/testify,"label:""wontfix""",declined,2023,3
+stretchr/testify,"label:""wontfix""",declined,2024,2
+stretchr/testify,"label:""wontfix""",declined,2025,2
+stretchr/testify,"label:""wontfix""",declined,2026,0
+stretchr/testify,"reason:""not planned""",closed-not-planned,2023,17
+stretchr/testify,"reason:""not planned""",closed-not-planned,2024,21
+stretchr/testify,"reason:""not planned""",closed-not-planned,2025,6
+stretchr/testify,"reason:""not planned""",closed-not-planned,2026,3
+stretchr/testify,reason:completed,closed-completed,2023,41
+stretchr/testify,reason:completed,closed-completed,2024,24
+stretchr/testify,reason:completed,closed-completed,2025,15
+stretchr/testify,reason:completed,closed-completed,2026,2
+google/skills,"label:""invalid""",invalid,2023,0
+google/skills,"label:""invalid""",invalid,2024,0
+google/skills,"label:""invalid""",invalid,2025,0
+google/skills,"label:""invalid""",invalid,2026,0
+google/skills,"label:""wontfix""",declined,2023,0
+google/skills,"label:""wontfix""",declined,2024,0
+google/skills,"label:""wontfix""",declined,2025,0
+google/skills,"label:""wontfix""",declined,2026,0
+google/skills,"reason:""not planned""",closed-not-planned,2023,0
+google/skills,"reason:""not planned""",closed-not-planned,2024,0
+google/skills,"reason:""not planned""",closed-not-planned,2025,0
+google/skills,"reason:""not planned""",closed-not-planned,2026,5
+google/skills,reason:completed,closed-completed,2023,0
+google/skills,reason:completed,closed-completed,2024,0
+google/skills,reason:completed,closed-completed,2025,0
+google/skills,reason:completed,closed-completed,2026,30
+tree-sitter/tree-sitter,"label:""invalid""",invalid,2023,0
+tree-sitter/tree-sitter,"label:""invalid""",invalid,2024,7
+tree-sitter/tree-sitter,"label:""invalid""",invalid,2025,6
+tree-sitter/tree-sitter,"label:""invalid""",invalid,2026,12
+tree-sitter/tree-sitter,"label:""spam""",spam,2023,0
+tree-sitter/tree-sitter,"label:""spam""",spam,2024,0
+tree-sitter/tree-sitter,"label:""spam""",spam,2025,47
+tree-sitter/tree-sitter,"label:""spam""",spam,2026,28
+tree-sitter/tree-sitter,"label:""wontfix""",declined,2023,6
+tree-sitter/tree-sitter,"label:""wontfix""",declined,2024,9
+tree-sitter/tree-sitter,"label:""wontfix""",declined,2025,6
+tree-sitter/tree-sitter,"label:""wontfix""",declined,2026,4
+tree-sitter/tree-sitter,"reason:""not planned""",closed-not-planned,2023,39
+tree-sitter/tree-sitter,"reason:""not planned""",closed-not-planned,2024,89
+tree-sitter/tree-sitter,"reason:""not planned""",closed-not-planned,2025,93
+tree-sitter/tree-sitter,"reason:""not planned""",closed-not-planned,2026,71
+tree-sitter/tree-sitter,reason:completed,closed-completed,2023,192
+tree-sitter/tree-sitter,reason:completed,closed-completed,2024,175
+tree-sitter/tree-sitter,reason:completed,closed-completed,2025,128
+tree-sitter/tree-sitter,reason:completed,closed-completed,2026,106
+google/elephant-goldfish-model,"reason:""not planned""",closed-not-planned,2023,0
+google/elephant-goldfish-model,"reason:""not planned""",closed-not-planned,2024,0
+google/elephant-goldfish-model,"reason:""not planned""",closed-not-planned,2025,0
+google/elephant-goldfish-model,"reason:""not planned""",closed-not-planned,2026,35
+google/elephant-goldfish-model,reason:completed,closed-completed,2023,0
+google/elephant-goldfish-model,reason:completed,closed-completed,2024,0
+google/elephant-goldfish-model,reason:completed,closed-completed,2025,0
+google/elephant-goldfish-model,reason:completed,closed-completed,2026,72
+vuejs/core,"label:""invalid""",invalid,2023,0
+vuejs/core,"label:""invalid""",invalid,2024,0
+vuejs/core,"label:""invalid""",invalid,2025,1
+vuejs/core,"label:""invalid""",invalid,2026,2
+vuejs/core,"label:""wontfix""",declined,2023,3
+vuejs/core,"label:""wontfix""",declined,2024,1
+vuejs/core,"label:""wontfix""",declined,2025,0
+vuejs/core,"label:""wontfix""",declined,2026,0
+vuejs/core,"reason:""not planned""",closed-not-planned,2023,132
+vuejs/core,"reason:""not planned""",closed-not-planned,2024,197
+vuejs/core,"reason:""not planned""",closed-not-planned,2025,49
+vuejs/core,"reason:""not planned""",closed-not-planned,2026,31
+vuejs/core,reason:completed,closed-completed,2023,646
+vuejs/core,reason:completed,closed-completed,2024,595
+vuejs/core,reason:completed,closed-completed,2025,277
+vuejs/core,reason:completed,closed-completed,2026,261
+tensorflow/models,"reason:""not planned""",closed-not-planned,2023,5
+tensorflow/models,"reason:""not planned""",closed-not-planned,2024,1
+tensorflow/models,"reason:""not planned""",closed-not-planned,2025,0
+tensorflow/models,"reason:""not planned""",closed-not-planned,2026,0
+tensorflow/models,reason:completed,closed-completed,2023,121
+tensorflow/models,reason:completed,closed-completed,2024,48
+tensorflow/models,reason:completed,closed-completed,2025,12
+tensorflow/models,reason:completed,closed-completed,2026,4
+warpdotdev/warp,"reason:""not planned""",closed-not-planned,2023,400
+warpdotdev/warp,"reason:""not planned""",closed-not-planned,2024,336
+warpdotdev/warp,"reason:""not planned""",closed-not-planned,2025,688
+warpdotdev/warp,"reason:""not planned""",closed-not-planned,2026,200
+warpdotdev/warp,reason:completed,closed-completed,2023,641
+warpdotdev/warp,reason:completed,closed-completed,2024,671
+warpdotdev/warp,reason:completed,closed-completed,2025,822
+warpdotdev/warp,reason:completed,closed-completed,2026,848
+vsouza/awesome-ios,"label:""invalid""",invalid,2023,0
+vsouza/awesome-ios,"label:""invalid""",invalid,2024,0
+vsouza/awesome-ios,"label:""invalid""",invalid,2025,0
+vsouza/awesome-ios,"label:""invalid""",invalid,2026,0
+vsouza/awesome-ios,"label:""wontfix""",declined,2023,0
+vsouza/awesome-ios,"label:""wontfix""",declined,2024,0
+vsouza/awesome-ios,"label:""wontfix""",declined,2025,0
+vsouza/awesome-ios,"label:""wontfix""",declined,2026,0
+vsouza/awesome-ios,"reason:""not planned""",closed-not-planned,2023,4
+vsouza/awesome-ios,"reason:""not planned""",closed-not-planned,2024,2
+vsouza/awesome-ios,"reason:""not planned""",closed-not-planned,2025,0
+vsouza/awesome-ios,"reason:""not planned""",closed-not-planned,2026,0
+vsouza/awesome-ios,reason:completed,closed-completed,2023,11
+vsouza/awesome-ios,reason:completed,closed-completed,2024,8
+vsouza/awesome-ios,reason:completed,closed-completed,2025,8
+vsouza/awesome-ios,reason:completed,closed-completed,2026,6
+ageitgey/face_recognition,"label:""invalid""",invalid,2023,0
+ageitgey/face_recognition,"label:""invalid""",invalid,2024,0
+ageitgey/face_recognition,"label:""invalid""",invalid,2025,0
+ageitgey/face_recognition,"label:""invalid""",invalid,2026,0
+ageitgey/face_recognition,"label:""wontfix""",declined,2023,0
+ageitgey/face_recognition,"label:""wontfix""",declined,2024,0
+ageitgey/face_recognition,"label:""wontfix""",declined,2025,0
+ageitgey/face_recognition,"label:""wontfix""",declined,2026,0
+ageitgey/face_recognition,"reason:""not planned""",closed-not-planned,2023,0
+ageitgey/face_recognition,"reason:""not planned""",closed-not-planned,2024,1
+ageitgey/face_recognition,"reason:""not planned""",closed-not-planned,2025,0
+ageitgey/face_recognition,"reason:""not planned""",closed-not-planned,2026,0
+ageitgey/face_recognition,reason:completed,closed-completed,2023,10
+ageitgey/face_recognition,reason:completed,closed-completed,2024,5
+ageitgey/face_recognition,reason:completed,closed-completed,2025,8
+ageitgey/face_recognition,reason:completed,closed-completed,2026,2
+ChromeDevTools/chrome-devtools-mcp,"reason:""not planned""",closed-not-planned,2023,0
+ChromeDevTools/chrome-devtools-mcp,"reason:""not planned""",closed-not-planned,2024,0
+ChromeDevTools/chrome-devtools-mcp,"reason:""not planned""",closed-not-planned,2025,50
+ChromeDevTools/chrome-devtools-mcp,"reason:""not planned""",closed-not-planned,2026,119
+ChromeDevTools/chrome-devtools-mcp,reason:completed,closed-completed,2023,0
+ChromeDevTools/chrome-devtools-mcp,reason:completed,closed-completed,2024,0
+ChromeDevTools/chrome-devtools-mcp,reason:completed,closed-completed,2025,143
+ChromeDevTools/chrome-devtools-mcp,reason:completed,closed-completed,2026,342
+lodash/lodash,"label:""invalid""",invalid,2023,10
+lodash/lodash,"label:""invalid""",invalid,2024,9
+lodash/lodash,"label:""invalid""",invalid,2025,1
+lodash/lodash,"label:""invalid""",invalid,2026,8
+lodash/lodash,"label:""wontfix""",declined,2023,1
+lodash/lodash,"label:""wontfix""",declined,2024,5
+lodash/lodash,"label:""wontfix""",declined,2025,3
+lodash/lodash,"label:""wontfix""",declined,2026,0
+lodash/lodash,"reason:""not planned""",closed-not-planned,2023,8
+lodash/lodash,"reason:""not planned""",closed-not-planned,2024,15
+lodash/lodash,"reason:""not planned""",closed-not-planned,2025,7
+lodash/lodash,"reason:""not planned""",closed-not-planned,2026,10
+lodash/lodash,reason:completed,closed-completed,2023,115
+lodash/lodash,reason:completed,closed-completed,2024,49
+lodash/lodash,reason:completed,closed-completed,2025,23
+lodash/lodash,reason:completed,closed-completed,2026,12
+x64dbg/x64dbg,"reason:""not planned""",closed-not-planned,2023,3
+x64dbg/x64dbg,"reason:""not planned""",closed-not-planned,2024,2
+x64dbg/x64dbg,"reason:""not planned""",closed-not-planned,2025,1
+x64dbg/x64dbg,"reason:""not planned""",closed-not-planned,2026,1
+x64dbg/x64dbg,reason:completed,closed-completed,2023,131
+x64dbg/x64dbg,reason:completed,closed-completed,2024,74
+x64dbg/x64dbg,reason:completed,closed-completed,2025,112
+x64dbg/x64dbg,reason:completed,closed-completed,2026,49
+sindresorhus/awesome-nodejs,"label:""invalid""",invalid,2023,0
+sindresorhus/awesome-nodejs,"label:""invalid""",invalid,2024,0
+sindresorhus/awesome-nodejs,"label:""invalid""",invalid,2025,0
+sindresorhus/awesome-nodejs,"label:""invalid""",invalid,2026,0
+sindresorhus/awesome-nodejs,"label:""wontfix""",declined,2023,0
+sindresorhus/awesome-nodejs,"label:""wontfix""",declined,2024,0
+sindresorhus/awesome-nodejs,"label:""wontfix""",declined,2025,0
+sindresorhus/awesome-nodejs,"label:""wontfix""",declined,2026,0
+sindresorhus/awesome-nodejs,"reason:""not planned""",closed-not-planned,2023,1
+sindresorhus/awesome-nodejs,"reason:""not planned""",closed-not-planned,2024,0
+sindresorhus/awesome-nodejs,"reason:""not planned""",closed-not-planned,2025,0
+sindresorhus/awesome-nodejs,"reason:""not planned""",closed-not-planned,2026,0
+sindresorhus/awesome-nodejs,reason:completed,closed-completed,2023,2
+sindresorhus/awesome-nodejs,reason:completed,closed-completed,2024,0
+sindresorhus/awesome-nodejs,reason:completed,closed-completed,2025,2
+sindresorhus/awesome-nodejs,reason:completed,closed-completed,2026,0
+sharkdp/bat,"label:""invalid""",invalid,2023,0
+sharkdp/bat,"label:""invalid""",invalid,2024,1
+sharkdp/bat,"label:""invalid""",invalid,2025,0
+sharkdp/bat,"label:""invalid""",invalid,2026,0
+sharkdp/bat,"label:""spam""",spam,2023,0
+sharkdp/bat,"label:""spam""",spam,2024,0
+sharkdp/bat,"label:""spam""",spam,2025,0
+sharkdp/bat,"label:""spam""",spam,2026,0
+sharkdp/bat,"label:""wontfix""",declined,2023,0
+sharkdp/bat,"label:""wontfix""",declined,2024,0
+sharkdp/bat,"label:""wontfix""",declined,2025,4
+sharkdp/bat,"label:""wontfix""",declined,2026,0
+sharkdp/bat,"reason:""not planned""",closed-not-planned,2023,9
+sharkdp/bat,"reason:""not planned""",closed-not-planned,2024,4
+sharkdp/bat,"reason:""not planned""",closed-not-planned,2025,11
+sharkdp/bat,"reason:""not planned""",closed-not-planned,2026,7
+sharkdp/bat,reason:completed,closed-completed,2023,74
+sharkdp/bat,reason:completed,closed-completed,2024,69
+sharkdp/bat,reason:completed,closed-completed,2025,72
+sharkdp/bat,reason:completed,closed-completed,2026,49
+electron/electron,"label:""ai-pr""",ai-junk,2023,0
+electron/electron,"label:""ai-pr""",ai-junk,2024,0
+electron/electron,"label:""ai-pr""",ai-junk,2025,0
+electron/electron,"label:""ai-pr""",ai-junk,2026,0
+electron/electron,"label:""invalid""",invalid,2023,9
+electron/electron,"label:""invalid""",invalid,2024,6
+electron/electron,"label:""invalid""",invalid,2025,32
+electron/electron,"label:""invalid""",invalid,2026,4
+electron/electron,"label:""status/wontfix 🚫""",declined,2023,3
+electron/electron,"label:""status/wontfix 🚫""",declined,2024,1
+electron/electron,"label:""status/wontfix 🚫""",declined,2025,0
+electron/electron,"label:""status/wontfix 🚫""",declined,2026,0
+electron/electron,"reason:""not planned""",closed-not-planned,2023,823
+electron/electron,"reason:""not planned""",closed-not-planned,2024,693
+electron/electron,"reason:""not planned""",closed-not-planned,2025,474
+electron/electron,"reason:""not planned""",closed-not-planned,2026,224
+electron/electron,reason:completed,closed-completed,2023,448
+electron/electron,reason:completed,closed-completed,2024,464
+electron/electron,reason:completed,closed-completed,2025,376
+electron/electron,reason:completed,closed-completed,2026,339
+shadcn-ui/ui,"label:""invalid""",invalid,2023,0
+shadcn-ui/ui,"label:""invalid""",invalid,2024,0
+shadcn-ui/ui,"label:""invalid""",invalid,2025,0
+shadcn-ui/ui,"label:""invalid""",invalid,2026,0
+shadcn-ui/ui,"label:""wontfix""",declined,2023,0
+shadcn-ui/ui,"label:""wontfix""",declined,2024,0
+shadcn-ui/ui,"label:""wontfix""",declined,2025,0
+shadcn-ui/ui,"label:""wontfix""",declined,2026,0
+shadcn-ui/ui,"reason:""not planned""",closed-not-planned,2023,25
+shadcn-ui/ui,"reason:""not planned""",closed-not-planned,2024,517
+shadcn-ui/ui,"reason:""not planned""",closed-not-planned,2025,562
+shadcn-ui/ui,"reason:""not planned""",closed-not-planned,2026,8
+shadcn-ui/ui,reason:completed,closed-completed,2023,1184
+shadcn-ui/ui,reason:completed,closed-completed,2024,816
+shadcn-ui/ui,reason:completed,closed-completed,2025,389
+shadcn-ui/ui,reason:completed,closed-completed,2026,148
+vllm-project/vllm,"label:""closed-as-slop""",ai-junk,2023,0
+vllm-project/vllm,"label:""closed-as-slop""",ai-junk,2024,0
+vllm-project/vllm,"label:""closed-as-slop""",ai-junk,2025,0
+vllm-project/vllm,"label:""closed-as-slop""",ai-junk,2026,1
+vllm-project/vllm,"reason:""not planned""",closed-not-planned,2023,341
+vllm-project/vllm,"reason:""not planned""",closed-not-planned,2024,1961
+vllm-project/vllm,"reason:""not planned""",closed-not-planned,2025,3532
+vllm-project/vllm,"reason:""not planned""",closed-not-planned,2026,1837
+vllm-project/vllm,reason:completed,closed-completed,2023,1086
+vllm-project/vllm,reason:completed,closed-completed,2024,2360
+vllm-project/vllm,reason:completed,closed-completed,2025,3261
+vllm-project/vllm,reason:completed,closed-completed,2026,2990
+mvanhorn/last30days-skill,"label:""invalid""",invalid,2023,0
+mvanhorn/last30days-skill,"label:""invalid""",invalid,2024,0
+mvanhorn/last30days-skill,"label:""invalid""",invalid,2025,0
+mvanhorn/last30days-skill,"label:""invalid""",invalid,2026,0
+mvanhorn/last30days-skill,"label:""wontfix""",declined,2023,0
+mvanhorn/last30days-skill,"label:""wontfix""",declined,2024,0
+mvanhorn/last30days-skill,"label:""wontfix""",declined,2025,0
+mvanhorn/last30days-skill,"label:""wontfix""",declined,2026,0
+mvanhorn/last30days-skill,"reason:""not planned""",closed-not-planned,2023,0
+mvanhorn/last30days-skill,"reason:""not planned""",closed-not-planned,2024,0
+mvanhorn/last30days-skill,"reason:""not planned""",closed-not-planned,2025,0
+mvanhorn/last30days-skill,"reason:""not planned""",closed-not-planned,2026,34
+mvanhorn/last30days-skill,reason:completed,closed-completed,2023,0
+mvanhorn/last30days-skill,reason:completed,closed-completed,2024,0
+mvanhorn/last30days-skill,reason:completed,closed-completed,2025,0
+mvanhorn/last30days-skill,reason:completed,closed-completed,2026,300
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""invalid""",invalid,2023,0
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""invalid""",invalid,2024,0
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""invalid""",invalid,2025,0
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""invalid""",invalid,2026,5
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""wontfix""",declined,2023,0
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""wontfix""",declined,2024,0
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""wontfix""",declined,2025,0
+nextlevelbuilder/ui-ux-pro-max-skill,"label:""wontfix""",declined,2026,1
+nextlevelbuilder/ui-ux-pro-max-skill,"reason:""not planned""",closed-not-planned,2023,0
+nextlevelbuilder/ui-ux-pro-max-skill,"reason:""not planned""",closed-not-planned,2024,0
+nextlevelbuilder/ui-ux-pro-max-skill,"reason:""not planned""",closed-not-planned,2025,0
+nextlevelbuilder/ui-ux-pro-max-skill,"reason:""not planned""",closed-not-planned,2026,42
+nextlevelbuilder/ui-ux-pro-max-skill,reason:completed,closed-completed,2023,0
+nextlevelbuilder/ui-ux-pro-max-skill,reason:completed,closed-completed,2024,0
+nextlevelbuilder/ui-ux-pro-max-skill,reason:completed,closed-completed,2025,6
+nextlevelbuilder/ui-ux-pro-max-skill,reason:completed,closed-completed,2026,129
+zed-industries/zed,"reason:""not planned""",closed-not-planned,2023,172
+zed-industries/zed,"reason:""not planned""",closed-not-planned,2024,1784
+zed-industries/zed,"reason:""not planned""",closed-not-planned,2025,1553
+zed-industries/zed,"reason:""not planned""",closed-not-planned,2026,1682
+zed-industries/zed,reason:completed,closed-completed,2023,1056
+zed-industries/zed,reason:completed,closed-completed,2024,4872
+zed-industries/zed,reason:completed,closed-completed,2025,4519
+zed-industries/zed,reason:completed,closed-completed,2026,2626
+lobehub/lobehub,"label:""invalid""",invalid,2023,0
+lobehub/lobehub,"label:""invalid""",invalid,2024,0
+lobehub/lobehub,"label:""invalid""",invalid,2025,0
+lobehub/lobehub,"label:""invalid""",invalid,2026,14
+lobehub/lobehub,"label:""wontfix""",declined,2023,0
+lobehub/lobehub,"label:""wontfix""",declined,2024,0
+lobehub/lobehub,"label:""wontfix""",declined,2025,2
+lobehub/lobehub,"label:""wontfix""",declined,2026,2
+lobehub/lobehub,"reason:""not planned""",closed-not-planned,2023,53
+lobehub/lobehub,"reason:""not planned""",closed-not-planned,2024,296
+lobehub/lobehub,"reason:""not planned""",closed-not-planned,2025,438
+lobehub/lobehub,"reason:""not planned""",closed-not-planned,2026,567
+lobehub/lobehub,reason:completed,closed-completed,2023,390
+lobehub/lobehub,reason:completed,closed-completed,2024,1816
+lobehub/lobehub,reason:completed,closed-completed,2025,1879
+lobehub/lobehub,reason:completed,closed-completed,2026,656
+666ghj/MiroFish,"label:""invalid""",invalid,2023,0
+666ghj/MiroFish,"label:""invalid""",invalid,2024,0
+666ghj/MiroFish,"label:""invalid""",invalid,2025,0
+666ghj/MiroFish,"label:""invalid""",invalid,2026,46
+666ghj/MiroFish,"label:""wontfix""",declined,2023,0
+666ghj/MiroFish,"label:""wontfix""",declined,2024,0
+666ghj/MiroFish,"label:""wontfix""",declined,2025,0
+666ghj/MiroFish,"label:""wontfix""",declined,2026,5
+666ghj/MiroFish,"reason:""not planned""",closed-not-planned,2023,0
+666ghj/MiroFish,"reason:""not planned""",closed-not-planned,2024,0
+666ghj/MiroFish,"reason:""not planned""",closed-not-planned,2025,0
+666ghj/MiroFish,"reason:""not planned""",closed-not-planned,2026,62
+666ghj/MiroFish,reason:completed,closed-completed,2023,0
+666ghj/MiroFish,reason:completed,closed-completed,2024,0
+666ghj/MiroFish,reason:completed,closed-completed,2025,5
+666ghj/MiroFish,reason:completed,closed-completed,2026,260
+macrozheng/mall,"label:""invalid""",invalid,2023,0
+macrozheng/mall,"label:""invalid""",invalid,2024,0
+macrozheng/mall,"label:""invalid""",invalid,2025,0
+macrozheng/mall,"label:""invalid""",invalid,2026,0
+macrozheng/mall,"label:""wontfix""",declined,2023,0
+macrozheng/mall,"label:""wontfix""",declined,2024,0
+macrozheng/mall,"label:""wontfix""",declined,2025,0
+macrozheng/mall,"label:""wontfix""",declined,2026,0
+macrozheng/mall,"reason:""not planned""",closed-not-planned,2023,0
+macrozheng/mall,"reason:""not planned""",closed-not-planned,2024,0
+macrozheng/mall,"reason:""not planned""",closed-not-planned,2025,0
+macrozheng/mall,"reason:""not planned""",closed-not-planned,2026,0
+macrozheng/mall,reason:completed,closed-completed,2023,32
+macrozheng/mall,reason:completed,closed-completed,2024,15
+macrozheng/mall,reason:completed,closed-completed,2025,11
+macrozheng/mall,reason:completed,closed-completed,2026,22
+Significant-Gravitas/AutoGPT,"label:""invalid""",invalid,2023,16
+Significant-Gravitas/AutoGPT,"label:""invalid""",invalid,2024,0
+Significant-Gravitas/AutoGPT,"label:""invalid""",invalid,2025,0
+Significant-Gravitas/AutoGPT,"label:""invalid""",invalid,2026,3
+Significant-Gravitas/AutoGPT,"label:""wontfix""",declined,2023,6
+Significant-Gravitas/AutoGPT,"label:""wontfix""",declined,2024,0
+Significant-Gravitas/AutoGPT,"label:""wontfix""",declined,2025,0
+Significant-Gravitas/AutoGPT,"label:""wontfix""",declined,2026,0
+Significant-Gravitas/AutoGPT,"reason:""not planned""",closed-not-planned,2023,937
+Significant-Gravitas/AutoGPT,"reason:""not planned""",closed-not-planned,2024,264
+Significant-Gravitas/AutoGPT,"reason:""not planned""",closed-not-planned,2025,101
+Significant-Gravitas/AutoGPT,"reason:""not planned""",closed-not-planned,2026,118
+Significant-Gravitas/AutoGPT,reason:completed,closed-completed,2023,1145
+Significant-Gravitas/AutoGPT,reason:completed,closed-completed,2024,662
+Significant-Gravitas/AutoGPT,reason:completed,closed-completed,2025,477
+Significant-Gravitas/AutoGPT,reason:completed,closed-completed,2026,507
