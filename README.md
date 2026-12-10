@@ -20,6 +20,48 @@ volunteer time. ReportTruth has two parts:
 
 ---
 
+## Architecture
+
+![ReportTruth architecture: the GitHub Action pipeline on top, the benchmark dataset and evaluation pipeline below, with the benchmark scoring the tool](docs/architecture.svg)
+
+ReportTruth has two independent pipelines. The benchmark measures the tool, and it can
+measure any other triage tool the same way.
+
+### Tool (GitHub Action)
+
+A Docker container action that runs a .NET 10 command-line app on every `opened`, `edited`
+or `reopened` issue event.
+
+| Step | Component | What it does |
+|---|---|---|
+| 1. Read | `ActionRunner` ([ReportTruth.GitHub](tool/src/ReportTruth.GitHub)) | Reads the event payload and action inputs (`label-prefix`, `require-repro-link`, `add-labels`, `dry-run`) |
+| 2. Clean | `IssueText` ([ReportTruth.Core](tool/src/ReportTruth.Core)) | Removes issue-template text: HTML comments, unfilled fields, `_No response_`, checklists and headings |
+| 3. Classify | `Triage` | Labels the report as bug, security, feature or question. Features and questions are not checked. |
+| 4. Check | `Triage` | Runs rule-based checks: affected version, steps to reproduce, expected vs actual behaviour, error output, environment, and, for security claims, proof of concept and impact. Each finding records its reason and the evidence. |
+| 5. Write | `CommentRenderer` | Writes one polite comment listing only what is missing, with a "What was checked" table |
+| 6. Plan | `Planner` | Works out the minimum changes: create or update the comment (found by a hidden marker), add or remove `reporttruth/` labels |
+| 7. Apply | `GitHubIssueApi` | Calls the GitHub REST API, or only logs the plan in dry-run mode |
+
+**Safety by design:** `Planner` can only produce four kinds of action: create comment, update
+comment, add labels, remove label. There is no code path that closes, locks or deletes an
+issue, and a test checks this. Labels without the `reporttruth/` prefix are never touched.
+
+Outputs: `verdict` (`complete`, `needs-info`, `empty`, `not-applicable`) and `kind`, so later
+workflow steps can use the result.
+
+### Benchmark (ReportTruth Bench)
+
+| Stage | Location | What it does |
+|---|---|---|
+| Sources | — | HackerOne publicly disclosed reports, GitHub issues with maintainer labels, curl CVE advisories (OSV format), the Hugging Face HackerOne dataset |
+| Fetch | [`dataset/*.py`](dataset/) | Collects metadata and labels within rate limits |
+| Index | [`dataset/index/`](dataset/index/) | One row per report: IDs, platform state, CWE, fix commits. No report bodies; reporters are never named. |
+| Label | [`dataset/LABELING.md`](dataset/LABELING.md) | Validity, invalid reason and documented AI involvement (never guessed from writing style), with human review |
+| Execute | [`bench/exec/`](bench/exec/) | Builds the project at the vulnerable and fixed commits with AddressSanitizer, then runs the check in a network-less, throwaway container with all capabilities dropped. Results are `differential` (behaviour differs) or `sanitizer-confirmed` (a memory error on the vulnerable build only). |
+| Evaluate | — | T1 validity triage, T2 execution validation, T3 invalid-reason classification, always against a random baseline |
+
+The full dataset design is in [DATASET_PLAN.md](DATASET_PLAN.md).
+
 ## Use the GitHub Action
 
 Add `.github/workflows/reporttruth.yml` to your repository:
@@ -63,48 +105,6 @@ An example of the comment it posts:
 > <sub>Automated completeness check by ReportTruth. It does not judge whether the problem is real, and it never closes issues. A maintainer decides.</sub>
 
 Details, options and the command-line tool: [tool/README.md](tool/README.md).
-
-## Architecture
-
-![ReportTruth architecture: the GitHub Action pipeline on top, the benchmark dataset and evaluation pipeline below, with the benchmark scoring the tool](docs/architecture.svg)
-
-ReportTruth has two independent pipelines. The benchmark measures the tool, and it can
-measure any other triage tool the same way.
-
-### Tool (GitHub Action)
-
-A Docker container action that runs a .NET 10 command-line app on every `opened`, `edited`
-or `reopened` issue event.
-
-| Step | Component | What it does |
-|---|---|---|
-| 1. Read | `ActionRunner` ([ReportTruth.GitHub](tool/src/ReportTruth.GitHub)) | Reads the event payload and action inputs (`label-prefix`, `require-repro-link`, `add-labels`, `dry-run`) |
-| 2. Clean | `IssueText` ([ReportTruth.Core](tool/src/ReportTruth.Core)) | Removes issue-template text: HTML comments, unfilled fields, `_No response_`, checklists and headings |
-| 3. Classify | `Triage` | Labels the report as bug, security, feature or question. Features and questions are not checked. |
-| 4. Check | `Triage` | Runs rule-based checks: affected version, steps to reproduce, expected vs actual behaviour, error output, environment, and, for security claims, proof of concept and impact. Each finding records its reason and the evidence. |
-| 5. Write | `CommentRenderer` | Writes one polite comment listing only what is missing, with a "What was checked" table |
-| 6. Plan | `Planner` | Works out the minimum changes: create or update the comment (found by a hidden marker), add or remove `reporttruth/` labels |
-| 7. Apply | `GitHubIssueApi` | Calls the GitHub REST API, or only logs the plan in dry-run mode |
-
-**Safety by design:** `Planner` can only produce four kinds of action: create comment, update
-comment, add labels, remove label. There is no code path that closes, locks or deletes an
-issue, and a test checks this. Labels without the `reporttruth/` prefix are never touched.
-
-Outputs: `verdict` (`complete`, `needs-info`, `empty`, `not-applicable`) and `kind`, so later
-workflow steps can use the result.
-
-### Benchmark (ReportTruth Bench)
-
-| Stage | Location | What it does |
-|---|---|---|
-| Sources | — | HackerOne publicly disclosed reports, GitHub issues with maintainer labels, curl CVE advisories (OSV format), the Hugging Face HackerOne dataset |
-| Fetch | [`dataset/*.py`](dataset/) | Collects metadata and labels within rate limits |
-| Index | [`dataset/index/`](dataset/index/) | One row per report: IDs, platform state, CWE, fix commits. No report bodies; reporters are never named. |
-| Label | [`dataset/LABELING.md`](dataset/LABELING.md) | Validity, invalid reason and documented AI involvement (never guessed from writing style), with human review |
-| Execute | [`bench/exec/`](bench/exec/) | Builds the project at the vulnerable and fixed commits with AddressSanitizer, then runs the check in a network-less, throwaway container with all capabilities dropped. Results are `differential` (behaviour differs) or `sanitizer-confirmed` (a memory error on the vulnerable build only). |
-| Evaluate | — | T1 validity triage, T2 execution validation, T3 invalid-reason classification, always against a random baseline |
-
-The full dataset design is in [DATASET_PLAN.md](DATASET_PLAN.md).
 
 ## What we found so far
 
