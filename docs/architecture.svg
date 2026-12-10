@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>ReportTruth architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+    <style>
+      .t  { font-size: 15px; font-weight: 600; fill: #1f2328; text-anchor: middle; }
+      .s  { font-size: 12.5px; fill: #424a53; text-anchor: middle; }
+      .m  { font-family: ui-monospace, Consolas, monospace; font-size: 12px; fill: #424a53; text-anchor: middle; }
+      .lane { font-size: 17px; font-weight: 700; }
+      .box { fill: #ffffff; stroke-width: 1.5; rx: 8; }
+      .ln  { stroke: #57606a; stroke-width: 1.6; fill: none; marker-end: url(#a); }
+      .note { font-size: 12px; fill: #57606a; font-style: italic; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="760" fill="#ffffff"/>
+  <text x="640" y="40" class="t" style="font-size:22px">ReportTruth architecture</text>
+
+  <!-- ===== Tool lane ===== -->
+  <rect x="20" y="66" width="1240" height="294" rx="12" fill="#eef4ff" stroke="#3b6fd8" stroke-width="1.5"/>
+  <text x="40" y="94" class="lane" fill="#1d4ea8">ReportTruth tool · GitHub Action (.NET 10, Docker container)</text>
+
+  <!-- 1 issue event -->
+  <rect x="40" y="130" width="170" height="150" class="box" stroke="#3b6fd8"/>
+  <text x="125" y="180" class="t">GitHub issue</text>
+  <text x="125" y="204" class="s">event</text>
+  <text x="125" y="228" class="m">opened · edited</text>
+  <text x="125" y="246" class="m">reopened</text>
+
+  <!-- 2 action runner -->
+  <rect x="240" y="130" width="190" height="150" class="box" stroke="#3b6fd8"/>
+  <text x="335" y="172" class="t">ActionRunner</text>
+  <text x="335" y="196" class="s">reads the event payload</text>
+  <text x="335" y="216" class="s">and action inputs</text>
+  <text x="335" y="240" class="m">dry-run · outputs</text>
+  <text x="335" y="258" class="m">ReportTruth.GitHub</text>
+
+  <!-- 3 core -->
+  <rect x="460" y="118" width="420" height="174" rx="10" fill="#dde8ff" stroke="#3b6fd8" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="670" y="138" class="t" style="font-size:13.5px">ReportTruth.Core · rule-based, no AI required</text>
+  <rect x="474" y="150" width="118" height="128" class="box" stroke="#3b6fd8"/>
+  <text x="533" y="184" class="t">IssueText</text>
+  <text x="533" y="208" class="s">strips template</text>
+  <text x="533" y="226" class="s">text, comments,</text>
+  <text x="533" y="244" class="s">empty fields</text>
+  <rect x="604" y="150" width="148" height="128" class="box" stroke="#3b6fd8"/>
+  <text x="678" y="174" class="t">Triage</text>
+  <text x="678" y="194" class="s">classify: bug / security</text>
+  <text x="678" y="212" class="s">feature / question</text>
+  <text x="678" y="232" class="m">version · steps</text>
+  <text x="678" y="248" class="m">expected/actual</text>
+  <text x="678" y="264" class="m">output · env · PoC</text>
+  <rect x="764" y="150" width="104" height="128" class="box" stroke="#3b6fd8"/>
+  <text x="816" y="184" class="t">Comment</text>
+  <text x="816" y="202" class="t">Renderer</text>
+  <text x="816" y="226" class="s">asks for what</text>
+  <text x="816" y="244" class="s">is missing</text>
+
+  <!-- 4 planner -->
+  <rect x="910" y="130" width="150" height="150" class="box" stroke="#3b6fd8"/>
+  <text x="985" y="168" class="t">Planner</text>
+  <text x="985" y="192" class="s">create / update</text>
+  <text x="985" y="210" class="s">one comment</text>
+  <text x="985" y="230" class="s">add / remove labels</text>
+  <text x="985" y="254" class="m">no close action</text>
+
+  <!-- 5 result -->
+  <rect x="1090" y="130" width="150" height="150" class="box" stroke="#3b6fd8"/>
+  <text x="1165" y="168" class="t">GitHub REST API</text>
+  <text x="1165" y="194" class="s">comment, edited</text>
+  <text x="1165" y="212" class="s">in place</text>
+  <text x="1165" y="238" class="m">reporttruth/*</text>
+  <text x="1165" y="256" class="s">labels</text>
+
+  <path d="M210,205 H236" class="ln"/>
+  <path d="M430,205 H470" class="ln"/>
+  <path d="M592,214 H600" class="ln"/>
+  <path d="M752,214 H760" class="ln"/>
+  <path d="M880,205 H906" class="ln"/>
+  <path d="M1060,205 H1086" class="ln"/>
+
+  <rect x="40" y="306" width="1200" height="38" rx="8" fill="#fff8e5" stroke="#d4a72c"/>
+  <text x="640" y="330" class="s" style="fill:#7d4e00;font-size:13.5px">Never closes, locks, deletes or edits issues · touches only labels starting with reporttruth/ · a maintainer always decides</text>
+
+  <!-- ===== Bench lane ===== -->
+  <rect x="20" y="420" width="1240" height="320" rx="12" fill="#ecf8ef" stroke="#2f8f4e" stroke-width="1.5"/>
+  <text x="40" y="448" class="lane" fill="#1f6b39">ReportTruth Bench · dataset and evaluation (Python, Docker)</text>
+
+  <!-- a sources -->
+  <rect x="40" y="474" width="200" height="140" class="box" stroke="#2f8f4e"/>
+  <text x="140" y="502" class="t">Public sources</text>
+  <text x="140" y="528" class="s">HackerOne disclosed reports</text>
+  <text x="140" y="548" class="s">GitHub issues + labels</text>
+  <text x="140" y="568" class="s">curl CVE advisories (OSV)</text>
+  <text x="140" y="588" class="s">HF HackerOne dataset</text>
+
+  <!-- b fetchers -->
+  <rect x="270" y="474" width="170" height="140" class="box" stroke="#2f8f4e"/>
+  <text x="355" y="508" class="t">Fetchers</text>
+  <text x="355" y="532" class="m">dataset/*.py</text>
+  <text x="355" y="556" class="s">metadata and</text>
+  <text x="355" y="574" class="s">labels only,</text>
+  <text x="355" y="592" class="s">rate-limited</text>
+
+  <!-- c index -->
+  <rect x="470" y="474" width="190" height="140" class="box" stroke="#2f8f4e"/>
+  <text x="565" y="508" class="t">Index</text>
+  <text x="565" y="532" class="m">dataset/index/*.csv</text>
+  <text x="565" y="556" class="s">IDs, states, CWEs,</text>
+  <text x="565" y="574" class="s">fix commits</text>
+  <text x="565" y="596" class="s" style="font-weight:600">no bodies, no names</text>
+
+  <!-- d labelling -->
+  <rect x="690" y="474" width="180" height="140" class="box" stroke="#2f8f4e"/>
+  <text x="780" y="508" class="t">Labelling</text>
+  <text x="780" y="532" class="m">LABELING.md</text>
+  <text x="780" y="556" class="s">validity, invalid reason,</text>
+  <text x="780" y="574" class="s">documented AI use</text>
+  <text x="780" y="596" class="s">human review</text>
+
+  <!-- e evaluation -->
+  <rect x="1050" y="474" width="190" height="140" class="box" stroke="#2f8f4e"/>
+  <text x="1145" y="508" class="t">Evaluation</text>
+  <text x="1145" y="532" class="s">T1 validity triage</text>
+  <text x="1145" y="550" class="s">T2 execution validation</text>
+  <text x="1145" y="568" class="s">T3 invalid reason</text>
+  <text x="1145" y="592" class="s">random baseline</text>
+
+  <!-- exec harness -->
+  <rect x="470" y="640" width="400" height="84" class="box" stroke="#2f8f4e"/>
+  <text x="670" y="666" class="t">Execution harness · bench/exec</text>
+  <text x="670" y="688" class="s">Docker builds @vulnerable and @fixed · AddressSanitizer</text>
+  <text x="670" y="708" class="m">--network none · --cap-drop ALL · throwaway</text>
+
+  <path d="M240,544 H266" class="ln"/>
+  <path d="M440,544 H466" class="ln"/>
+  <path d="M660,544 H686" class="ln"/>
+  <path d="M870,544 H1046" class="ln"/>
+  <text x="958" y="536" class="note" text-anchor="middle">labelled reports</text>
+  <path d="M565,614 V636" class="ln"/>
+  <path d="M870,682 H1145 V618" class="ln"/>
+  <text x="1000" y="674" class="note" text-anchor="middle">differential | sanitizer-confirmed</text>
+
+  <!-- scores arrow between lanes -->
+  <path d="M1145,474 V364" class="ln" style="stroke:#8250df;stroke-width:2"/>
+  <text x="1135" y="398" class="note" text-anchor="end" style="fill:#8250df;font-weight:600;font-style:normal">scores the tool (and any other triage tool)</text>
+</svg>

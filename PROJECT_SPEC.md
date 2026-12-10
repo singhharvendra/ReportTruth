@@ -61,6 +61,8 @@ There is no public answer key for checking whether automated report validators a
 
 ## Architecture
 
+![Architecture](docs/architecture.svg)
+
 ```
 Dataset
   public sources → fetchers → index (IDs, labels, metadata; no bodies) → labels
