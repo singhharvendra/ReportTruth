@@ -1,4 +1,6 @@
 # Keeps pinned dependencies current. Every update arrives as a pull request a person reviews.
+# Major versions (for example .NET 10 -> 11, xunit 3 -> 4) need code changes and are
+# upgraded deliberately, so Dependabot proposes only minor and patch updates for them.
 version: 2
 updates:
   - package-ecosystem: github-actions
@@ -9,7 +11,13 @@ updates:
     directories: [/tool, /bench/exec/curl]
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: nuget
     directory: /tool
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
