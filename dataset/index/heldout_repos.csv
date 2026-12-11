@@ -1,0 +1,107 @@
+band,repo,status
+500..999,imgix/imgix.js,skipped (0 eligible accepted)
+500..999,webpack/less-loader,skipped (0 eligible accepted)
+500..999,aaron-bond/better-comments,skipped (0 eligible accepted)
+500..999,CorwinDev/Discord-Bot,skipped (0 eligible accepted)
+500..999,lich0821/ccNexus,"used (3 accepted, 0 rejected)"
+500..999,SenseUnit/dumbproxy,"used (3 accepted, 3 rejected)"
+500..999,sunarya-thito/shadcn_flutter,"used (3 accepted, 3 rejected)"
+500..999,mourner/simpleheat,skipped (0 eligible accepted)
+500..999,Anionex/dsh-vision-toolkit,"used (3 accepted, 3 rejected)"
+500..999,google-deepmind/chex,skipped (1 eligible accepted)
+500..999,aws-samples/hardeneks,skipped (0 eligible accepted)
+500..999,curiousily/AI-Bootcamp,skipped (0 eligible accepted)
+500..999,chatfire-AI/huobao-canvas,skipped (0 eligible accepted)
+500..999,RainbowCookie32/rusty-psn,"used (3 accepted, 3 rejected)"
+500..999,Wieku/danser-go,"used (3 accepted, 3 rejected)"
+500..999,agentm/project-m36,skipped (0 eligible accepted)
+500..999,home-assistant-libs/pytradfri,skipped (0 eligible accepted)
+500..999,AQBot-Desktop/AQBot,skipped (2 eligible accepted)
+500..999,nlewo/nix2container,"used (3 accepted, 1 rejected)"
+500..999,epam/ketcher,"used (3 accepted, 1 rejected)"
+500..999,jan-warchol/selenized,skipped (0 eligible accepted)
+500..999,Modern-CMake-CN/Modern-CMake-zh_CN,skipped (1 eligible accepted)
+500..999,Axolotl-Launcher/Axolotl,"used (3 accepted, 3 rejected)"
+500..999,benct/lovelace-multiple-entity-row,"used (3 accepted, 3 rejected)"
+500..999,Mafyuh/iac,skipped (0 eligible accepted)
+500..999,yashmulgaonkar/halo,skipped (0 eligible accepted)
+500..999,tidev/alloy,skipped (0 eligible accepted)
+500..999,Tarsnap/tarsnap,"used (3 accepted, 2 rejected)"
+500..999,mxkaske/mxkaske.dev,skipped (0 eligible accepted)
+500..999,ghimiresunil/Top-AI-Tools,skipped (0 eligible accepted)
+500..999,opsre/WatchAlert,skipped (0 eligible accepted)
+500..999,chenshuo/typeset,skipped (0 eligible accepted)
+500..999,gmberton/vismatch,skipped (2 eligible accepted)
+500..999,GraphQLSwift/GraphQL,skipped (0 eligible accepted)
+500..999,LGUG2Z/whkd,skipped (0 eligible accepted)
+500..999,dotnet/dotnet-api-docs,"used (3 accepted, 3 rejected)"
+1000..2999,joshmedeski/sesh,"used (3 accepted, 1 rejected)"
+1000..2999,bbernhard/signal-cli-rest-api,"used (3 accepted, 1 rejected)"
+1000..2999,RoaringBitmap/roaring,"used (3 accepted, 0 rejected)"
+1000..2999,slackapi/bolt-js,"used (3 accepted, 3 rejected)"
+1000..2999,wemake-services/wemake-python-styleguide,"used (3 accepted, 3 rejected)"
+1000..2999,TylerYep/torchinfo,"used (3 accepted, 0 rejected)"
+1000..2999,jsynowiec/node-typescript-boilerplate,skipped (0 eligible accepted)
+1000..2999,Detanup01/gbe_fork,"used (3 accepted, 3 rejected)"
+1000..2999,beautifulrem/tdl-next,skipped (0 eligible accepted)
+1000..2999,pwndoc/pwndoc,skipped (0 eligible accepted)
+1000..2999,meta/wdt,skipped (0 eligible accepted)
+1000..2999,spring-projects/spring-data-elasticsearch,"used (3 accepted, 3 rejected)"
+1000..2999,ikas-mc/ContextMenuForWindows11,skipped (1 eligible accepted)
+1000..2999,colinlet/PHP-Interview-QA,skipped (0 eligible accepted)
+1000..2999,haskell/haskell-language-server,"used (3 accepted, 0 rejected)"
+1000..2999,WhatsApp/stickers,skipped (0 eligible accepted)
+1000..2999,composer/ca-bundle,skipped (2 eligible accepted)
+1000..2999,CanineHQ/canine,"used (3 accepted, 0 rejected)"
+1000..2999,react-native-community/cli,"used (3 accepted, 0 rejected)"
+1000..2999,nextcloud/nextcloudpi,skipped (2 eligible accepted)
+1000..2999,posthtml/posthtml,skipped (1 eligible accepted)
+1000..2999,88250/symphony,skipped (0 eligible accepted)
+1000..2999,cporter202/social-media-scraping-apis,skipped (0 eligible accepted)
+1000..2999,babybuddy/babybuddy,"used (3 accepted, 3 rejected)"
+3000..9999,roadrunner-server/roadrunner,"used (3 accepted, 0 rejected)"
+3000..9999,meta/proxygen,skipped (2 eligible accepted)
+3000..9999,nxtrace/NTrace-core,skipped (1 eligible accepted)
+3000..9999,ningzimu/codex-ppt-skill,"used (3 accepted, 0 rejected)"
+3000..9999,kyverno/kyverno,"used (3 accepted, 3 rejected)"
+3000..9999,pqoqubbw/icons,"used (3 accepted, 1 rejected)"
+3000..9999,k8sgpt-ai/k8sgpt,"used (3 accepted, 2 rejected)"
+3000..9999,neon-bindings/neon,skipped (0 eligible accepted)
+3000..9999,homeassistant-ai/ha-mcp,"used (3 accepted, 3 rejected)"
+3000..9999,pinokiocomputer/pinokio,skipped (0 eligible accepted)
+3000..9999,visgl/react-map-gl,"used (3 accepted, 3 rejected)"
+3000..9999,Gentleman-Programming/engram,"used (3 accepted, 3 rejected)"
+3000..9999,op7418/guizang-social-card-skill,skipped (0 eligible accepted)
+3000..9999,twigphp/Twig,"used (3 accepted, 2 rejected)"
+3000..9999,folke/tokyonight.nvim,"used (3 accepted, 3 rejected)"
+3000..9999,n4ze3m/page-assist,"used (3 accepted, 3 rejected)"
+3000..9999,google/model-viewer,"used (3 accepted, 0 rejected)"
+10000..49999,kovidgoyal/kitty,"used (3 accepted, 1 rejected)"
+10000..49999,OpenBMB/ChatDev,"used (3 accepted, 0 rejected)"
+10000..49999,waydabber/BetterDisplay,skipped (0 eligible accepted)
+10000..49999,freestylefly/awesome-gpt-image-2,skipped (0 eligible accepted)
+10000..49999,nginx/nginx,"used (3 accepted, 3 rejected)"
+10000..49999,balena-io/etcher,"used (3 accepted, 2 rejected)"
+10000..49999,typeorm/typeorm,"used (3 accepted, 3 rejected)"
+10000..49999,BaaRai/ARTEX,skipped (0 eligible accepted)
+10000..49999,78/xiaozhi-esp32,"used (3 accepted, 3 rejected)"
+10000..49999,junegunn/vim-plug,skipped (1 eligible accepted)
+10000..49999,laravel/framework,"used (3 accepted, 3 rejected)"
+10000..49999,NginxProxyManager/nginx-proxy-manager,"used (3 accepted, 3 rejected)"
+10000..49999,gchq/CyberChef,"used (3 accepted, 3 rejected)"
+10000..49999,hiddify/hiddify-app,"used (3 accepted, 3 rejected)"
+10000..49999,geekan/HowToLiveLonger,skipped (0 eligible accepted)
+10000..49999,dgtlmoon/changedetection.io,"used (3 accepted, 0 rejected)"
+10000..49999,TheAlgorithms/C-Plus-Plus,"used (3 accepted, 0 rejected)"
+>=50000,abi/screenshot-to-code,"used (3 accepted, 2 rejected)"
+>=50000,rohitg00/ai-engineering-from-scratch,"used (3 accepted, 3 rejected)"
+>=50000,iluwatar/java-design-patterns,"used (3 accepted, 1 rejected)"
+>=50000,NationalSecurityAgency/ghidra,"used (3 accepted, 3 rejected)"
+>=50000,Egonex-AI/Understand-Anything,"used (3 accepted, 2 rejected)"
+>=50000,gohugoio/hugo,"used (3 accepted, 3 rejected)"
+>=50000,google-gemini/gemini-cli,"used (3 accepted, 3 rejected)"
+>=50000,rtk-ai/rtk,"used (3 accepted, 3 rejected)"
+>=50000,heygen-com/hyperframes,"used (3 accepted, 3 rejected)"
+>=50000,nexu-io/open-design,"used (3 accepted, 3 rejected)"
+>=50000,mui/material-ui,"used (3 accepted, 3 rejected)"
+>=50000,tauri-apps/tauri,"used (3 accepted, 3 rejected)"

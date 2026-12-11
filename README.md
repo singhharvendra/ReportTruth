@@ -19,7 +19,8 @@ volunteer time. ReportTruth has two parts:
 > **Safety rule:** ReportTruth never closes, locks or deletes anything, and it never labels a
 > report "AI-generated" or "invalid". It asks for evidence. **A maintainer always decides.**
 
-**Status: early (v0.1).** The tool works and is tested. The dataset is at the pilot stage. See
+**Status: early (v0.1).** The tool works, but a held-out test shows it asks too often on good
+reports; use dry-run for now. The dataset is at the pilot stage. See
 [Limitations](#limitations).
 
 ## Example
@@ -212,10 +213,12 @@ dotnet test
 
 ## Limitations
 
-- The v1 checks are rule-based. They can ask for information that is already there in an
-  unusual form, and they can't tell whether a complete report is correct.
-- Accuracy is **not yet measured on accepted reports**. Our replay used 100 rejected issues and
-  was also used for tuning ([tool_v1_replay.md](research/tool_v1_replay.md)). 
+- **Measured on 180 accepted issues from 60 new repositories, v0.1.0 asks too often.** It
+  would comment on 42% of them, and 82% of those comments ask for something that is already
+  in the issue. The "expected vs actual" check causes almost all of the wrong asks. Use
+  `dry-run: "true"` until this is fixed. Details:
+  [heldout_eval_results.md](research/heldout_eval_results.md).
+- The checks are rule-based. They can't tell whether a complete report is correct.
 - Completeness checking for issues also exists elsewhere (see
   [name_and_overlap_2026-12-10.md](research/name_and_overlap_2026-12-10.md)). ReportTruth adds
   the benchmark and evidence-based verification.
