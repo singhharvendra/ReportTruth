@@ -6,7 +6,10 @@ Writes
   dataset/raw/heldout/<group>/<owner>__<repo>__<n>.json   title, body, labels for the replay
                                      (gitignored: issue text is never committed)
 
-Run: .venv/Scripts/python dataset/heldout_sample.py
+Run: .venv/Scripts/python dataset/heldout_sample.py             (round 1, v0.1.0 evaluation)
+     .venv/Scripts/python dataset/heldout_sample.py --round 2   (round 2, v0.2 evaluation: new seed,
+                                                                 round-1 repositories excluded,
+                                                                 files named heldout2_*)
 """
 from __future__ import annotations
 
@@ -24,9 +27,11 @@ import fetch_gh_issues as g  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "dataset" / "index"
-RAW = ROOT / "dataset" / "raw" / "heldout"
+ROUND = int(sys.argv[sys.argv.index("--round") + 1]) if "--round" in sys.argv else 1
+TAG = "heldout" if ROUND == 1 else f"heldout{ROUND}"
+RAW = ROOT / "dataset" / "raw" / TAG
 
-SEED = 20261210
+SEED = 20261210 if ROUND == 1 else 20261210 + ROUND
 PER_BAND = 12
 PER_GROUP = 3
 BANDS = ["500..999", "1000..2999", "3000..9999", "10000..49999", ">=50000"]
@@ -74,6 +79,10 @@ def excluded_repos() -> set[str]:
                 out.add(line)
     with (INDEX / "gh_precision_sample.csv").open(encoding="utf-8") as f:
         out |= {r["repo"] for r in csv.DictReader(f)}
+    for earlier in range(1, ROUND):  # every repository considered in an earlier round
+        name = "heldout_repos.csv" if earlier == 1 else f"heldout{earlier}_repos.csv"
+        with (INDEX / name).open(encoding="utf-8") as f:
+            out |= {r["repo"] for r in csv.DictReader(f)}
     return {r.lower() for r in out}
 
 
@@ -143,7 +152,7 @@ def main() -> None:
         if used < PER_BAND:
             print(f"warning: band {band} filled only {used}/{PER_BAND}", file=sys.stderr)
 
-    for path, rows in ((INDEX / "heldout_repos.csv", repo_rows), (INDEX / "heldout_sample.csv", issue_rows)):
+    for path, rows in ((INDEX / f"{TAG}_repos.csv", repo_rows), (INDEX / f"{TAG}_sample.csv", issue_rows)):
         with path.open("a" if only else "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0]))
             if not only:

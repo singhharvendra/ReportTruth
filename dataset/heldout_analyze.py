@@ -1,7 +1,7 @@
 """Replay tool v0.1.0 on the held-out sample and compute the protocol's measures
 (research/heldout_eval_protocol.md, measures 1, 3 and 4 plus the bias checks).
 
-Run: .venv/Scripts/python dataset/heldout_analyze.py
+Run: .venv/Scripts/python dataset/heldout_analyze.py [--round 2]
 Writes dataset/raw/heldout/replay_*.csv (local) and prints the tables.
 """
 from __future__ import annotations
@@ -11,12 +11,15 @@ import json
 import math
 import shutil
 import subprocess
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "dataset" / "raw" / "heldout"
-SAMPLE = ROOT / "dataset" / "index" / "heldout_sample.csv"
+ROUND = int(sys.argv[sys.argv.index("--round") + 1]) if "--round" in sys.argv else 1
+TAG = "heldout" if ROUND == 1 else f"heldout{ROUND}"
+RAW = ROOT / "dataset" / "raw" / TAG
+SAMPLE = ROOT / "dataset" / "index" / f"{TAG}_sample.csv"
 CLI = ROOT / "tool" / "src" / "ReportTruth.Cli"
 ASK = {"NeedsInfo", "Empty"}
 
