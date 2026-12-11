@@ -1,0 +1,111 @@
+band,repo,status
+500..999,n2ns/antigravity-panel,"used (3 accepted, 3 rejected)"
+500..999,square/logcat,skipped (0 eligible accepted)
+500..999,ipea/geobr,"used (3 accepted, 0 rejected)"
+500..999,wirecube/android_additive_animations,skipped (0 eligible accepted)
+500..999,dim13/otpauth,skipped (0 eligible accepted)
+500..999,luongnv89/asm,skipped (0 eligible accepted)
+500..999,Vinay-Umrethe/heretic,skipped (0 eligible accepted)
+500..999,pallets-eco/flask-debugtoolbar,skipped (2 eligible accepted)
+500..999,MatiPl01/react-native-sortables,"used (3 accepted, 1 rejected)"
+500..999,fufexan/nix-gaming,"used (3 accepted, 3 rejected)"
+500..999,Keyfactor/ejbca-ce,skipped (0 eligible accepted)
+500..999,ablab/spades,"used (3 accepted, 3 rejected)"
+500..999,pop-os/libcosmic,"used (3 accepted, 3 rejected)"
+500..999,NVIDIA/hyperflare-inference,"used (3 accepted, 3 rejected)"
+500..999,romanvht/ByeDPIManager,skipped (0 eligible accepted)
+500..999,RaspberryPiFoundation/blockly-samples,"used (3 accepted, 3 rejected)"
+500..999,MaxHu-xuan/artifactproof,skipped (0 eligible accepted)
+500..999,mattpocock/course-video-manager,skipped (0 eligible accepted)
+500..999,pierrec/lz4,"used (3 accepted, 1 rejected)"
+500..999,aidenlx/media-extended,skipped (0 eligible accepted)
+500..999,F-star/suika,skipped (0 eligible accepted)
+500..999,charlie947/motion-graphics-skills,skipped (0 eligible accepted)
+500..999,my-name-is-alan/iDuanJu,skipped (0 eligible accepted)
+500..999,VersusControl/versus-incident,skipped (1 eligible accepted)
+500..999,jongpie/NebulaLogger,"used (3 accepted, 1 rejected)"
+500..999,shx2005/codex-account-switcher,skipped (0 eligible accepted)
+500..999,openvinotoolkit/model_server,"used (3 accepted, 2 rejected)"
+500..999,bikass/kora,skipped (0 eligible accepted)
+500..999,bq2015/FreeProxies,skipped (0 eligible accepted)
+500..999,RoaringBitmap/roaring-rs,"used (3 accepted, 1 rejected)"
+1000..2999,http4k/http4k,"used (3 accepted, 0 rejected)"
+1000..2999,nikita36078/J2ME-Loader,skipped (0 eligible accepted)
+1000..2999,docker-library/python,"used (3 accepted, 1 rejected)"
+1000..2999,TrackerControl/tracker-control-android,"used (3 accepted, 3 rejected)"
+1000..2999,wincent/command-t,skipped (0 eligible accepted)
+1000..2999,AllenDang/giu,"used (3 accepted, 0 rejected)"
+1000..2999,i2p/i2p.i2p,skipped (0 eligible accepted)
+1000..2999,badtuxx/girus-cli,skipped (0 eligible accepted)
+1000..2999,KlausSchaefers/quant-ux,skipped (0 eligible accepted)
+1000..2999,qiankanglai/LoopScrollRect,skipped (0 eligible accepted)
+1000..2999,xtensor-stack/xsimd,"used (3 accepted, 0 rejected)"
+1000..2999,wxyhgk/retain-pdf,skipped (2 eligible accepted)
+1000..2999,SabakiHQ/Sabaki,"used (3 accepted, 1 rejected)"
+1000..2999,nolangz/pixel2motion,skipped (0 eligible accepted)
+1000..2999,flawiddsouza/Restfox,skipped (2 eligible accepted)
+1000..2999,mourner/rbush,skipped (0 eligible accepted)
+1000..2999,mfussenegger/nvim-lint,"used (3 accepted, 3 rejected)"
+1000..2999,Vincentwei1021/video-talkcraft,skipped (1 eligible accepted)
+1000..2999,flix/flix,"used (3 accepted, 1 rejected)"
+1000..2999,eduard-permyakov/permafrost-engine,skipped (0 eligible accepted)
+1000..2999,next-theme/hexo-theme-next,skipped (2 eligible accepted)
+1000..2999,bytecodealliance/javy,"used (3 accepted, 0 rejected)"
+1000..2999,thechangelog/changelog.com,skipped (1 eligible accepted)
+1000..2999,salarcode/SmartProxy,"used (3 accepted, 3 rejected)"
+1000..2999,rafalp/Misago,skipped (1 eligible accepted)
+1000..2999,opentripplanner/OpenTripPlanner,"used (3 accepted, 3 rejected)"
+1000..2999,wassim249/fastapi-langgraph-agent-production-ready-template,"used (3 accepted, 0 rejected)"
+3000..9999,permissionlesstech/bitchat-android,"used (3 accepted, 3 rejected)"
+3000..9999,pivpn/pivpn,skipped (2 eligible accepted)
+3000..9999,nativewind/nativewind,"used (3 accepted, 3 rejected)"
+3000..9999,meta/facebook-ios-sdk,skipped (2 eligible accepted)
+3000..9999,Lin-arm/GKD_subscription,"used (3 accepted, 3 rejected)"
+3000..9999,MochiDiffusion/MochiDiffusion,skipped (0 eligible accepted)
+3000..9999,MagicStack/asyncpg,"used (3 accepted, 0 rejected)"
+3000..9999,backend-br/vagas,skipped (0 eligible accepted)
+3000..9999,go-gost/gost,skipped (2 eligible accepted)
+3000..9999,Acode-Foundation/Acode,"used (3 accepted, 3 rejected)"
+3000..9999,turbot/steampipe,"used (3 accepted, 3 rejected)"
+3000..9999,devlikeapro/waha,"used (3 accepted, 3 rejected)"
+3000..9999,steel-dev/steel-browser,"used (3 accepted, 1 rejected)"
+3000..9999,ikuaitu/vue-fabric-editor,skipped (0 eligible accepted)
+3000..9999,fatih/color,skipped (1 eligible accepted)
+3000..9999,expr-lang/expr,"used (3 accepted, 2 rejected)"
+3000..9999,tulir/whatsmeow,"used (3 accepted, 3 rejected)"
+3000..9999,yarrick/iodine,skipped (0 eligible accepted)
+3000..9999,sysadminsmedia/homebox,"used (3 accepted, 3 rejected)"
+3000..9999,TerryCavanagh/VVVVVV,"used (3 accepted, 1 rejected)"
+10000..49999,pypa/pipenv,"used (3 accepted, 3 rejected)"
+10000..49999,navidrome/navidrome,"used (3 accepted, 3 rejected)"
+10000..49999,flipped-aurora/gin-vue-admin,"used (3 accepted, 2 rejected)"
+10000..49999,jundot/omlx,"used (3 accepted, 3 rejected)"
+10000..49999,eip-work/kuboard-press,skipped (0 eligible accepted)
+10000..49999,zloirock/core-js,"used (3 accepted, 3 rejected)"
+10000..49999,datawhalechina/pumpkin-book,skipped (0 eligible accepted)
+10000..49999,d2lang/d2,"used (3 accepted, 3 rejected)"
+10000..49999,pulumi/pulumi,"used (3 accepted, 3 rejected)"
+10000..49999,activepieces/activepieces,"used (3 accepted, 3 rejected)"
+10000..49999,go-kratos/kratos,"used (3 accepted, 3 rejected)"
+10000..49999,gocolly/colly,excluded (development set)
+10000..49999,datawhalechina/llm-cookbook,skipped (0 eligible accepted)
+10000..49999,rwf2/Rocket,"used (3 accepted, 3 rejected)"
+10000..49999,CapSoftware/Cap,"used (3 accepted, 3 rejected)"
+10000..49999,danielgatis/rembg,"used (3 accepted, 3 rejected)"
+>=50000,alacritty/alacritty,"used (3 accepted, 2 rejected)"
+>=50000,code-yeongyu/oh-my-openagent,"used (3 accepted, 3 rejected)"
+>=50000,openbq-org/OpenBB,"used (3 accepted, 3 rejected)"
+>=50000,pallets/flask,"used (3 accepted, 3 rejected)"
+>=50000,hindsightai/hindsight,"used (3 accepted, 3 rejected)"
+>=50000,ayghri/i-have-adhd,"used (3 accepted, 3 rejected)"
+>=50000,Mintplex-Labs/anything-llm,"used (3 accepted, 3 rejected)"
+>=50000,ryanoasis/nerd-fonts,"used (3 accepted, 3 rejected)"
+>=50000,microsoft/AI-For-Beginners,"used (3 accepted, 0 rejected)"
+>=50000,LadybirdBrowser/ladybird,"used (3 accepted, 3 rejected)"
+>=50000,juliangarnier/anime,skipped (2 eligible accepted)
+>=50000,byoungd/up,skipped (0 eligible accepted)
+>=50000,caddyserver/caddy,"used (3 accepted, 3 rejected)"
+>=50000,tensorflow/models,excluded (development set)
+>=50000,thedaviddias/Front-End-Checklist,skipped (0 eligible accepted)
+>=50000,PKUFlyingPig/cs-self-learning,skipped (1 eligible accepted)
+>=50000,BurntSushi/ripgrep,"used (3 accepted, 3 rejected)"
