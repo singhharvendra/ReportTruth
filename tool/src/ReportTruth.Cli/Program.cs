@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 using ReportTruth.Core;
 using ReportTruth.GitHub;
 
-// reporttruth triage [--input <file>|-] [--format json|comment] [--require-repro-link] [--label-prefix <p>]
+// reporttruth triage [--input <file>|-] [--format json|comment] [--require-repro-link] [--ask-on blank-fields|inferred] [--label-prefix <p>]
 // reporttruth replay <dir> [--out <file.csv>]
 // reporttruth action    (GitHub Action entry point; reads GITHUB_* and INPUT_* variables)
 // Exit codes: 0 ok, 1 action failure, 2 usage or input error.
@@ -24,6 +24,7 @@ try
     var opts = new TriageOptions
     {
         RequireReproLink = args.Contains("--require-repro-link"),
+        AskOn = Arg("--ask-on") == "inferred" ? AskPolicy.Inferred : AskPolicy.BlankFields,
         LabelPrefix = Arg("--label-prefix") ?? new TriageOptions().LabelPrefix,
     };
     switch (args[0])
@@ -97,7 +98,7 @@ static int Usage()
         ReportTruth: completeness triage for bug and security reports (never closes issues).
 
         usage:
-          reporttruth triage [--input <file>|-] [--format json|comment] [--require-repro-link] [--label-prefix <p>]
+          reporttruth triage [--input <file>|-] [--format json|comment] [--require-repro-link] [--ask-on blank-fields|inferred] [--label-prefix <p>]
           reporttruth replay <dir-of-issue-json> [--out <file.csv>]
           reporttruth action      (inside GitHub Actions)
         """);

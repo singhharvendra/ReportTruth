@@ -35,6 +35,7 @@ public sealed class ActionRunner(Func<string, string?> env, TextWriter log, Func
             LabelPrefix = Input("label-prefix") is { Length: > 0 } p ? p : "reporttruth/",
             AddLabels = Input("add-labels") != "false",
             RequireReproLink = Input("require-repro-link") == "true",
+            AskOn = Input("ask-on") == "inferred" ? AskPolicy.Inferred : AskPolicy.BlankFields,
             DryRun = Input("dry-run") == "true",
         };
         var labels = (issueJson["labels"] as JsonArray ?? [])
@@ -45,7 +46,7 @@ public sealed class ActionRunner(Func<string, string?> env, TextWriter log, Func
 
         var result = Triage.Run(
             new IssueInput(issueJson["title"]?.GetValue<string>() ?? "", issueJson["body"]?.GetValue<string>(), labels),
-            new TriageOptions { LabelPrefix = config.LabelPrefix, RequireReproLink = config.RequireReproLink });
+            new TriageOptions { LabelPrefix = config.LabelPrefix, RequireReproLink = config.RequireReproLink, AskOn = config.AskOn });
         log.WriteLine($"ReportTruth: {issue.Owner}/{issue.Repo}#{issue.Number} kind={result.Kind} ({result.KindReason}) verdict={result.Verdict}");
         foreach (var f in result.Findings)
             log.WriteLine($"  [{f.Status}{(f.Required ? ", required" : "")}] {f.Title}: {f.Reason}");

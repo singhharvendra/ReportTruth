@@ -112,6 +112,18 @@ public sealed partial class IssueText
     }
 
     /// <summary>
+    /// The heading of a template field for this item that was left blank, or null. Every section
+    /// whose heading contains one of the keywords must be blank: if the reporter answered the
+    /// question under another matching heading, nothing was skipped.
+    /// </summary>
+    public string? BlankField(params string[] keywords)
+    {
+        var matching = Sections.Where(s => keywords.Any(k => s.Heading.Contains(k, StringComparison.Ordinal))).ToList();
+        if (matching.Count == 0 || !matching.All(s => BlankValue().IsMatch(s.Content))) return null;
+        return matching[0].Heading;
+    }
+
+    /// <summary>
     /// Number of letters or digits the reporter wrote (title excluded). A Chinese, Japanese or
     /// Korean character carries about as much as a short word, so it counts three times.
     /// </summary>
@@ -119,6 +131,9 @@ public sealed partial class IssueText
 
     [GeneratedRegex(@"<!--.*?-->", RegexOptions.Singleline)]
     private static partial Regex HtmlComment();
+    // Nothing, or a placeholder: "N/A", "-", "...", "TBD", "none", or empty numbered steps "1.\n2.\n3.".
+    [GeneratedRegex(@"^\s*(n/?a|none|-+|\.{2,}|…|tbd|todo|(\d+[.)]\s*)+)?\s*$", RegexOptions.IgnoreCase)]
+    private static partial Regex BlankValue();
     [GeneratedRegex(@"^\s*_?No response_?\s*$", RegexOptions.Multiline | RegexOptions.IgnoreCase)]
     private static partial Regex NoResponse();
     // Headings are short; a 100+ character "heading" is a malformed body, not a section title.

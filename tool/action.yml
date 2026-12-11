@@ -18,6 +18,12 @@ inputs:
   require-repro-link:
     description: Require a link to a runnable reproduction for bug reports.
     default: "false"
+  ask-on:
+    description: >-
+      When to ask the reporter. "blank-fields" (default): only for a near-empty report or a
+      template field left blank. "inferred": for every required item the rules do not find in
+      the text (more asks, more of them unnecessary).
+    default: blank-fields
   add-labels:
     description: Apply labels (needs-info, empty, security-claim).
     default: "true"

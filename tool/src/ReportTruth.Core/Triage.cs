@@ -2,8 +2,23 @@ using System.Text.RegularExpressions;
 
 namespace ReportTruth.Core;
 
+/// <summary>When the tool asks the reporter for a missing item.</summary>
+public enum AskPolicy
+{
+    /// <summary>
+    /// Ask only when the evidence is explicit: the report is near-empty, or a template field for
+    /// the item was left blank ("_No response_", an empty heading). Items that only look missing
+    /// from the free text are listed as "may be missing", never asked for on their own.
+    /// </summary>
+    BlankFields,
+    /// <summary>Ask for every required item the rules do not find in the text (v0.1–v0.3 behaviour).</summary>
+    Inferred,
+}
+
 public sealed record TriageOptions
 {
+    /// <summary>When to ask for a missing item. See <see cref="AskPolicy"/>.</summary>
+    public AskPolicy AskOn { get; init; } = AskPolicy.BlankFields;
     /// <summary>Prefix for labels the tool suggests (e.g. "reporttruth/needs-info").</summary>
     public string LabelPrefix { get; init; } = "reporttruth/";
     /// <summary>Require a link to a runnable reproduction (repo, sandbox) for bug reports.</summary>
@@ -51,6 +66,9 @@ public static partial class Triage
                 findings.Add(new("private-channel", "Private reporting", FindingStatus.Info, false,
                     "The report describes a security issue. Undisclosed vulnerabilities belong in the project's private channel (see SECURITY.md), not a public issue."));
             }
+            if (options.AskOn == AskPolicy.BlankFields)
+                for (var i = 0; i < findings.Count; i++)
+                    findings[i] = OnlyIfFieldBlank(findings[i], t);
             verdict = findings.Any(f => f.Required && f.Status == FindingStatus.Missing)
                 ? Verdict.NeedsInfo : Verdict.Complete;
         }
@@ -64,6 +82,29 @@ public static partial class Triage
         var comment = verdict is Verdict.NeedsInfo or Verdict.Empty
             ? CommentRenderer.Render(kind, verdict, findings) : null;
         return new TriageResult(kind, kindReason, verdict, findings, labels, comment);
+    }
+
+    // Template headings that ask for each item. A blank one means the reporter saw the question
+    // and skipped it, which is the only case the default policy asks about.
+    private static readonly Dictionary<string, string[]> FieldHeadings = new()
+    {
+        ["version"] = ["version", "release", "build", "commit"],
+        ["steps"] = ["steps", "reproduc", "repro", "how to"],
+        ["expected-actual"] = ["expected", "actual", "what happened", "current behavio", "outcome", "instead"],
+        ["poc"] = ["proof of concept", "poc", "reproduc"],
+        ["impact"] = ["impact"],
+    };
+
+    /// <summary>
+    /// Under <see cref="AskPolicy.BlankFields"/>: a required item that is missing stays required
+    /// only if its template field was left blank. Otherwise it becomes optional ("may be missing").
+    /// </summary>
+    private static Finding OnlyIfFieldBlank(Finding f, IssueText t)
+    {
+        if (!f.Required || f.Status != FindingStatus.Missing) return f;
+        if (FieldHeadings.TryGetValue(f.Id, out var keys) && t.BlankField(keys) is { } heading)
+            return f with { Reason = f.Reason + $" The template field \"{heading}\" was left blank." };
+        return f with { Required = false, Reason = f.Reason + " Not asked: the text may say it in a way the rules do not read, and no template field for it was left blank." };
     }
 
     // ---------------------------------------------------------------- classification

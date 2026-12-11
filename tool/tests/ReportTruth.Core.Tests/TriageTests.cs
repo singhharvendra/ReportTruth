@@ -88,7 +88,7 @@ public class TriageTests
     public void Missing_version_is_asked_for_specifically()
     {
         var body = CompleteBug.Replace("### Version\n2.4.1\n", "").Replace("### Version\r\n2.4.1\r\n", "");
-        var r = Triage.Run(IssueInput.Of("[Bug] parse fails on commas", body));
+        var r = Triage.Run(IssueInput.Of("[Bug] parse fails on commas", body), Inferred);
         Assert.Equal(Verdict.NeedsInfo, r.Verdict);
         Assert.Equal(["version"], r.Missing.Where(f => f.Required).Select(f => f.Id));
         Assert.Contains("exact version", r.Comment);
@@ -131,7 +131,7 @@ public class TriageTests
     public void Security_claim_without_poc_needs_poc_and_mentions_private_channel()
     {
         var body = "There is a prototype pollution vulnerability in the merge function in version 4.17.21. An attacker can modify Object.prototype, which is expected to be impossible but actually works.";
-        var r = Triage.Run(IssueInput.Of("Prototype pollution in merge", body));
+        var r = Triage.Run(IssueInput.Of("Prototype pollution in merge", body), Inferred);
         Assert.Equal(ReportKind.Security, r.Kind);
         Assert.Equal(Verdict.NeedsInfo, r.Verdict);
         Assert.Contains(r.Missing, f => f.Id == "poc");
@@ -317,7 +317,7 @@ public class TriageTests
     [InlineData("See https://github.com/other/lib/blob/main/src/video.c#L120 for the call that fails.")]
     public void Stack_traces_own_files_and_links_still_need_a_version(string body)
     {
-        var r = Triage.Run(IssueInput.Of("Problem", body, "bug"));
+        var r = Triage.Run(IssueInput.Of("Problem", body, "bug"), Inferred);
         Assert.True(Find(r, "version").Required);
     }
 
@@ -355,5 +355,93 @@ public class TriageTests
         var r = Triage.Run(IssueInput.Of("Read Municipality não funciona", body, "bug"));
         Assert.Equal(FindingStatus.Present, Find(r, "steps").Status);
         Assert.Equal(FindingStatus.Present, Find(r, "expected-actual").Status);
+    }
+
+    // ------------------------------------------------ v0.4.0: ask only on explicit evidence
+
+    private static readonly TriageOptions Inferred = new() { AskOn = AskPolicy.Inferred };
+
+    [Fact]
+    public void By_default_an_item_missing_from_free_text_is_not_asked_for()
+    {
+        var input = IssueInput.Of("bug: crash", "The app crashes every time I click the save button in the editor.");
+        var r = Triage.Run(input);
+        Assert.Equal(Verdict.Complete, r.Verdict);
+        Assert.Null(r.Comment);
+        var v = Find(r, "version");
+        Assert.Equal(FindingStatus.Missing, v.Status);
+        Assert.False(v.Required);
+        Assert.Equal(Verdict.NeedsInfo, Triage.Run(input, Inferred).Verdict);
+    }
+
+    [Theory]
+    [InlineData("### Application version\n\n_No response_")]
+    [InlineData("**Version**\nN/A")]
+    [InlineData("### Version\n\n<!-- e.g. 1.2.3 -->")]
+    public void A_blank_version_field_is_asked_for(string field)
+    {
+        var body = "### Describe the bug\n\nThe app crashes every time I click the save button in the editor.\n\n" + field.Replace("\\n", "\n");
+        var r = Triage.Run(IssueInput.Of("Crash on save", body, "bug"));
+        Assert.Equal(Verdict.NeedsInfo, r.Verdict);
+        Assert.True(Find(r, "version").Required);
+        Assert.Contains("Affected version", r.Comment);
+    }
+
+    [Fact]
+    public void Empty_numbered_steps_count_as_a_blank_field()
+    {
+        const string body = """
+            ### Describe the bug
+            Version 2.4.0. The project file is corrupted afterwards.
+
+            ### Steps to reproduce
+            1.
+            2.
+            3.
+            """;
+        var r = Triage.Run(IssueInput.Of("Save fails", body, "bug"));
+        Assert.True(Find(r, "steps").Required);
+        Assert.Equal(Verdict.NeedsInfo, r.Verdict);
+    }
+
+    [Fact]
+    public void A_field_answered_under_another_matching_heading_is_not_blank()
+    {
+        const string body = """
+            ### Describe the bug
+            Saving a large project fails with an error.
+
+            ### Version
+            _No response_
+
+            ### Release
+            2.4.0
+            """;
+        var r = Triage.Run(IssueInput.Of("Save fails", body, "bug"));
+        Assert.NotEqual(Verdict.NeedsInfo, r.Verdict);
+    }
+
+    [Fact]
+    public void A_near_empty_report_is_still_asked_for_a_description()
+    {
+        var r = Triage.Run(IssueInput.Of("It broke", "help"));
+        Assert.Equal(Verdict.Empty, r.Verdict);
+        Assert.NotNull(r.Comment);
+    }
+
+    [Fact]
+    public void A_comment_for_a_blank_field_lists_other_possible_gaps_as_optional()
+    {
+        const string body = """
+            ### What happened?
+            The app crashes every time I click the save button in the editor.
+
+            ### Version
+            _No response_
+            """;
+        var r = Triage.Run(IssueInput.Of("Crash on save", body, "bug"));
+        Assert.Contains("Affected version", r.Comment);
+        Assert.Contains("Also helpful", r.Comment);
+        Assert.False(Find(r, "steps").Required);
     }
 }

@@ -9,7 +9,8 @@ public class PlannerTests
     private static readonly IssueRef Issue = new("o", "r", 7, []);
     private static readonly ActionConfig Config = new();
 
-    private static TriageResult NeedsInfo() => Triage.Run(IssueInput.Of("bug: crash", "The app crashes every time I click the save button in the editor."));
+    private static TriageResult NeedsInfo() => Triage.Run(IssueInput.Of("bug: crash", "The app crashes every time I click the save button in the editor."), Inferred);
+    private static readonly TriageOptions Inferred = new() { AskOn = AskPolicy.Inferred };
     private static TriageResult Complete() => Triage.Run(IssueInput.Of("[Bug] x", """
         ### Version
         1.2.3
@@ -127,7 +128,7 @@ public class ActionRunnerTests
 
     private static async Task<(int Code, FakeApi Api, string Log)> Run(string eventPath, Dictionary<string, string?>? extra = null)
     {
-        var vars = new Dictionary<string, string?> { ["GITHUB_EVENT_NAME"] = "issues", ["GITHUB_EVENT_PATH"] = eventPath, ["INPUT_GITHUB-TOKEN"] = "t" };
+        var vars = new Dictionary<string, string?> { ["GITHUB_EVENT_NAME"] = "issues", ["GITHUB_EVENT_PATH"] = eventPath, ["INPUT_GITHUB-TOKEN"] = "t", ["INPUT_ASK-ON"] = "inferred" };
         foreach (var (k, v) in extra ?? []) vars[k] = v;
         var api = new FakeApi();
         var log = new StringWriter();

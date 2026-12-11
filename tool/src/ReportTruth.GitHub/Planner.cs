@@ -12,6 +12,7 @@ public sealed record ActionConfig
     public string LabelPrefix { get; init; } = "reporttruth/";
     public bool AddLabels { get; init; } = true;
     public bool RequireReproLink { get; init; }
+    public AskPolicy AskOn { get; init; } = AskPolicy.BlankFields;
     public bool DryRun { get; init; }
 }
 
