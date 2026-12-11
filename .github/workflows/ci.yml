@@ -35,7 +35,12 @@ jobs:
         run: docker build -t reporttruth:ci tool
       - name: Smoke test (no network)
         run: |
-          out=$(echo '{"title":"App crashes","body":"It crashes when I click save in the editor."}' \
+          # A blank template field is asked about...
+          out=$(echo '{"title":"App crashes","body":"It crashes when I click save in the editor.\n\n### Version\n\n_No response_"}' \
             | docker run --rm -i --network none reporttruth:ci triage --format json)
           echo "$out"
           echo "$out" | grep -q '"verdict": "needs-info"'
+          # ...but by default an item that only looks missing from free text is not.
+          out=$(echo '{"title":"App crashes","body":"It crashes when I click save in the editor."}' \
+            | docker run --rm -i --network none reporttruth:ci triage --format json)
+          echo "$out" | grep -q '"verdict": "complete"'
