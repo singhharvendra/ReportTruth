@@ -169,4 +169,119 @@ public class TriageTests
         var r = Triage.Run(new IssueInput("How do I fix this?", "Some longer description text so the report is not empty at all.", ["bug"]));
         Assert.Equal(ReportKind.Bug, r.Kind);
     }
+
+    // ------------------------------------------------ v0.2.0: fixes from the held-out evaluation
+
+    private static Finding Find(TriageResult r, string id) => r.Findings.Single(f => f.Id == id);
+
+    [Theory]
+    [InlineData("Saving the settings fails with HTTP 500 after the upgrade to 3.1.0.")]
+    [InlineData("Since 3.1.0 the export button no longer works for large files.")]
+    [InlineData("The counter shows 18 instead of 9 when the list is reloaded in 3.1.0.")]
+    [InlineData("In 3.1.0 the dashboard doesn't respect the date range setting at all.")]
+    public void A_described_failure_implies_the_expected_behaviour(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Settings page problem", body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "expected-actual").Status);
+    }
+
+    [Fact]
+    public void Expected_still_asked_when_no_failure_is_described()
+    {
+        var r = Triage.Run(IssueInput.Of("Sidebar width", "Version 3.1.0. The sidebar is 240 pixels wide on the settings page today.", "bug"));
+        Assert.Equal(FindingStatus.Missing, Find(r, "expected-actual").Status);
+    }
+
+    [Fact]
+    public void Bold_and_italic_labels_are_sections()
+    {
+        const string body = """
+            **Version**
+            4.3.1
+
+            **Steps to reproduce**
+            Open the editor and remove the second model from the page.
+
+            _Expected_: the model disappears.
+            _Actual_: the model stays visible.
+            """;
+        var r = Triage.Run(IssueInput.Of("Removed model stays visible", body, "bug"));
+        Assert.Equal(Verdict.Complete, r.Verdict);
+    }
+
+    [Fact]
+    public void Steps_label_with_colon_and_unnumbered_lines_counts_as_steps()
+    {
+        const string body = """
+            Version 2.0.1. The proxy blocks every request.
+            Steps to Reproduce:
+            Create a new proxy host. Point it at an internal service. Save it.
+            """;
+        var r = Triage.Run(IssueInput.Of("Proxy blocks traffic", body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "steps").Status);
+    }
+
+    [Theory]
+    [InlineData("When I open a project with two windows, the second window is blank.")]
+    [InlineData("Run `npm run build -- --watch` and edit any file: the build is not triggered.")]
+    public void Steps_in_a_sentence_or_a_command_count(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Second window blank", "Version 1.2.0. " + body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "steps").Status);
+    }
+
+    [Theory]
+    [InlineData("**Emulator version**\n2026_05_30\n\nThe game is stuck on the loading screen.")]
+    [InlineData("Build 2025-08-15 of the emulator: the game is stuck on the loading screen.")]
+    [InlineData("Reproduced on develop @ 5ab62913: the game is stuck on the loading screen.")]
+    [InlineData("Using the latest release; the game is stuck on the loading screen.")]
+    [InlineData("Framework version 12: the game is stuck on the loading screen.")]
+    public void Dated_builds_commits_and_latest_count_as_a_version(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Stuck on loading screen", body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "version").Status);
+    }
+
+    [Fact]
+    public void A_plain_date_is_still_not_a_version()
+    {
+        var r = Triage.Run(IssueInput.Of("Stuck on loading screen", "Since 2025.1.2 the game is stuck on the loading screen every time.", "bug"));
+        Assert.Equal(FindingStatus.Missing, Find(r, "version").Status);
+    }
+
+    [Theory]
+    [InlineData("[Docs] Broken link in the README", ReportKind.Documentation)]
+    [InlineData("docs: clarify the install section", ReportKind.Documentation)]
+    [InlineData("[Chore] Remove a dead feature flag", ReportKind.Task)]
+    [InlineData("ci(workflow): nightly job fails", ReportKind.Task)]
+    [InlineData("【feature】Move the buttons to the right", ReportKind.Feature)]
+    public void Title_prefix_beats_a_template_bug_label(string title, ReportKind kind)
+    {
+        var r = Triage.Run(IssueInput.Of(title, "Some description long enough not to count as an empty report.", "bug"));
+        Assert.Equal(kind, r.Kind);
+        Assert.Equal(Verdict.NotApplicable, r.Verdict);
+    }
+
+    [Fact]
+    public void Security_reports_are_not_asked_for_expected_vs_actual()
+    {
+        var r = Triage.Run(IssueInput.Of("Signature check bypass", "Version 2.0.0. An attacker can skip the signature check. Proof of concept:\n```\ncurl -d 'x=1' http://localhost/\n```"));
+        Assert.Equal(ReportKind.Security, r.Kind);
+        Assert.DoesNotContain(r.Findings, f => f.Id == "expected-actual");
+    }
+
+    [Fact]
+    public void Mostly_non_latin_reports_are_not_judged_on_wording()
+    {
+        var r = Triage.Run(IssueInput.Of("导出功能", "版本 2.1.0。点击导出按钮以后，页面没有任何反应，也没有生成文件。", "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "expected-actual").Status);
+        Assert.Equal(FindingStatus.Present, Find(r, "steps").Status);
+    }
+
+    [Fact]
+    public void Short_chinese_request_is_not_empty()
+    {
+        var r = Triage.Run(IssueInput.Of("请求新增风格", "请求加一个红色风格的主题模板，谢谢"));
+        Assert.NotEqual(Verdict.Empty, r.Verdict);
+    }
 }

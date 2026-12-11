@@ -6,7 +6,8 @@ public sealed record IssueInput(string Title, string? Body, IReadOnlyList<string
     public static IssueInput Of(string title, string? body, params string[] labels) => new(title, body, labels);
 }
 
-public enum ReportKind { Bug, Security, Feature, Question, Unknown }
+/// <summary>Documentation and Task (chores, refactors, CI, tests) are not checked, like features and questions.</summary>
+public enum ReportKind { Bug, Security, Feature, Question, Documentation, Task, Unknown }
 
 public enum FindingStatus { Present, Missing, Info }
 

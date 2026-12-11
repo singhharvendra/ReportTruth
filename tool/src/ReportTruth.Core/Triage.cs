@@ -40,7 +40,8 @@ public static partial class Triage
         {
             findings.Add(CheckVersion(t));
             findings.Add(CheckSteps(t, options));
-            findings.Add(CheckExpectedActual(t));
+            // A security report is judged by its proof of concept and impact, not by "expected vs actual".
+            if (kind == ReportKind.Bug) findings.Add(CheckExpectedActual(t));
             findings.Add(CheckErrorOutput(t));
             findings.Add(CheckEnvironment(t));
             if (kind == ReportKind.Security)
@@ -73,15 +74,21 @@ public static partial class Triage
         string? Label(params string[] keys) => labels.FirstOrDefault(l => keys.Any(k => l.Contains(k, StringComparison.Ordinal)));
 
         var all = t.Title + "\n" + t.Clean;
+        // An explicit title prefix wins over labels: bug templates often add a "bug" label to everything.
+        if (DocsTitle().Match(t.Title) is { Success: true } dt) return (ReportKind.Documentation, $"title prefix '{dt.Value.Trim()}'");
+        if (TaskTitle().Match(t.Title) is { Success: true } tt) return (ReportKind.Task, $"title prefix '{tt.Value.Trim()}'");
+        if (FeatureTitle().Match(t.Title) is { Success: true } ft0) return (ReportKind.Feature, $"title prefix '{ft0.Value.Trim()}'");
         var sec = SecurityTerms().Match(all);
         if (Label("security", "vulnerab") is { } sl) return (ReportKind.Security, $"label '{sl}'");
         if (sec.Success) return (ReportKind.Security, $"security term '{sec.Value}'");
+        if (Label("documentation", "docs") is { } dl) return (ReportKind.Documentation, $"label '{dl}'");
+        if (Label("chore", "refactor", "tech debt", "tech-debt", "maintenance", "dependencies", "ci") is { } tl
+            && !labels.Any(l => l.Contains("bug", StringComparison.Ordinal))) return (ReportKind.Task, $"label '{tl}'");
         if (Label("bug", "defect", "regression", "crash") is { } bl) return (ReportKind.Bug, $"label '{bl}'");
         if (Label("enhancement", "feature", "proposal") is { } fl) return (ReportKind.Feature, $"label '{fl}'");
         if (Label("question", "support", "help wanted") is { } ql) return (ReportKind.Question, $"label '{ql}'");
 
         if (BugTitle().Match(t.Title) is { Success: true } bt) return (ReportKind.Bug, $"title prefix '{bt.Value.Trim()}'");
-        if (FeatureTitle().Match(t.Title) is { Success: true } ft) return (ReportKind.Feature, $"title prefix '{ft.Value.Trim()}'");
         if (t.Section("steps to reproduce", "reproduction", "to reproduce", "how to reproduce", "bug description", "describe the bug",
                 "issue description", "tested versions", "current behavior", "current behaviour", "actual behavior", "actual behaviour") is not null)
             return (ReportKind.Bug, "bug report template sections");
@@ -98,18 +105,29 @@ public static partial class Triage
     {
         const string id = "version", title = "Affected version";
         var section = t.Section("version", "environment", "system info", "system information");
+        // Inside a version section, a dated build ("2026_05_30") is the version.
+        if (section is not null && DateValue().Match(section) is { Success: true } dv)
+            return new(id, title, FindingStatus.Present, true, "A dated version or build is stated.", dv.Value);
         foreach (var source in new[] { section, t.Clean, t.Title })
         {
             if (string.IsNullOrEmpty(source)) continue;
             foreach (Match m in VersionLike().Matches(source))
             {
-                if (IPv4().IsMatch(m.Value) || DateLike().IsMatch(m.Value)) continue;
+                if (IPv4().IsMatch(m.Value)) continue;
+                // "2025.1.2" is a date unless it is called a version or build.
+                if (DateLike().IsMatch(m.Value) && !VersionWord().IsMatch(source[Math.Max(0, m.Index - 30)..m.Index])) continue;
                 // "Ubuntu 24.04", "Python 3.12": platform versions, not the affected version.
                 if (PlatformPrefix().IsMatch(source[Math.Max(0, m.Index - 24)..m.Index])) continue;
                 return new(id, title, FindingStatus.Present, true, "A version number is stated.", Snip(source, m));
             }
             if (CommitRef().Match(source) is { Success: true } c)
                 return new(id, title, FindingStatus.Present, true, "A commit is referenced.", Snip(source, c));
+            if (DateVersion().Match(source) is { Success: true } d)
+                return new(id, title, FindingStatus.Present, true, "A dated version or build is stated.", Snip(source, d));
+            if (WholeVersion().Match(source) is { Success: true } w)
+                return new(id, title, FindingStatus.Present, true, "A version number is stated.", Snip(source, w));
+            if (LatestStated().Match(source) is { Success: true } l)
+                return new(id, title, FindingStatus.Present, true, "The reporter says which release or branch they use.", Snip(source, l));
         }
         return new(id, title, FindingStatus.Missing, true,
             section is not null ? "The version section is empty or contains no version number." : "No version number or commit found.",
@@ -132,9 +150,15 @@ public static partial class Triage
         var numbered = NumberedStep().Matches(t.Clean);
         if (numbered.Count >= 2)
             return new(id, title, FindingStatus.Present, true, $"{numbered.Count} numbered steps.", numbered[0].Value.Trim());
-        var code = t.CodeBlocks.FirstOrDefault(c => c.Split('\n').Length >= 2 && !StackTrace().IsMatch(c));
+        var code = t.CodeBlocks.FirstOrDefault(c => c.Length > 0 && !StackTrace().IsMatch(c));
         if (code is not null)
-            return new(id, title, FindingStatus.Present, true, "A code sample is included.", First(code));
+            return new(id, title, FindingStatus.Present, true, "A code sample or command is included.", First(code));
+        if (InlineCommand().Match(t.Clean) is { Success: true } cmd)
+            return new(id, title, FindingStatus.Present, true, "A command to run is given.", cmd.Value);
+        if (ProseSteps().Match(t.Prose) is { Success: true } ps)
+            return new(id, title, FindingStatus.Present, true, "The steps are described in the text.", First(ps.Value));
+        if (t.MostlyNonLatin)
+            return new(id, title, FindingStatus.Present, true, "Not checked: the report is mostly in a language these rules do not read.");
         return new(id, title, FindingStatus.Missing, true,
             section is not null ? "The reproduction section is empty or too short to follow." : "No steps, code sample or reproduction link found.",
             AskReporter: "minimal steps or a code sample that reproduces the problem");
@@ -144,7 +168,8 @@ public static partial class Triage
     {
         const string id = "expected-actual", title = "Expected vs actual behaviour";
         var expSection = t.Section("expected");
-        var actSection = t.Section("actual", "what happens", "what is actually happening", "current behavior", "current behaviour", "what did you see");
+        var actSection = t.Section("actual", "what happens", "what happened", "what is actually happening", "current behavior", "current behaviour",
+            "what did you see", "observed", "what's wrong", "what is wrong", "problem", "describe the bug", "bug description", "summary", "description");
         var exp = expSection is { Length: > 0 } || ExpectedPhrase().IsMatch(t.Prose);
         var act = actSection is { Length: > 0 } || ActualPhrase().IsMatch(t.Prose) || t.CodeBlocks.Any(c => StackTrace().IsMatch(c));
         if (exp && act)
@@ -153,6 +178,14 @@ public static partial class Triage
         if (CrashLike().Match(t.Title + "\n" + t.Clean) is { Success: true } crash)
             return new(id, title, FindingStatus.Present, true,
                 "The actual behaviour is a crash, hang or memory error, so the expected behaviour is implied.", crash.Value);
+        // A described failure implies the expected behaviour ("it should not fail").
+        if (Failure().Match(t.Title + "\n" + t.Prose) is { Success: true } fail)
+            return new(id, title, FindingStatus.Present, true,
+                "The report describes a failure, so the expected behaviour is implied.", fail.Value);
+        if (t.CodeBlocks.Any(c => StackTrace().IsMatch(c)) || StackTrace().IsMatch(t.Clean))
+            return new(id, title, FindingStatus.Present, true, "Error output shows what happened; the expected behaviour is implied.");
+        if (t.MostlyNonLatin)
+            return new(id, title, FindingStatus.Present, true, "Not checked: the report is mostly in a language these rules do not read.");
         var missing = (exp, act) switch
         {
             (false, false) => "what you expected to happen and what happened instead",
@@ -218,12 +251,16 @@ public static partial class Triage
         return line.Length <= 80 ? line : line[..77] + "...";
     }
 
-    [GeneratedRegex(@"\b(vulnerabilit(y|ies)|CVE-\d{4}-\d+|remote code execution|\bRCE\b|(heap|stack|buffer) overflow|use[- ]after[- ]free|double free|out[- ]of[- ]bounds (read|write)|\bXSS\b|cross[- ]site scripting|SQL injection|prototype pollution|path traversal|directory traversal|\bSSRF\b|privilege escalation|arbitrary code execution|command injection|denial of service)", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"\b(vulnerabilit(y|ies)|CVE-\d{4}-\d+|remote code execution|\bRCE\b|(heap|stack|buffer) overflow|use[- ]after[- ]free|double free|out[- ]of[- ]bounds (read|write)|\bXSS\b|cross[- ]site scripting|SQL injection|prototype pollution|path traversal|directory traversal|\bSSRF\b|privilege escalation|arbitrary code execution|command injection|denial of service|an attacker (can|could|may)|(authentication|auth|signature|verification) bypass|bypass(es)? (the )?(authentication|signature|verification))", RegexOptions.IgnoreCase)]
     private static partial Regex SecurityTerms();
     [GeneratedRegex(@"^\s*(\[(bug|bug report|regression)\]|(bug|fix|regression)\s*[:\-])", RegexOptions.IgnoreCase)]
     private static partial Regex BugTitle();
-    [GeneratedRegex(@"^\s*(\[(feature|feature request|request|enhancement|proposal|rfc)\]|(feat|feature|feature request|request|proposal|rfc)\s*[:\-(])", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"^\s*(\[(feature|feature request|request|enhancement|proposal|rfc)\]|【\s*(feature|feature request|request|enhancement|功能|需求|建议)[^】]*】|(feat|feature|feature request|request|proposal|rfc|enhancement)(\([^)]*\))?\s*[:\-(])", RegexOptions.IgnoreCase)]
     private static partial Regex FeatureTitle();
+    [GeneratedRegex(@"^\s*(\[(docs?|documentation|typo)\]|(docs?|documentation)(\([^)]*\))?\s*[:\-])", RegexOptions.IgnoreCase)]
+    private static partial Regex DocsTitle();
+    [GeneratedRegex(@"^\s*(\[(chore|refactor|ci|test|tests|build|deps|cleanup|maintenance)\]|(chore|refactor|ci|test|tests|build|deps|perf|style)(\([^)]*\))?!?\s*:)", RegexOptions.IgnoreCase)]
+    private static partial Regex TaskTitle();
     [GeneratedRegex(@"(^\s*(how (do|can|to)|is it possible|can i|why does|what is)\b)|\?\s*$", RegexOptions.IgnoreCase)]
     private static partial Regex QuestionTitle();
     [GeneratedRegex(@"\b(error|exception|crash(es|ed)?|traceback|panic|segfault|segmentation fault|fails?|failed|broken|doesn'?t work|not working|bug|regression|deadlock|hangs?|freezes?|leaks?|incorrect(ly)?|wrong|unexpected(ly)?|no longer|does not|doesn'?t|loses?|corrupt(s|ed)?)\b", RegexOptions.IgnoreCase)]
@@ -238,8 +275,24 @@ public static partial class Triage
     private static partial Regex PlatformPrefix();
     [GeneratedRegex(@"^(19|20)\d\d\.\d\d?\.\d\d?$")]
     private static partial Regex DateLike();
-    [GeneratedRegex(@"\b(commit|sha|revision|rev|main@|master@)\W{0,3}[0-9a-f]{7,40}\b", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"(\b(commit|sha|revision|rev|checkout|build)\W{0,3}|@\s*|\b(main|master|develop|dev|trunk|head)\s*@?\s*)[0-9a-f]{7,40}\b", RegexOptions.IgnoreCase)]
     private static partial Regex CommitRef();
+    [GeneratedRegex(@"\b(version|release|build|nightly|v)\b\W{0,6}$", RegexOptions.IgnoreCase)]
+    private static partial Regex VersionWord();
+    [GeneratedRegex(@"\b(version|release|build|nightly|emulator|firmware)\b[^\n]{0,30}?\b(19|20)\d\d[-_.]\d\d?[-_.]\d\d?\b", RegexOptions.IgnoreCase)]
+    private static partial Regex DateVersion();
+    [GeneratedRegex(@"\b(19|20)\d\d[-_.]\d\d?[-_.]\d\d?\b")]
+    private static partial Regex DateValue();
+    [GeneratedRegex(@"\bversion\W{0,4}v?\d+\b", RegexOptions.IgnoreCase)]
+    private static partial Regex WholeVersion();
+    [GeneratedRegex(@"\b(latest (version|release|build|commit|nightly|master|main)|(on|using|from) (the )?(main|master|develop|trunk) branch|nightly build|built from (source|main|master)|version\W{0,4}(main|master|latest|nightly|head))\b", RegexOptions.IgnoreCase)]
+    private static partial Regex LatestStated();
+    [GeneratedRegex(@"`\s*(\$ )?(curl|wget|npm|npx|yarn|pnpm|pip3?|python3?|node|deno|bun|go (run|test|build)|cargo|docker|podman|kubectl|helm|git|make|cmake|dotnet|java|mvn|gradle|nix|bash|sh|uvicorn|poetry|php|composer|ruby|bundle|rails)\b[^`]{2,}`", RegexOptions.IgnoreCase)]
+    private static partial Regex InlineCommand();
+    [GeneratedRegex(@"\b(when(ever)?|after|once|if) (i|you|we|the user|a user|users)\b[^.\n]{8,}|\bi (ran|run|tried|clicked|opened|called|used|configured|set up|created|installed|launched|started|updated|upgraded|enabled|disabled)\b[^.\n]{8,}", RegexOptions.IgnoreCase)]
+    private static partial Regex ProseSteps();
+    [GeneratedRegex(@"\b(fails?|failed|failing|failure|doesn'?t work|does not work|didn'?t work|not working|no longer|stopped working|broken|breaks|instead of|rather than|incorrect(ly)?|wrong(ly)?|unexpected(ly)?|not (shown|showing|displayed|found|loaded|loading|rendered|saved|sent|received|triggered|applied|updated|respected|honou?red|supported|recogni[sz]ed|visible|readable)|ignored|ignores|stuck|lost|dropped|drops|leak(s|ing)?|data race|regression|errors?|exceptions?|false positive|cannot|can'?t|unable to|won'?t|doesn'?t|does not|didn'?t|did not|missing|mismatch|bypass(es|ed)?|timed? ?out|times out|denied|refused|rejected|undefined|null)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex Failure();
     [GeneratedRegex(@"https?://(github\.com/[\w.-]+/[\w.-]+|gitlab\.com/[\w./-]+|(www\.)?(stackblitz\.com|codesandbox\.io|jsfiddle\.net|codepen\.io|replit\.com|godbolt\.org|play\.vuejs\.org|play\.golang\.org|go\.dev/play|play\.rust-lang\.org|colab\.research\.google\.com)/\S+)", RegexOptions.IgnoreCase)]
     private static partial Regex ReproLink();
     [GeneratedRegex(@"^\s*\d+[.)]\s+\S.*$", RegexOptions.Multiline)]

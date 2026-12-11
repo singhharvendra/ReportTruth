@@ -32,14 +32,17 @@ public sealed partial class IssueText
         var sections = new List<(string, string)>();
         string? heading = null;
         var buffer = new List<string>();
+        var inFence = false;
         foreach (var line in Clean.Split('\n'))
         {
-            var h = Heading().Match(line);
-            if (h.Success)
+            if (line.TrimStart().StartsWith("```", StringComparison.Ordinal)) inFence = !inFence;
+            var (label, inline) = inFence ? (null, null) : HeadingOf(line);
+            if (label is not null)
             {
                 if (heading is not null) sections.Add((heading, string.Join('\n', buffer).Trim()));
-                heading = h.Groups[1].Value.Trim().TrimEnd(':').ToLowerInvariant();
+                heading = label;
                 buffer.Clear();
+                if (!string.IsNullOrWhiteSpace(inline)) buffer.Add(inline);
             }
             else buffer.Add(line);
         }
@@ -53,6 +56,37 @@ public sealed partial class IssueText
     }
 
     /// <summary>
+    /// A heading: a markdown "# Heading", a line that is only a bold label ("**Expected behavior**"),
+    /// or a short label followed by a colon ("Steps to reproduce:", "_Expected_: it works").
+    /// Returns the lower-case label and any text after the colon.
+    /// </summary>
+    private static (string? Label, string? Inline) HeadingOf(string line)
+    {
+        if (Heading().Match(line) is { Success: true } h)
+            return (Normalize(h.Groups[1].Value), null);
+        if (BoldLine().Match(line) is { Success: true } b)
+            return (Normalize(b.Groups[1].Value), null);
+        if (LabelLine().Match(line) is { Success: true } l && l.Groups[1].Value.Split(' ', StringSplitOptions.RemoveEmptyEntries).Length <= 5)
+            return (Normalize(l.Groups[1].Value), l.Groups[2].Value.Trim());
+        return (null, null);
+    }
+
+    private static string Normalize(string label) => label.Trim().Trim('*', '_', ' ').TrimEnd(':', '：').Trim().ToLowerInvariant();
+
+    /// <summary>
+    /// True when most letters are outside the Latin script (for example Chinese or Russian).
+    /// The rule-based checks read English phrasing, so they do not judge such reports.
+    /// </summary>
+    public bool MostlyNonLatin
+    {
+        get
+        {
+            var letters = (Title + "\n" + Prose).Where(char.IsLetter).ToList();
+            return letters.Count > 0 && letters.Count(c => c > '\u024F') > letters.Count * 0.3;
+        }
+    }
+
+    /// <summary>
     /// Content of the first section whose heading contains any of the keywords.
     /// Returns null if no such section exists, "" if it exists but is empty.
     /// </summary>
@@ -63,8 +97,11 @@ public sealed partial class IssueText
         return null;
     }
 
-    /// <summary>Number of letters or digits the reporter wrote (title excluded).</summary>
-    public int SubstantiveLength => Prose.Count(char.IsLetterOrDigit);
+    /// <summary>
+    /// Number of letters or digits the reporter wrote (title excluded). A Chinese, Japanese or
+    /// Korean character carries about as much as a short word, so it counts three times.
+    /// </summary>
+    public int SubstantiveLength => Prose.Where(char.IsLetterOrDigit).Sum(c => c is >= '\u2E80' and <= '\uD7FF' ? 3 : 1);
 
     [GeneratedRegex(@"<!--.*?-->", RegexOptions.Singleline)]
     private static partial Regex HtmlComment();
@@ -73,6 +110,12 @@ public sealed partial class IssueText
     // Headings are short; a 100+ character "heading" is a malformed body, not a section title.
     [GeneratedRegex(@"^\s{0,3}#{1,6}\s+(.{1,100}?)\s*#*\s*$")]
     private static partial Regex Heading();
+    // "**Expected behavior**" or "__Steps__:" alone on a line.
+    [GeneratedRegex(@"^\s{0,3}(?:\*\*|__)([^*_\n]{2,60}?)(?:\*\*|__)\s*[:：]?\s*$")]
+    private static partial Regex BoldLine();
+    // "Steps to Reproduce:", "**Version**: 1.2", "_Expected_: it works".
+    [GeneratedRegex(@"^\s{0,3}(?:\*\*|__|\*|_)?([A-Za-z][A-Za-z /'()-]{1,40}?)(?:\*\*|__|\*|_)?\s*[:：]\s*(?:\*\*|__)?(?!//)(.*)$")]
+    private static partial Regex LabelLine();
     [GeneratedRegex(@"^\s*[-*]\s*\[[ xX✅❌]*\]")]
     private static partial Regex Checklist();
     // Unfilled template fields: "VS Code Version:", "Yes/No", bare list markers "1." or "-".

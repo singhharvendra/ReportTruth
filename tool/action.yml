@@ -29,7 +29,7 @@ outputs:
   verdict:
     description: complete | needs-info | empty | not-applicable
   kind:
-    description: bug | security | feature | question | unknown
+    description: bug | security | feature | question | documentation | task | unknown
 
 runs:
   using: docker
