@@ -124,7 +124,7 @@ jobs:
   triage:
     runs-on: ubuntu-latest
     steps:
-      - uses: singhharvendra/ReportTruth/tool@1ec32049341f12044628fc073fe5141fd30b8464 # v0.2.0
+      - uses: singhharvendra/ReportTruth/tool@b3ce42c5c18d8df997f80da0846a51cae05ec825 # v0.3.0
         with:
           dry-run: "true"    # start here: logs what it would post, posts nothing
 ```
@@ -136,7 +136,7 @@ days, then set it to `"false"`.
 - **Pinned and immutable.** The line above pins a full commit SHA, so new commits to this
   repository never change what runs in yours. Each release uses a versioned container image
   that is never overwritten, with signed build provenance you can check:
-  `gh attestation verify oci://ghcr.io/singhharvendra/reporttruth:0.2.0 --owner singhharvendra`
+  `gh attestation verify oci://ghcr.io/singhharvendra/reporttruth:0.3.0 --owner singhharvendra`
 - **Least privilege.** It needs only `issues: write`: no code, secrets or pull-request access.
 - **No outside calls.** It talks only to the GitHub API. No AI service, no telemetry.
 - **Cannot close.** It can only create or update its own comment and add or remove
