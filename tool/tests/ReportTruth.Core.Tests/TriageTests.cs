@@ -284,4 +284,76 @@ public class TriageTests
         var r = Triage.Run(IssueInput.Of("请求新增风格", "请求加一个红色风格的主题模板，谢谢"));
         Assert.NotEqual(Verdict.Empty, r.Verdict);
     }
+
+    // ------------------------------------------------ v0.3.0: fixes from the round-2 evaluation
+
+    [Theory]
+    [InlineData("`startQuery` in `pkg/db/db_client/db_client_execute.go` never closes the rows, so each retry leaks them.")]
+    [InlineData("The handler at app/src/main/kotlin/Handler.kt:44 skips the signature check, so events are accepted.")]
+    [InlineData("The body is copied twice in core/src/http.ts#L170 for every filter.")]
+    public void A_report_pointing_at_source_code_does_not_need_a_version(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Rows leak on retry", body, "bug"));
+        var v = Find(r, "version");
+        Assert.Equal(FindingStatus.Missing, v.Status);
+        Assert.False(v.Required);
+    }
+
+    [Theory]
+    [InlineData("### Commit hash\nbc0608afb88e6a29480d64b00b7b672eeec83e9f\n\nThe audio is distorted.")]
+    [InlineData("On master at `a5bb8b9c`, the images are dropped from the message.")]
+    [InlineData("### Environment\nLatest\n\nThe editor shifts down when switching tabs.")]
+    [InlineData("I am trying out the reload module in http4k v6 and nothing happens.")]
+    [InlineData("The [current implementation](https://github.com/acme/w/blob/6.20.0.3/core/http.kt) copies the body.")]
+    public void More_version_forms_are_accepted(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Problem", body.Replace("\\n", "\n"), "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "version").Status);
+    }
+
+    [Theory]
+    [InlineData("File c:\\Users\\me\\envs\\geo\\Lib\\site-packages\\geobr\\list_geobr.py:22, in list_geobr() raises ValueError.")]
+    [InlineData("Add this view to `app/index.tsx` and the shadow is not applied.")]
+    [InlineData("See https://github.com/other/lib/blob/main/src/video.c#L120 for the call that fails.")]
+    public void Stack_traces_own_files_and_links_still_need_a_version(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Problem", body, "bug"));
+        Assert.True(Find(r, "version").Required);
+    }
+
+    [Fact]
+    public void An_ip_address_is_still_not_a_version()
+    {
+        var r = Triage.Run(IssueInput.Of("Cannot connect", "Connecting to 192.168.1.20 fails with a timeout every time I try it.", "bug"));
+        Assert.Equal(FindingStatus.Missing, Find(r, "version").Status);
+    }
+
+    [Theory]
+    [InlineData("When using pnpm with node-linker=hoisted, shadow classes have no effect.")]
+    [InlineData("After uninstalling a plugin the tool asks to remove the existing connections.")]
+    [InlineData("I followed the instructions in the README and the install fails on Windows.")]
+    [InlineData("I'm trying to cross compile the example app for Windows and the linker fails.")]
+    public void Steps_described_as_a_situation_count(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Problem", "Version 1.0.0. " + body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "steps").Status);
+    }
+
+    [Theory]
+    [InlineData("The keyboard disappears by itself while typing in version 2.1.0.")]
+    [InlineData("Version 4.1.31 includes a 10 MB test binary by mistake.")]
+    public void More_failure_words_imply_the_expected_behaviour(string body)
+    {
+        var r = Triage.Run(IssueInput.Of("Problem", body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "expected-actual").Status);
+    }
+
+    [Fact]
+    public void A_portuguese_report_with_english_code_is_not_judged_on_wording()
+    {
+        const string body = "Olá, estou no R e tenho um MacBook. Baixei a nova versão do pacote e quando tento baixar os dados acontece isso: `read_municipality(year = 2010)` retorna um erro. Gostaria de saber o que preciso fazer para conseguir resolver isso.";
+        var r = Triage.Run(IssueInput.Of("Read Municipality não funciona", body, "bug"));
+        Assert.Equal(FindingStatus.Present, Find(r, "steps").Status);
+        Assert.Equal(FindingStatus.Present, Find(r, "expected-actual").Status);
+    }
 }

@@ -74,17 +74,31 @@ public sealed partial class IssueText
     private static string Normalize(string label) => label.Trim().Trim('*', '_', ' ').TrimEnd(':', '：').Trim().ToLowerInvariant();
 
     /// <summary>
-    /// True when most letters are outside the Latin script (for example Chinese or Russian).
-    /// The rule-based checks read English phrasing, so they do not judge such reports.
+    /// Whether the reporter's own words (code, links and logs removed) look like English.
+    /// The rule-based checks read English phrasing, so they do not judge other languages.
+    /// False when most letters are outside the Latin script, or when common English words are
+    /// rare (for example a report in Portuguese).
     /// </summary>
-    public bool MostlyNonLatin
+    public bool LooksEnglish
     {
         get
         {
-            var letters = (Title + "\n" + Prose).Where(char.IsLetter).ToList();
-            return letters.Count > 0 && letters.Count(c => c > '\u024F') > letters.Count * 0.3;
+            var words = CodeFence().Replace(Title + "\n" + Prose, " ");
+            words = InlineCodeOrLink().Replace(words, " ");
+            var letters = words.Where(char.IsLetter).ToList();
+            if (letters.Count > 0 && letters.Count(c => c > '\u024F') > letters.Count * 0.3) return false;
+            var tokens = Word().Matches(words).Select(m => m.Value.ToLowerInvariant()).ToList();
+            if (tokens.Count < 15) return true;
+            return tokens.Count(EnglishWords.Contains) >= tokens.Count * 0.05;
         }
     }
+
+    private static readonly HashSet<string> EnglishWords =
+    [
+        "the", "is", "it", "to", "and", "of", "when", "not", "this", "that", "with", "for", "but", "be",
+        "are", "was", "after", "does", "doesn't", "have", "has", "from", "can", "should", "would",
+        "there", "what", "which", "you", "my", "we", "if", "using", "an", "or", "seems", "should",
+    ];
 
     /// <summary>
     /// Content of the first section whose heading contains any of the keywords.
@@ -123,4 +137,8 @@ public sealed partial class IssueText
     private static partial Regex EmptyField();
     [GeneratedRegex(@"```[^\n]*\n(.*?)```", RegexOptions.Singleline)]
     private static partial Regex CodeFence();
+    [GeneratedRegex(@"`[^`\n]*`|https?://\S+|<[^>\n]+>")]
+    private static partial Regex InlineCodeOrLink();
+    [GeneratedRegex(@"[\p{L}']+")]
+    private static partial Regex Word();
 }

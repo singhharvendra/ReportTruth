@@ -108,12 +108,15 @@ public static partial class Triage
         // Inside a version section, a dated build ("2026_05_30") is the version.
         if (section is not null && DateValue().Match(section) is { Success: true } dv)
             return new(id, title, FindingStatus.Present, true, "A dated version or build is stated.", dv.Value);
+        if (section is not null && BranchWord().Match(section) is { Success: true } bw)
+            return new(id, title, FindingStatus.Present, true, "The reporter says which release or branch they use.", bw.Value.Trim());
         foreach (var source in new[] { section, t.Clean, t.Title })
         {
             if (string.IsNullOrEmpty(source)) continue;
             foreach (Match m in VersionLike().Matches(source))
             {
-                if (IPv4().IsMatch(m.Value)) continue;
+                // "1.2.3.4" is an address, unless it sits in a release or tag link ("blob/6.20.0.3/").
+                if (IPv4().IsMatch(m.Value) && !ReleasePath().IsMatch(source[Math.Max(0, m.Index - 30)..m.Index])) continue;
                 // "2025.1.2" is a date unless it is called a version or build.
                 if (DateLike().IsMatch(m.Value) && !VersionWord().IsMatch(source[Math.Max(0, m.Index - 30)..m.Index])) continue;
                 // "Ubuntu 24.04", "Python 3.12": platform versions, not the affected version.
@@ -128,7 +131,14 @@ public static partial class Triage
                 return new(id, title, FindingStatus.Present, true, "A version number is stated.", Snip(source, w));
             if (LatestStated().Match(source) is { Success: true } l)
                 return new(id, title, FindingStatus.Present, true, "The reporter says which release or branch they use.", Snip(source, l));
+            if (MajorVersion().Match(source) is { Success: true } mv)
+                return new(id, title, FindingStatus.Present, true, "A major version is stated.", Snip(source, mv));
         }
+        // A report that points at a source file or line refers to the current code: a release
+        // number adds little, so the version becomes optional instead of being asked for.
+        if (SourceRefs(t.Clean).FirstOrDefault() is { } src)
+            return new(id, title, FindingStatus.Missing, false,
+                "No version, but the report points at the source code, so it refers to the current code (version not required).", src);
         return new(id, title, FindingStatus.Missing, true,
             section is not null ? "The version section is empty or contains no version number." : "No version number or commit found.",
             AskReporter: "the exact version you are using (and whether it still happens on the latest release)");
@@ -155,10 +165,12 @@ public static partial class Triage
             return new(id, title, FindingStatus.Present, true, "A code sample or command is included.", First(code));
         if (InlineCommand().Match(t.Clean) is { Success: true } cmd)
             return new(id, title, FindingStatus.Present, true, "A command to run is given.", cmd.Value);
-        if (ProseSteps().Match(t.Prose) is { Success: true } ps)
-            return new(id, title, FindingStatus.Present, true, "The steps are described in the text.", First(ps.Value));
-        if (t.MostlyNonLatin)
-            return new(id, title, FindingStatus.Present, true, "Not checked: the report is mostly in a language these rules do not read.");
+        var prose = ProseSteps().Match(t.Prose);
+        if (!prose.Success) prose = GerundSteps().Match(t.Prose);
+        if (prose.Success)
+            return new(id, title, FindingStatus.Present, true, "The steps are described in the text.", First(prose.Value));
+        if (!t.LooksEnglish)
+            return new(id, title, FindingStatus.Present, true, "Not checked: the report is not written in English, and these rules read English wording.");
         return new(id, title, FindingStatus.Missing, true,
             section is not null ? "The reproduction section is empty or too short to follow." : "No steps, code sample or reproduction link found.",
             AskReporter: "minimal steps or a code sample that reproduces the problem");
@@ -184,8 +196,8 @@ public static partial class Triage
                 "The report describes a failure, so the expected behaviour is implied.", fail.Value);
         if (t.CodeBlocks.Any(c => StackTrace().IsMatch(c)) || StackTrace().IsMatch(t.Clean))
             return new(id, title, FindingStatus.Present, true, "Error output shows what happened; the expected behaviour is implied.");
-        if (t.MostlyNonLatin)
-            return new(id, title, FindingStatus.Present, true, "Not checked: the report is mostly in a language these rules do not read.");
+        if (!t.LooksEnglish)
+            return new(id, title, FindingStatus.Present, true, "Not checked: the report is not written in English, and these rules read English wording.");
         var missing = (exp, act) switch
         {
             (false, false) => "what you expected to happen and what happened instead",
@@ -275,7 +287,7 @@ public static partial class Triage
     private static partial Regex PlatformPrefix();
     [GeneratedRegex(@"^(19|20)\d\d\.\d\d?\.\d\d?$")]
     private static partial Regex DateLike();
-    [GeneratedRegex(@"(\b(commit|sha|revision|rev|checkout|build)\W{0,3}|@\s*|\b(main|master|develop|dev|trunk|head)\s*@?\s*)[0-9a-f]{7,40}\b", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"(\b(commit( hash| id)?|sha|revision|rev|checkout|build|at|on)\W{0,3}|@\s*|\b(main|master|develop|dev|trunk|head)\s*(@|at)?\W{0,3})(?=[0-9a-f]*\d)[0-9a-f]{7,40}\b", RegexOptions.IgnoreCase)]
     private static partial Regex CommitRef();
     [GeneratedRegex(@"\b(version|release|build|nightly|v)\b\W{0,6}$", RegexOptions.IgnoreCase)]
     private static partial Regex VersionWord();
@@ -287,11 +299,39 @@ public static partial class Triage
     private static partial Regex WholeVersion();
     [GeneratedRegex(@"\b(latest (version|release|build|commit|nightly|master|main)|(on|using|from) (the )?(main|master|develop|trunk) branch|nightly build|built from (source|main|master)|version\W{0,4}(main|master|latest|nightly|head))\b", RegexOptions.IgnoreCase)]
     private static partial Regex LatestStated();
+    [GeneratedRegex(@"^\W*(latest|main|master|nightly|head|trunk|develop)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex BranchWord();
+    [GeneratedRegex(@"(blob|tree|tag|tags|releases|download)/v?$|version\W{0,4}$", RegexOptions.IgnoreCase)]
+    private static partial Regex ReleasePath();
+    [GeneratedRegex(@"(?<![/\w.])v\d{1,3}(?![\w/.])")]
+    private static partial Regex MajorVersion();
+    // "src/db/client.go:42", "client.go#L42", "`pkg/db/client/execute.go`" (two folders deep, so a
+    // reporter's own "app/index.tsx" does not count). Links are left out: the rules do not know
+    // which repository the issue belongs to. Lines of a stack trace are skipped.
+    [GeneratedRegex(@"[\w./-]+\.(go|rs|py|ts|tsx|js|jsx|mjs|java|kt|cs|cpp|cc|c|h|hpp|rb|php|swift|scala|ex|exs|zig|lua|dart|vue|svelte|sh|cls|sql)(:\d+|#L\d+)\b|`[\w.-]+/[\w.-]+/[\w./-]+\.(go|rs|py|ts|tsx|js|jsx|mjs|java|kt|cs|cpp|cc|c|h|hpp|rb|php|swift|scala|ex|exs|zig|lua|dart|vue|svelte|sh|cls|sql|json|ya?ml|toml)`", RegexOptions.IgnoreCase)]
+    private static partial Regex SourceRef();
+    [GeneratedRegex(@"Traceback|\bFile ""|\bFile [~/\\A-Za-z]|:\d+, in |site-packages|node_modules|^\s*at |-+>|\bpanic:|goroutine \d+", RegexOptions.IgnoreCase | RegexOptions.Multiline)]
+    private static partial Regex TraceLine();
+
+    private static IEnumerable<string> SourceRefs(string text)
+    {
+        foreach (Match m in SourceRef().Matches(text))
+        {
+            var start = text.LastIndexOf('\n', Math.Max(0, m.Index - 1)) + 1;
+            var end = text.IndexOf('\n', m.Index);
+            var line = text[start..(end < 0 ? text.Length : end)];
+            var token = text[(text.LastIndexOfAny([' ', '\n', '(', '<'], Math.Max(0, m.Index - 1)) + 1)..(m.Index + m.Length)];
+            if (token.Contains("://")) continue; // part of a link
+            if (!TraceLine().IsMatch(line)) yield return m.Value.Trim('`');
+        }
+    }
+    [GeneratedRegex(@"(^|[.!?:]\s+|\n)(when|while|after|on|upon|before)?\s*(using|running|calling|opening|building|installing|creating|connecting|switching|clicking|uploading|downloading|importing|exporting|launching|starting|compiling|configuring|deploying|loading|saving|sending|selecting|enabling|disabling|upgrading|updating|uninstalling|removing|adding)\b[^.\n]{8,}|\b(following|followed) the (instructions|steps|readme|docs|documentation|guide|example|tutorial|quick ?start)\b|\b(i('m| am)?|we('re| are)?) (trying|tried) to \w+[^.\n]{6,}", RegexOptions.IgnoreCase)]
+    private static partial Regex GerundSteps();
     [GeneratedRegex(@"`\s*(\$ )?(curl|wget|npm|npx|yarn|pnpm|pip3?|python3?|node|deno|bun|go (run|test|build)|cargo|docker|podman|kubectl|helm|git|make|cmake|dotnet|java|mvn|gradle|nix|bash|sh|uvicorn|poetry|php|composer|ruby|bundle|rails)\b[^`]{2,}`", RegexOptions.IgnoreCase)]
     private static partial Regex InlineCommand();
     [GeneratedRegex(@"\b(when(ever)?|after|once|if) (i|you|we|the user|a user|users)\b[^.\n]{8,}|\bi (ran|run|tried|clicked|opened|called|used|configured|set up|created|installed|launched|started|updated|upgraded|enabled|disabled)\b[^.\n]{8,}", RegexOptions.IgnoreCase)]
     private static partial Regex ProseSteps();
-    [GeneratedRegex(@"\b(fails?|failed|failing|failure|doesn'?t work|does not work|didn'?t work|not working|no longer|stopped working|broken|breaks|instead of|rather than|incorrect(ly)?|wrong(ly)?|unexpected(ly)?|not (shown|showing|displayed|found|loaded|loading|rendered|saved|sent|received|triggered|applied|updated|respected|honou?red|supported|recogni[sz]ed|visible|readable)|ignored|ignores|stuck|lost|dropped|drops|leak(s|ing)?|data race|regression|errors?|exceptions?|false positive|cannot|can'?t|unable to|won'?t|doesn'?t|does not|didn'?t|did not|missing|mismatch|bypass(es|ed)?|timed? ?out|times out|denied|refused|rejected|undefined|null)\b", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"\b(fails?|failed|failing|failure|doesn'?t work|does not work|didn'?t work|not working|no longer|stopped working|broken|breaks|instead of|rather than|incorrect(ly)?|wrong(ly)?|unexpected(ly)?|not (shown|showing|displayed|found|loaded|loading|rendered|saved|sent|received|triggered|applied|updated|respected|honou?red|supported|recogni[sz]ed|visible|readable)|ignored|ignores|stuck|lost|dropped|drops|leak(s|ing)?|data race|regression|errors?|exceptions?|false positive|cannot|can'?t|unable to|won'?t|doesn'?t|does not|didn'?t|did not|missing|mismatch|bypass(es|ed)?|timed? ?out|times out|denied|refused|rejected|undefined|null|disappear(s|ed|ing)?|vanish(es|ed)?|by mistake|mistakenly|accidentally|shouldn'?t|should not|blank|freez(es|ing)|flicker(s|ing)?|distorted|garbled|misleading|duplicated?|twice|slow|takes (too )?long|corrupt(s|ed)?)\b", RegexOptions.IgnoreCase)]
     private static partial Regex Failure();
     [GeneratedRegex(@"https?://(github\.com/[\w.-]+/[\w.-]+|gitlab\.com/[\w./-]+|(www\.)?(stackblitz\.com|codesandbox\.io|jsfiddle\.net|codepen\.io|replit\.com|godbolt\.org|play\.vuejs\.org|play\.golang\.org|go\.dev/play|play\.rust-lang\.org|colab\.research\.google\.com)/\S+)", RegexOptions.IgnoreCase)]
     private static partial Regex ReproLink();
