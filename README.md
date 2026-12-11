@@ -20,7 +20,8 @@ volunteer time. ReportTruth has two parts:
 > report "AI-generated" or "invalid". It asks for evidence. **A maintainer always decides.**
 
 **Status: early (v0.4).** On a held-out test it commented on 3% of good reports, and most of
-its comments asked for something that was really missing. It now asks only when a report is
+its comments asked for something that was really missing (preliminary: 18 comments, not yet
+human-reviewed). It now asks only when a report is
 near-empty or the reporter left a template field blank. The dataset is at the pilot stage. See
 [Limitations](#limitations).
 

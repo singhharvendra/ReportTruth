@@ -7,7 +7,7 @@ was fetched. Tool: commit `958791a`, released as v0.4.0 with no rule changes. Sa
 
 ## Summary
 
-**v0.4 meets all three pre-set criteria.** It asks rarely, and when it asks it is usually
+**v0.4 meets all three pre-set criteria (preliminary: assistant audit, not yet human-reviewed).** It asks rarely, and when it asks it is usually
 right. It is based on only 18 asks, so the uncertainty is wide.
 
 | Measure | v0.3 (round 3) | v0.4 (round 4) | Criterion | Met? |
