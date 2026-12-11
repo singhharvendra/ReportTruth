@@ -1,0 +1,116 @@
+band,repo,status
+500..999,BiBoyang/GoldHouse-for-iOS,skipped (0 eligible accepted)
+500..999,oransel/node-talib,skipped (1 eligible accepted)
+500..999,google/jax-cfd,skipped (0 eligible accepted)
+500..999,scikit-rf/scikit-rf,"used (3 accepted, 0 rejected)"
+500..999,JetBrains/markdown,"used (3 accepted, 1 rejected)"
+500..999,charlie947/motion-graphics-skills,excluded (development set)
+500..999,OCA/server-tools,skipped (2 eligible accepted)
+500..999,QIN2DIM/V2RSS,skipped (0 eligible accepted)
+500..999,Emrodev/IPVIO-Stream,skipped (0 eligible accepted)
+500..999,UnboundTechCo/defyxVPN,"used (3 accepted, 0 rejected)"
+500..999,theori-io/nrsc5,"used (3 accepted, 3 rejected)"
+500..999,robomechanics/quad-sdk,skipped (0 eligible accepted)
+500..999,wirecube/android_additive_animations,excluded (development set)
+500..999,tvrzna/emptty,"used (3 accepted, 1 rejected)"
+500..999,n2ns/antigravity-panel,excluded (development set)
+500..999,pop-os/libcosmic,excluded (development set)
+500..999,leekleak/traffic-light,skipped (2 eligible accepted)
+500..999,dim13/otpauth,excluded (development set)
+500..999,spring-guides/tut-spring-boot-kotlin,skipped (0 eligible accepted)
+500..999,MethanePowered/MethaneKit,skipped (1 eligible accepted)
+500..999,livekit-examples/agent-starter-react,skipped (2 eligible accepted)
+500..999,mpvRex/REX-Player,"used (3 accepted, 3 rejected)"
+500..999,rails-sqlserver/activerecord-sqlserver-adapter,"used (3 accepted, 0 rejected)"
+500..999,aidenlx/media-extended,excluded (development set)
+500..999,ablab/spades,excluded (development set)
+500..999,MzHmO/Exploit-Street,skipped (0 eligible accepted)
+500..999,dominikmartn/hue,skipped (0 eligible accepted)
+500..999,solst-ice/chirp,skipped (0 eligible accepted)
+500..999,ipea/geobr,excluded (development set)
+500..999,paed01/bpmn-engine,skipped (0 eligible accepted)
+500..999,Keyfactor/ejbca-ce,excluded (development set)
+500..999,microsoft/vstest,"used (3 accepted, 0 rejected)"
+500..999,RoaringBitmap/roaring-rs,excluded (development set)
+500..999,bitwire-it/ipblocklist,skipped (0 eligible accepted)
+500..999,rubocop/rspec-style-guide,skipped (0 eligible accepted)
+500..999,uholeschak/ediabaslib,skipped (0 eligible accepted)
+500..999,Rogue24/JPImageresizerView,skipped (0 eligible accepted)
+500..999,todbot/blink1,skipped (0 eligible accepted)
+500..999,cunyu1943/JavaPark,skipped (0 eligible accepted)
+500..999,MatiPl01/react-native-sortables,excluded (development set)
+500..999,mattpocock/course-video-manager,excluded (development set)
+500..999,PlaceholderAPI/PlaceholderAPI,skipped (2 eligible accepted)
+500..999,F-star/suika,excluded (development set)
+500..999,RaspberryPiFoundation/blockly-samples,excluded (development set)
+500..999,dhall-lang/dhall-haskell,"used (3 accepted, 0 rejected)"
+500..999,angular-schule/angular-cli-ghpages,"used (3 accepted, 0 rejected)"
+500..999,TheAxelander/OpenBudgeteer,skipped (0 eligible accepted)
+500..999,Heerozh/spectre,skipped (0 eligible accepted)
+500..999,ailabx/agilab,skipped (0 eligible accepted)
+500..999,HarbourMasters/Ghostship,"used (3 accepted, 0 rejected)"
+500..999,lfnoise/sapf,skipped (0 eligible accepted)
+500..999,jm33-m0/kms-activate,skipped (0 eligible accepted)
+500..999,element-hq/element-x-ios,"used (3 accepted, 3 rejected)"
+1000..2999,microsoft/AttackSurfaceAnalyzer,skipped (0 eligible accepted)
+1000..2999,unjs/jiti,"used (3 accepted, 2 rejected)"
+1000..2999,yunionio/cloudpods,"used (3 accepted, 2 rejected)"
+1000..2999,edrlab/thorium-reader,"used (3 accepted, 3 rejected)"
+1000..2999,madler/pigz,skipped (0 eligible accepted)
+1000..2999,docsy/docsy,"used (3 accepted, 1 rejected)"
+1000..2999,0no-co/gql.tada,"used (3 accepted, 3 rejected)"
+1000..2999,NotProtonNot/NotProton,"used (3 accepted, 3 rejected)"
+1000..2999,jedisct1/minisign,skipped (0 eligible accepted)
+1000..2999,codigoencasa/builderbot,"used (3 accepted, 0 rejected)"
+1000..2999,agda/agda,"used (3 accepted, 3 rejected)"
+1000..2999,Card-Forge/forge,"used (3 accepted, 3 rejected)"
+1000..2999,ibelick/skills,skipped (0 eligible accepted)
+1000..2999,pass-with-high-score/blockads-android,excluded (development set)
+1000..2999,boredazfcuk/docker-icloudpd,"used (3 accepted, 3 rejected)"
+1000..2999,FWGS/xash3d-fwgs,"used (3 accepted, 3 rejected)"
+1000..2999,aljazceru/awesome-nostr,"used (3 accepted, 0 rejected)"
+3000..9999,ccfddl/ccf-deadlines,"used (3 accepted, 1 rejected)"
+3000..9999,AdAway/AdAway,skipped (0 eligible accepted)
+3000..9999,oclif/oclif,"used (3 accepted, 3 rejected)"
+3000..9999,koral--/android-gif-drawable,"used (3 accepted, 1 rejected)"
+3000..9999,maxgoedjen/secretive,"used (3 accepted, 1 rejected)"
+3000..9999,kyrolabs/awesome-langchain,skipped (0 eligible accepted)
+3000..9999,eze-is/web-access,skipped (2 eligible accepted)
+3000..9999,carbon-design-system/carbon,"used (3 accepted, 3 rejected)"
+3000..9999,agenda/agenda,"used (3 accepted, 0 rejected)"
+3000..9999,probot/probot,"used (3 accepted, 3 rejected)"
+3000..9999,openbao/openbao,"used (3 accepted, 3 rejected)"
+3000..9999,spring-projects/spring-ai,"used (3 accepted, 3 rejected)"
+3000..9999,bluesky-social/atproto,"used (3 accepted, 2 rejected)"
+3000..9999,xberg-io/xberg,"used (3 accepted, 2 rejected)"
+3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,"used (3 accepted, 3 rejected)"
+10000..49999,curl/curl,excluded (development set)
+10000..49999,Light-City/CPlusPlusThings,skipped (2 eligible accepted)
+10000..49999,pingcap/tidb,"used (3 accepted, 3 rejected)"
+10000..49999,HKUDS/LightRAG,"used (3 accepted, 3 rejected)"
+10000..49999,facebookresearch/faiss,"used (3 accepted, 1 rejected)"
+10000..49999,ToolJet/ToolJet,"used (3 accepted, 3 rejected)"
+10000..49999,tinyhumansai/openhuman,"used (3 accepted, 1 rejected)"
+10000..49999,php/php-src,"used (3 accepted, 3 rejected)"
+10000..49999,ashishps1/awesome-system-design-resources,skipped (1 eligible accepted)
+10000..49999,psf/black,"used (3 accepted, 3 rejected)"
+10000..49999,saadeghi/daisyui,"used (3 accepted, 3 rejected)"
+10000..49999,faif/python-patterns,skipped (0 eligible accepted)
+10000..49999,pola-rs/polars,"used (3 accepted, 3 rejected)"
+10000..49999,lfnovo/open-notebook,"used (3 accepted, 3 rejected)"
+10000..49999,storytold/artcraft,"used (3 accepted, 3 rejected)"
+10000..49999,duckdb/duckdb,"used (3 accepted, 3 rejected)"
+>=50000,MHSanaei/3x-ui,"used (3 accepted, 3 rejected)"
+>=50000,google/guava,"used (3 accepted, 0 rejected)"
+>=50000,jekyll/jekyll,"used (3 accepted, 3 rejected)"
+>=50000,run-llama/llama_index,"used (3 accepted, 3 rejected)"
+>=50000,calcom/cal.diy,"used (3 accepted, 3 rejected)"
+>=50000,skylot/jadx,"used (3 accepted, 3 rejected)"
+>=50000,team-spotube/spotube,"used (3 accepted, 3 rejected)"
+>=50000,ClickHouse/ClickHouse,"used (3 accepted, 3 rejected)"
+>=50000,DefinitelyTyped/DefinitelyTyped,"used (3 accepted, 3 rejected)"
+>=50000,charlax/professional-programming,skipped (0 eligible accepted)
+>=50000,apple/container,"used (3 accepted, 3 rejected)"
+>=50000,nlohmann/json,"used (3 accepted, 3 rejected)"
+>=50000,justjavac/wechat-miniapp-radar,skipped (0 eligible accepted)
+>=50000,TanStack/query,"used (3 accepted, 3 rejected)"

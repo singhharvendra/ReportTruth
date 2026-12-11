@@ -19,7 +19,7 @@ volunteer time. ReportTruth has two parts:
 > **Safety rule:** ReportTruth never closes, locks or deletes anything, and it never labels a
 > report "AI-generated" or "invalid". It asks for evidence. **A maintainer always decides.**
 
-**Status: early (v0.2).** The tool works, but held-out tests show it still asks too often on
+**Status: early (v0.3).** The tool works, but held-out tests show it still asks too often on
 good reports; use dry-run for now. The dataset is at the pilot stage. See
 [Limitations](#limitations).
 
@@ -214,11 +214,12 @@ dotnet test
 ## Limitations
 
 - **Measured on accepted issues from repositories it had never seen, it still asks too often.**
-  v0.1.0 commented on 42% of good issues, mostly asking for things already there. v0.2.0
-  comments on 27%, and about half of those asks are still unnecessary
-  ([round 1](research/heldout_eval_results.md), [round 2](research/heldout_eval2_results.md)).
-  Use `dry-run: "true"` until it meets the pre-set bar: at most 20% asks, at most 25% of them
-  unnecessary.
+  The share of good issues that get a comment fell from 42% (v0.1.0) to 27% (v0.2.0) to 21%
+  (v0.3.0), and v0.3.0 now comments less on good issues than on rejected ones (21% vs 31%).
+  But about 4 in 10 of its asks are for something already in the report
+  ([round 1](research/heldout_eval_results.md), [round 2](research/heldout_eval2_results.md),
+  [round 3](research/heldout_eval3_results.md)). Use `dry-run: "true"` until it meets the
+  pre-set bar: at most 20% asks, at most 25% of them unnecessary.
 - The checks are rule-based. They can't tell whether a complete report is correct.
 - Completeness checking for issues also exists elsewhere (see
   [name_and_overlap_2026-12-10.md](research/name_and_overlap_2026-12-10.md)). ReportTruth adds

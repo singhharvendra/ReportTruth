@@ -3,7 +3,25 @@
 All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/).
 
-## [0.2.0] - 2026-12-10
+## [0.3.0] - 2026-12-10
+
+Fixes from the round-2 evaluation. On a third held-out sample, v0.3.0 comments on 21% of
+accepted issues (v0.2.0: 27%) and on 31% of rejected ones; 43% of its asks are still
+unnecessary, so dry-run remains recommended. See `research/heldout_eval3_results.md`.
+
+### Changed
+- Version: no longer required when the report points at a source file in the project
+  (`pkg/db/client.go:42`, `` `src/output/tagged.rs` ``); it is listed as optional instead.
+  Stack-trace lines, links and shallow paths such as `app/index.tsx` do not count.
+- Version: "Commit hash …", "on master at `a5bb8b9`", a version section that says "Latest" or
+  "main", `v6`, and four-part versions in release links are accepted.
+- Steps: a described situation counts ("When using X with Y…", "After uninstalling…", "I
+  followed the README…", "I'm trying to…").
+- Expected vs actual: more failure words ("disappears", "by mistake", "blank", "slow", …).
+- Language: reports whose own words are not English (for example Portuguese with English
+  code) are not judged on English wording.
+
+
 
 Fixes from a held-out evaluation on 180 accepted issues, where v0.1.0 asked for information
 that was already present in 82% of its comments. On a new held-out sample, v0.2.0 comments on
@@ -46,5 +64,6 @@ First release.
 - No code path closes, locks or deletes issues; a test enforces this.
 - Only labels with the `reporttruth/` prefix are ever changed.
 
+[0.3.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.3.0
 [0.2.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.2.0
 [0.1.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.1.0

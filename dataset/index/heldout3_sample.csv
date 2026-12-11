@@ -1,0 +1,308 @@
+group,band,repo,number,url,author_association,created_at,closed_at,edited,labels
+accepted,500..999,scikit-rf/scikit-rf,1444,https://github.com/scikit-rf/scikit-rf/issues/1444,CONTRIBUTOR,2026-10-06T14:57:31Z,2026-10-11T17:59:41Z,0,Is it a bug?;Calibration
+accepted,500..999,scikit-rf/scikit-rf,1300,https://github.com/scikit-rf/scikit-rf/issues/1300,NONE,2025-08-15T07:57:42Z,2025-09-11T17:02:39Z,0,Bug;VectorFitting
+accepted,500..999,scikit-rf/scikit-rf,1450,https://github.com/scikit-rf/scikit-rf/issues/1450,CONTRIBUTOR,2026-10-12T02:03:01Z,2026-10-18T05:25:44Z,0,Feature Request;Touchstone
+accepted,500..999,JetBrains/markdown,250,https://github.com/JetBrains/markdown/issues/250,CONTRIBUTOR,2026-10-20T00:17:29Z,2026-10-20T07:09:00Z,0,
+accepted,500..999,JetBrains/markdown,179,https://github.com/JetBrains/markdown/issues/179,CONTRIBUTOR,2025-11-06T03:12:25Z,2026-08-20T16:36:48Z,1,
+accepted,500..999,JetBrains/markdown,211,https://github.com/JetBrains/markdown/issues/211,CONTRIBUTOR,2026-08-05T07:25:00Z,2026-08-18T14:51:12Z,0,
+rejected,500..999,JetBrains/markdown,176,https://github.com/JetBrains/markdown/issues/176,NONE,2025-09-16T02:15:41Z,2026-09-04T09:25:53Z,0,
+accepted,500..999,UnboundTechCo/defyxVPN,73,https://github.com/UnboundTechCo/defyxVPN/issues/73,CONTRIBUTOR,2025-11-04T13:10:02Z,2025-11-17T06:26:10Z,1,enhancement;Windows;Linux;macOS
+accepted,500..999,UnboundTechCo/defyxVPN,7,https://github.com/UnboundTechCo/defyxVPN/issues/7,CONTRIBUTOR,2025-09-27T08:06:38Z,2025-10-31T08:54:15Z,1,UI/UX;In Progress
+accepted,500..999,UnboundTechCo/defyxVPN,6,https://github.com/UnboundTechCo/defyxVPN/issues/6,CONTRIBUTOR,2025-09-27T07:54:50Z,2025-10-20T05:24:30Z,0,UI/UX;In Progress
+accepted,500..999,theori-io/nrsc5,374,https://github.com/theori-io/nrsc5/issues/374,CONTRIBUTOR,2025-03-15T00:01:36Z,2025-05-07T05:57:04Z,0,enhancement
+accepted,500..999,theori-io/nrsc5,361,https://github.com/theori-io/nrsc5/issues/361,CONTRIBUTOR,2025-02-21T02:48:51Z,2025-02-25T03:05:44Z,1,bug
+accepted,500..999,theori-io/nrsc5,466,https://github.com/theori-io/nrsc5/issues/466,CONTRIBUTOR,2025-12-21T05:54:05Z,2025-12-21T15:55:16Z,0,
+rejected,500..999,theori-io/nrsc5,450,https://github.com/theori-io/nrsc5/issues/450,CONTRIBUTOR,2025-09-04T18:33:15Z,2026-03-31T20:40:34Z,0,enhancement;api
+rejected,500..999,theori-io/nrsc5,472,https://github.com/theori-io/nrsc5/issues/472,NONE,2025-12-24T06:35:37Z,2025-12-25T14:04:20Z,0,
+rejected,500..999,theori-io/nrsc5,510,https://github.com/theori-io/nrsc5/issues/510,NONE,2026-06-15T18:12:47Z,2026-06-15T22:53:07Z,0,enhancement;api
+accepted,500..999,tvrzna/emptty,147,https://github.com/tvrzna/emptty/issues/147,CONTRIBUTOR,2025-11-05T18:17:29Z,2025-11-25T06:33:57Z,1,
+accepted,500..999,tvrzna/emptty,162,https://github.com/tvrzna/emptty/issues/162,CONTRIBUTOR,2026-09-29T23:34:59Z,2026-10-02T10:15:50Z,1,
+accepted,500..999,tvrzna/emptty,157,https://github.com/tvrzna/emptty/issues/157,CONTRIBUTOR,2026-03-10T21:27:56Z,2026-03-12T07:39:23Z,0,
+rejected,500..999,tvrzna/emptty,146,https://github.com/tvrzna/emptty/issues/146,NONE,2025-10-23T08:26:17Z,2025-10-29T17:10:51Z,1,
+accepted,500..999,mpvRex/REX-Player,37,https://github.com/mpvRex/REX-Player/issues/37,NONE,2026-04-22T20:01:42Z,2026-04-30T10:40:42Z,0,
+accepted,500..999,mpvRex/REX-Player,48,https://github.com/mpvRex/REX-Player/issues/48,CONTRIBUTOR,2026-05-05T22:41:26Z,2026-05-27T19:48:56Z,0,
+accepted,500..999,mpvRex/REX-Player,173,https://github.com/mpvRex/REX-Player/issues/173,NONE,2026-07-03T15:27:37Z,2026-07-04T19:04:08Z,0,bug
+rejected,500..999,mpvRex/REX-Player,110,https://github.com/mpvRex/REX-Player/issues/110,NONE,2026-05-28T21:02:14Z,2026-06-03T22:18:26Z,0,
+rejected,500..999,mpvRex/REX-Player,277,https://github.com/mpvRex/REX-Player/issues/277,NONE,2026-08-12T16:09:31Z,2026-08-12T17:27:23Z,0,
+rejected,500..999,mpvRex/REX-Player,328,https://github.com/mpvRex/REX-Player/issues/328,NONE,2026-09-02T04:01:51Z,2026-09-06T12:16:40Z,0,
+accepted,500..999,rails-sqlserver/activerecord-sqlserver-adapter,1402,https://github.com/rails-sqlserver/activerecord-sqlserver-adapter/issues/1402,CONTRIBUTOR,2026-09-01T05:11:23Z,2026-10-11T16:19:39Z,1,bug;accepting-pr;rails-8.0
+accepted,500..999,rails-sqlserver/activerecord-sqlserver-adapter,1337,https://github.com/rails-sqlserver/activerecord-sqlserver-adapter/issues/1337,CONTRIBUTOR,2025-06-09T19:31:28Z,2025-06-10T09:11:21Z,0,
+accepted,500..999,rails-sqlserver/activerecord-sqlserver-adapter,1344,https://github.com/rails-sqlserver/activerecord-sqlserver-adapter/issues/1344,CONTRIBUTOR,2025-06-13T15:24:29Z,2025-06-23T13:58:15Z,0,accepting-pr
+accepted,500..999,microsoft/vstest,15404,https://github.com/microsoft/vstest/issues/15404,NONE,2026-02-17T12:50:01Z,2026-03-24T12:02:30Z,1,
+accepted,500..999,microsoft/vstest,15739,https://github.com/microsoft/vstest/issues/15739,NONE,2026-05-08T01:25:57Z,2026-07-16T13:55:22Z,0,
+accepted,500..999,microsoft/vstest,15043,https://github.com/microsoft/vstest/issues/15043,NONE,2025-04-04T14:54:44Z,2026-08-19T16:25:21Z,0,Area: Cli;Area: dotnet test;State: In-PR
+accepted,500..999,dhall-lang/dhall-haskell,2623,https://github.com/dhall-lang/dhall-haskell/issues/2623,CONTRIBUTOR,2025-01-04T06:57:18Z,2025-01-07T23:53:47Z,0,
+accepted,500..999,dhall-lang/dhall-haskell,2635,https://github.com/dhall-lang/dhall-haskell/issues/2635,NONE,2025-01-30T18:31:32Z,2025-01-30T21:47:44Z,0,
+accepted,500..999,dhall-lang/dhall-haskell,2644,https://github.com/dhall-lang/dhall-haskell/issues/2644,NONE,2025-02-15T02:36:37Z,2025-02-20T17:10:57Z,0,
+accepted,500..999,angular-schule/angular-cli-ghpages,199,https://github.com/angular-schule/angular-cli-ghpages/issues/199,NONE,2025-11-13T10:45:29Z,2026-01-07T12:12:50Z,0,
+accepted,500..999,angular-schule/angular-cli-ghpages,209,https://github.com/angular-schule/angular-cli-ghpages/issues/209,CONTRIBUTOR,2026-06-07T05:25:10Z,2026-06-08T16:44:10Z,0,
+accepted,500..999,angular-schule/angular-cli-ghpages,198,https://github.com/angular-schule/angular-cli-ghpages/issues/198,NONE,2025-09-23T15:42:24Z,2026-01-07T12:12:50Z,1,
+accepted,500..999,HarbourMasters/Ghostship,205,https://github.com/HarbourMasters/Ghostship/issues/205,NONE,2026-06-06T16:47:52Z,2026-09-01T06:05:54Z,1,bug
+accepted,500..999,HarbourMasters/Ghostship,222,https://github.com/HarbourMasters/Ghostship/issues/222,NONE,2026-07-16T18:26:34Z,2026-09-06T20:14:42Z,1,
+accepted,500..999,HarbourMasters/Ghostship,119,https://github.com/HarbourMasters/Ghostship/issues/119,NONE,2026-01-24T12:38:07Z,2026-09-08T17:53:25Z,0,bug
+accepted,500..999,element-hq/element-x-ios,6330,https://github.com/element-hq/element-x-ios/issues/6330,NONE,2026-10-13T14:58:00Z,2026-11-13T11:52:33Z,0,X-Needs-Design;X-Needs-Product;T-Enhancement
+accepted,500..999,element-hq/element-x-ios,5694,https://github.com/element-hq/element-x-ios/issues/5694,NONE,2026-06-03T08:51:57Z,2026-11-13T11:17:47Z,0,T-Defect;S-Major;O-Occasional;A-Location
+accepted,500..999,element-hq/element-x-ios,5612,https://github.com/element-hq/element-x-ios/issues/5612,CONTRIBUTOR,2026-05-20T09:53:10Z,2026-05-28T09:55:41Z,0,A-Room-Detail
+rejected,500..999,element-hq/element-x-ios,5378,https://github.com/element-hq/element-x-ios/issues/5378,NONE,2026-04-10T13:56:38Z,2026-04-10T18:26:17Z,1,T-Defect
+rejected,500..999,element-hq/element-x-ios,5863,https://github.com/element-hq/element-x-ios/issues/5863,NONE,2026-07-11T10:49:21Z,2026-08-21T02:03:32Z,0,T-Defect;X-Needs-Info;stale
+rejected,500..999,element-hq/element-x-ios,5132,https://github.com/element-hq/element-x-ios/issues/5132,NONE,2026-02-22T12:12:54Z,2026-04-13T08:47:09Z,0,X-Needs-Rust;T-Defect;S-Major;O-Occasional;A-Notifications
+accepted,1000..2999,unjs/jiti,417,https://github.com/unjs/jiti/issues/417,NONE,2025-11-07T13:25:40Z,2026-03-10T18:01:59Z,1,enhancement
+accepted,1000..2999,unjs/jiti,373,https://github.com/unjs/jiti/issues/373,NONE,2025-04-08T07:41:24Z,2026-02-27T13:09:53Z,0,enhancement
+accepted,1000..2999,unjs/jiti,388,https://github.com/unjs/jiti/issues/388,NONE,2025-07-24T09:36:04Z,2025-07-24T15:50:40Z,1,bug
+rejected,1000..2999,unjs/jiti,366,https://github.com/unjs/jiti/issues/366,NONE,2025-02-13T19:19:23Z,2025-02-13T22:16:26Z,1,bug
+rejected,1000..2999,unjs/jiti,357,https://github.com/unjs/jiti/issues/357,NONE,2025-01-04T16:18:27Z,2025-01-06T11:28:40Z,0,enhancement
+accepted,1000..2999,yunionio/cloudpods,24921,https://github.com/yunionio/cloudpods/issues/24921,NONE,2026-05-28T10:11:30Z,2026-08-07T06:31:05Z,1,bug
+accepted,1000..2999,yunionio/cloudpods,23661,https://github.com/yunionio/cloudpods/issues/23661,NONE,2025-11-02T17:53:56Z,2025-11-05T02:20:43Z,0,question
+accepted,1000..2999,yunionio/cloudpods,25148,https://github.com/yunionio/cloudpods/issues/25148,NONE,2026-07-15T03:30:27Z,2026-10-27T06:05:07Z,0,bug;stale;state/awaiting user feedback
+rejected,1000..2999,yunionio/cloudpods,25446,https://github.com/yunionio/cloudpods/issues/25446,NONE,2026-08-28T20:34:53Z,2026-08-28T20:44:48Z,1,
+rejected,1000..2999,yunionio/cloudpods,22581,https://github.com/yunionio/cloudpods/issues/22581,NONE,2025-05-22T02:33:26Z,2025-06-17T00:48:25Z,0,question
+accepted,1000..2999,edrlab/thorium-reader,3902,https://github.com/edrlab/thorium-reader/issues/3902,CONTRIBUTOR,2026-09-22T08:56:29Z,2026-10-05T09:17:22Z,0,user-interface
+accepted,1000..2999,edrlab/thorium-reader,3579,https://github.com/edrlab/thorium-reader/issues/3579,NONE,2026-05-14T15:09:29Z,2026-05-19T08:47:06Z,0,
+accepted,1000..2999,edrlab/thorium-reader,3589,https://github.com/edrlab/thorium-reader/issues/3589,NONE,2026-05-20T20:59:18Z,2026-05-28T12:10:59Z,0,
+rejected,1000..2999,edrlab/thorium-reader,3318,https://github.com/edrlab/thorium-reader/issues/3318,NONE,2025-12-14T12:46:43Z,2025-12-14T12:48:09Z,0,
+rejected,1000..2999,edrlab/thorium-reader,3311,https://github.com/edrlab/thorium-reader/issues/3311,NONE,2025-12-08T21:04:44Z,2025-12-08T21:06:15Z,0,
+rejected,1000..2999,edrlab/thorium-reader,3058,https://github.com/edrlab/thorium-reader/issues/3058,NONE,2025-07-04T07:51:26Z,2025-07-04T08:12:43Z,1,
+accepted,1000..2999,docsy/docsy,2804,https://github.com/docsy/docsy/issues/2804,CONTRIBUTOR,2026-09-17T13:42:29Z,2026-10-06T11:34:02Z,0,
+accepted,1000..2999,docsy/docsy,2493,https://github.com/docsy/docsy/issues/2493,CONTRIBUTOR,2026-01-29T15:50:59Z,2026-02-01T17:25:42Z,1,bug;p2-medium
+accepted,1000..2999,docsy/docsy,2805,https://github.com/docsy/docsy/issues/2805,CONTRIBUTOR,2026-09-17T13:58:50Z,2026-10-06T11:34:01Z,0,
+rejected,1000..2999,docsy/docsy,2685,https://github.com/docsy/docsy/issues/2685,NONE,2026-07-20T09:21:01Z,2026-08-15T12:17:07Z,0,
+accepted,1000..2999,0no-co/gql.tada,588,https://github.com/0no-co/gql.tada/issues/588,CONTRIBUTOR,2026-09-08T21:27:14Z,2026-09-09T03:13:56Z,0,
+accepted,1000..2999,0no-co/gql.tada,495,https://github.com/0no-co/gql.tada/issues/495,NONE,2025-11-21T16:50:32Z,2026-06-13T14:07:57Z,0,
+accepted,1000..2999,0no-co/gql.tada,452,https://github.com/0no-co/gql.tada/issues/452,NONE,2025-04-23T19:49:21Z,2026-06-13T13:34:49Z,1,future 🔮
+rejected,1000..2999,0no-co/gql.tada,488,https://github.com/0no-co/gql.tada/issues/488,NONE,2025-10-07T19:36:26Z,2025-10-08T19:48:59Z,0,future 🔮
+rejected,1000..2999,0no-co/gql.tada,485,https://github.com/0no-co/gql.tada/issues/485,CONTRIBUTOR,2025-08-22T08:55:22Z,2026-06-12T17:32:34Z,1,future 🔮
+rejected,1000..2999,0no-co/gql.tada,519,https://github.com/0no-co/gql.tada/issues/519,NONE,2026-04-30T23:13:57Z,2026-06-13T18:14:04Z,0,
+accepted,1000..2999,NotProtonNot/NotProton,135,https://github.com/NotProtonNot/NotProton/issues/135,NONE,2026-10-11T23:01:07Z,2026-10-21T22:48:55Z,0,
+accepted,1000..2999,NotProtonNot/NotProton,218,https://github.com/NotProtonNot/NotProton/issues/218,NONE,2026-10-19T08:38:45Z,2026-10-19T22:34:08Z,0,
+accepted,1000..2999,NotProtonNot/NotProton,3,https://github.com/NotProtonNot/NotProton/issues/3,CONTRIBUTOR,2026-09-25T11:10:39Z,2026-10-13T06:09:00Z,0,
+rejected,1000..2999,NotProtonNot/NotProton,126,https://github.com/NotProtonNot/NotProton/issues/126,NONE,2026-10-11T18:28:39Z,2026-10-19T21:59:08Z,0,
+rejected,1000..2999,NotProtonNot/NotProton,113,https://github.com/NotProtonNot/NotProton/issues/113,NONE,2026-10-11T05:18:02Z,2026-10-16T00:10:26Z,0,
+rejected,1000..2999,NotProtonNot/NotProton,76,https://github.com/NotProtonNot/NotProton/issues/76,NONE,2026-10-09T10:20:00Z,2026-10-09T16:21:31Z,0,
+accepted,1000..2999,codigoencasa/builderbot,1257,https://github.com/codigoencasa/builderbot/issues/1257,NONE,2026-09-10T03:49:06Z,2026-11-17T04:48:58Z,1,no-issue-activity
+accepted,1000..2999,codigoencasa/builderbot,1253,https://github.com/codigoencasa/builderbot/issues/1253,NONE,2026-09-10T03:49:00Z,2026-10-26T09:34:31Z,1,
+accepted,1000..2999,codigoencasa/builderbot,1241,https://github.com/codigoencasa/builderbot/issues/1241,NONE,2026-07-09T16:42:41Z,2026-08-31T18:35:55Z,0,bug
+accepted,1000..2999,agda/agda,8808,https://github.com/agda/agda/issues/8808,CONTRIBUTOR,2026-10-04T21:53:00Z,2026-10-06T05:10:02Z,0,de-Bruijn;cubical;internal-error;boundary
+accepted,1000..2999,agda/agda,8748,https://github.com/agda/agda/issues/8748,NONE,2026-09-11T08:46:33Z,2026-10-24T05:09:31Z,1,infra: test suite;debug;PR welcome
+accepted,1000..2999,agda/agda,8625,https://github.com/agda/agda/issues/8625,NONE,2026-07-12T23:14:22Z,2026-08-26T21:20:07Z,0,internal-error
+rejected,1000..2999,agda/agda,8172,https://github.com/agda/agda/issues/8172,CONTRIBUTOR,2025-11-01T04:23:58Z,2025-11-01T15:23:41Z,1,levels;faq;experimental-irrelevance
+rejected,1000..2999,agda/agda,8422,https://github.com/agda/agda/issues/8422,CONTRIBUTOR,2026-02-25T15:24:30Z,2026-02-25T15:47:55Z,0,instance;status: working-as-intended
+rejected,1000..2999,agda/agda,8010,https://github.com/agda/agda/issues/8010,NONE,2025-07-18T14:40:35Z,2026-09-01T04:46:58Z,0,performance;ux: installation;faq
+accepted,1000..2999,Card-Forge/forge,12152,https://github.com/Card-Forge/forge/issues/12152,CONTRIBUTOR,2026-10-06T07:06:33Z,2026-10-06T18:00:41Z,0,
+accepted,1000..2999,Card-Forge/forge,11812,https://github.com/Card-Forge/forge/issues/11812,CONTRIBUTOR,2026-09-07T23:10:52Z,2026-09-08T19:01:55Z,0,
+accepted,1000..2999,Card-Forge/forge,11976,https://github.com/Card-Forge/forge/issues/11976,NONE,2026-09-19T23:42:55Z,2026-09-20T17:48:44Z,0,
+rejected,1000..2999,Card-Forge/forge,8262,https://github.com/Card-Forge/forge/issues/8262,NONE,2025-07-31T14:54:05Z,2025-07-31T17:38:14Z,1,INVALID
+rejected,1000..2999,Card-Forge/forge,8115,https://github.com/Card-Forge/forge/issues/8115,NONE,2025-07-19T07:34:26Z,2025-07-31T19:40:44Z,0,Can't reproduce
+rejected,1000..2999,Card-Forge/forge,11943,https://github.com/Card-Forge/forge/issues/11943,CONTRIBUTOR,2026-09-18T00:48:53Z,2026-09-18T00:50:06Z,1,BUG;Android
+accepted,1000..2999,boredazfcuk/docker-icloudpd,812,https://github.com/boredazfcuk/docker-icloudpd/issues/812,CONTRIBUTOR,2025-05-31T14:26:28Z,2025-07-26T22:00:04Z,1,
+accepted,1000..2999,boredazfcuk/docker-icloudpd,973,https://github.com/boredazfcuk/docker-icloudpd/issues/973,CONTRIBUTOR,2026-10-15T04:48:22Z,2026-10-25T19:38:53Z,1,
+accepted,1000..2999,boredazfcuk/docker-icloudpd,863,https://github.com/boredazfcuk/docker-icloudpd/issues/863,NONE,2025-09-16T14:33:54Z,2026-02-22T18:07:03Z,0,
+rejected,1000..2999,boredazfcuk/docker-icloudpd,723,https://github.com/boredazfcuk/docker-icloudpd/issues/723,NONE,2025-01-05T04:38:58Z,2025-01-05T11:10:15Z,0,
+rejected,1000..2999,boredazfcuk/docker-icloudpd,880,https://github.com/boredazfcuk/docker-icloudpd/issues/880,NONE,2025-10-22T02:14:37Z,2026-02-22T22:25:41Z,0,
+rejected,1000..2999,boredazfcuk/docker-icloudpd,774,https://github.com/boredazfcuk/docker-icloudpd/issues/774,NONE,2025-03-02T14:33:15Z,2025-03-03T20:16:07Z,1,
+accepted,1000..2999,FWGS/xash3d-fwgs,2012,https://github.com/FWGS/xash3d-fwgs/issues/2012,NONE,2025-02-09T03:31:18Z,2025-03-04T19:19:27Z,1,
+accepted,1000..2999,FWGS/xash3d-fwgs,2060,https://github.com/FWGS/xash3d-fwgs/issues/2060,CONTRIBUTOR,2025-03-01T15:11:39Z,2025-03-02T17:20:41Z,1,
+accepted,1000..2999,FWGS/xash3d-fwgs,2424,https://github.com/FWGS/xash3d-fwgs/issues/2424,NONE,2026-01-08T23:21:52Z,2026-02-07T02:53:00Z,0,
+rejected,1000..2999,FWGS/xash3d-fwgs,2430,https://github.com/FWGS/xash3d-fwgs/issues/2430,NONE,2026-01-14T22:19:46Z,2026-01-14T23:33:41Z,0,
+rejected,1000..2999,FWGS/xash3d-fwgs,2589,https://github.com/FWGS/xash3d-fwgs/issues/2589,NONE,2026-05-11T23:08:15Z,2026-05-12T11:59:12Z,1,
+rejected,1000..2999,FWGS/xash3d-fwgs,2291,https://github.com/FWGS/xash3d-fwgs/issues/2291,NONE,2025-08-25T22:28:01Z,2025-08-26T04:05:09Z,0,
+accepted,1000..2999,aljazceru/awesome-nostr,541,https://github.com/aljazceru/awesome-nostr/issues/541,NONE,2025-03-12T19:52:48Z,2025-03-13T18:09:54Z,0,
+accepted,1000..2999,aljazceru/awesome-nostr,543,https://github.com/aljazceru/awesome-nostr/issues/543,CONTRIBUTOR,2025-03-14T13:24:37Z,2025-03-14T20:27:34Z,0,
+accepted,1000..2999,aljazceru/awesome-nostr,514,https://github.com/aljazceru/awesome-nostr/issues/514,NONE,2025-01-18T09:04:17Z,2025-01-25T13:04:41Z,0,
+accepted,3000..9999,ccfddl/ccf-deadlines,1306,https://github.com/ccfddl/ccf-deadlines/issues/1306,CONTRIBUTOR,2026-01-15T12:54:32Z,2026-01-16T09:06:42Z,0,
+accepted,3000..9999,ccfddl/ccf-deadlines,1449,https://github.com/ccfddl/ccf-deadlines/issues/1449,CONTRIBUTOR,2026-03-25T11:14:05Z,2026-06-07T01:14:07Z,0,type/enhancement
+accepted,3000..9999,ccfddl/ccf-deadlines,1358,https://github.com/ccfddl/ccf-deadlines/issues/1358,NONE,2026-02-24T08:01:11Z,2026-03-05T13:04:52Z,0,
+rejected,3000..9999,ccfddl/ccf-deadlines,819,https://github.com/ccfddl/ccf-deadlines/issues/819,NONE,2025-02-27T04:57:12Z,2025-03-05T14:19:27Z,0,
+accepted,3000..9999,oclif/oclif,1665,https://github.com/oclif/oclif/issues/1665,NONE,2025-01-14T21:14:39Z,2025-01-28T12:37:57Z,1,enhancement
+accepted,3000..9999,oclif/oclif,1663,https://github.com/oclif/oclif/issues/1663,NONE,2025-01-13T13:14:49Z,2025-01-13T16:07:17Z,0,
+accepted,3000..9999,oclif/oclif,2051,https://github.com/oclif/oclif/issues/2051,NONE,2026-06-16T15:17:55Z,2026-06-22T14:54:56Z,0,BUG P2
+rejected,3000..9999,oclif/oclif,1666,https://github.com/oclif/oclif/issues/1666,NONE,2025-01-15T14:57:55Z,2025-01-15T16:05:19Z,0,
+rejected,3000..9999,oclif/oclif,2015,https://github.com/oclif/oclif/issues/2015,NONE,2026-04-04T02:27:52Z,2026-05-12T02:16:51Z,0,stale
+rejected,3000..9999,oclif/oclif,2025,https://github.com/oclif/oclif/issues/2025,NONE,2026-05-14T23:22:49Z,2026-06-21T06:21:16Z,1,stale
+accepted,3000..9999,koral--/android-gif-drawable,866,https://github.com/koral--/android-gif-drawable/issues/866,NONE,2026-02-08T11:21:17Z,2026-02-12T12:18:32Z,0,bug
+accepted,3000..9999,koral--/android-gif-drawable,872,https://github.com/koral--/android-gif-drawable/issues/872,NONE,2026-06-18T02:37:06Z,2026-06-18T21:30:22Z,0,bug
+accepted,3000..9999,koral--/android-gif-drawable,870,https://github.com/koral--/android-gif-drawable/issues/870,NONE,2026-06-18T02:36:01Z,2026-06-18T21:30:22Z,0,bug
+rejected,3000..9999,koral--/android-gif-drawable,874,https://github.com/koral--/android-gif-drawable/issues/874,NONE,2026-06-19T09:46:38Z,2026-06-19T09:49:10Z,0,
+accepted,3000..9999,maxgoedjen/secretive,782,https://github.com/maxgoedjen/secretive/issues/782,NONE,2025-12-31T07:34:28Z,2026-03-11T22:16:08Z,0,
+accepted,3000..9999,maxgoedjen/secretive,858,https://github.com/maxgoedjen/secretive/issues/858,NONE,2026-10-24T15:23:19Z,2026-12-03T04:49:50Z,0,
+accepted,3000..9999,maxgoedjen/secretive,844,https://github.com/maxgoedjen/secretive/issues/844,NONE,2026-09-29T13:02:06Z,2026-10-01T05:02:41Z,0,
+rejected,3000..9999,maxgoedjen/secretive,723,https://github.com/maxgoedjen/secretive/issues/723,NONE,2025-09-17T06:24:15Z,2025-09-17T06:37:32Z,0,
+accepted,3000..9999,carbon-design-system/carbon,23260,https://github.com/carbon-design-system/carbon/issues/23260,CONTRIBUTOR,2026-09-08T05:55:24Z,2026-09-30T15:56:48Z,1,type: bug 🐛;browser: chrome;package: @carbon/react;version: 12;component: menu;package: @carbon/web-components
+accepted,3000..9999,carbon-design-system/carbon,23449,https://github.com/carbon-design-system/carbon/issues/23449,CONTRIBUTOR,2026-09-22T13:41:56Z,2026-10-09T09:32:43Z,1,type: enhancement 💡;package: @carbon/react
+accepted,3000..9999,carbon-design-system/carbon,23475,https://github.com/carbon-design-system/carbon/issues/23475,CONTRIBUTOR,2026-09-23T13:03:24Z,2026-09-25T18:09:19Z,0,package: @carbon/react;package: @carbon/web-components;area: code-connect
+rejected,3000..9999,carbon-design-system/carbon,19349,https://github.com/carbon-design-system/carbon/issues/19349,NONE,2025-05-08T18:05:24Z,2025-08-06T08:40:45Z,0,type: bug 🐛;status: waiting for author's response 💬;severity: 2;type: a11y ♿;role: dev 🤖;component: search;a11y: VoiceOver;package: @carbon/react
+rejected,3000..9999,carbon-design-system/carbon,22468,https://github.com/carbon-design-system/carbon/issues/22468,NONE,2026-06-17T04:13:15Z,2026-06-24T11:55:03Z,1,type: bug 🐛;status: waiting for author's response 💬;type: a11y ♿;browser: chrome;status: needs triage :female_detective:;a11y: JAWS;a11y: NVDA;a11y: VoiceOver;package: @carbon/react;platform: windows;platform: macos
+rejected,3000..9999,carbon-design-system/carbon,19701,https://github.com/carbon-design-system/carbon/issues/19701,NONE,2025-06-18T09:43:34Z,2025-07-15T08:27:52Z,0,type: bug 🐛;type: a11y ♿;status: needs triage :female_detective:;status: waiting for maintainer response 💬;status: needs reproduction
+accepted,3000..9999,agenda/agenda,1805,https://github.com/agenda/agenda/issues/1805,NONE,2026-10-19T07:18:10Z,2026-10-31T12:52:35Z,0,bug
+accepted,3000..9999,agenda/agenda,1713,https://github.com/agenda/agenda/issues/1713,CONTRIBUTOR,2026-05-16T12:43:03Z,2026-07-21T04:19:59Z,1,bug
+accepted,3000..9999,agenda/agenda,1749,https://github.com/agenda/agenda/issues/1749,CONTRIBUTOR,2026-06-17T15:42:11Z,2026-07-20T20:04:23Z,0,
+accepted,3000..9999,probot/probot,2238,https://github.com/probot/probot/issues/2238,NONE,2025-08-15T20:49:30Z,2026-10-30T10:48:44Z,1,
+accepted,3000..9999,probot/probot,2267,https://github.com/probot/probot/issues/2267,NONE,2025-10-31T09:27:28Z,2025-11-14T15:51:39Z,1,released
+accepted,3000..9999,probot/probot,2293,https://github.com/probot/probot/issues/2293,NONE,2026-01-08T04:30:01Z,2026-03-20T02:51:41Z,1,
+rejected,3000..9999,probot/probot,2263,https://github.com/probot/probot/issues/2263,NONE,2025-10-28T12:20:42Z,2025-10-28T12:54:46Z,0,
+rejected,3000..9999,probot/probot,2323,https://github.com/probot/probot/issues/2323,NONE,2026-04-24T17:37:37Z,2026-04-24T18:04:08Z,0,
+rejected,3000..9999,probot/probot,2336,https://github.com/probot/probot/issues/2336,NONE,2026-06-19T17:49:07Z,2026-10-29T15:43:17Z,0,
+accepted,3000..9999,openbao/openbao,3683,https://github.com/openbao/openbao/issues/3683,CONTRIBUTOR,2026-08-04T11:54:04Z,2026-08-04T13:55:59Z,0,
+accepted,3000..9999,openbao/openbao,3666,https://github.com/openbao/openbao/issues/3666,NONE,2026-08-03T06:29:46Z,2026-09-04T16:42:36Z,0,
+accepted,3000..9999,openbao/openbao,3843,https://github.com/openbao/openbao/issues/3843,CONTRIBUTOR,2026-08-19T12:52:46Z,2026-08-19T15:47:19Z,0,bug
+rejected,3000..9999,openbao/openbao,3970,https://github.com/openbao/openbao/issues/3970,NONE,2026-09-10T00:34:08Z,2026-09-10T14:31:16Z,1,
+rejected,3000..9999,openbao/openbao,1734,https://github.com/openbao/openbao/issues/1734,NONE,2025-08-26T16:39:49Z,2025-08-26T17:51:20Z,0,invalid;wontfix;core/audit
+rejected,3000..9999,openbao/openbao,4307,https://github.com/openbao/openbao/issues/4307,NONE,2026-10-26T10:55:39Z,2026-10-26T11:06:27Z,0,bug
+accepted,3000..9999,spring-projects/spring-ai,5903,https://github.com/spring-projects/spring-ai/issues/5903,CONTRIBUTOR,2026-04-29T07:59:40Z,2026-08-26T17:22:47Z,0,duplicate
+accepted,3000..9999,spring-projects/spring-ai,6604,https://github.com/spring-projects/spring-ai/issues/6604,CONTRIBUTOR,2026-07-13T01:49:05Z,2026-07-27T15:24:08Z,1,bug
+accepted,3000..9999,spring-projects/spring-ai,6197,https://github.com/spring-projects/spring-ai/issues/6197,NONE,2026-05-28T13:25:30Z,2026-06-08T07:49:53Z,1,tool calling;status: waiting-for-feedback
+rejected,3000..9999,spring-projects/spring-ai,5231,https://github.com/spring-projects/spring-ai/issues/5231,NONE,2026-01-13T14:33:13Z,2026-05-22T17:14:46Z,0,
+rejected,3000..9999,spring-projects/spring-ai,2179,https://github.com/spring-projects/spring-ai/issues/2179,NONE,2025-02-06T13:13:21Z,2026-05-22T16:51:39Z,1,
+rejected,3000..9999,spring-projects/spring-ai,6137,https://github.com/spring-projects/spring-ai/issues/6137,NONE,2026-05-23T21:30:35Z,2026-06-04T11:06:36Z,0,minimax
+accepted,3000..9999,bluesky-social/atproto,4900,https://github.com/bluesky-social/atproto/issues/4900,NONE,2026-04-30T22:31:33Z,2026-07-27T11:25:24Z,1,bug
+accepted,3000..9999,bluesky-social/atproto,4476,https://github.com/bluesky-social/atproto/issues/4476,CONTRIBUTOR,2025-12-20T20:09:51Z,2025-12-22T21:40:19Z,0,bug
+accepted,3000..9999,bluesky-social/atproto,4838,https://github.com/bluesky-social/atproto/issues/4838,NONE,2026-04-07T23:53:15Z,2026-07-27T11:59:00Z,0,enhancement;good first issue;oauth
+rejected,3000..9999,bluesky-social/atproto,5097,https://github.com/bluesky-social/atproto/issues/5097,CONTRIBUTOR,2026-06-15T00:45:59Z,2026-06-16T03:38:32Z,0,bug
+rejected,3000..9999,bluesky-social/atproto,4007,https://github.com/bluesky-social/atproto/issues/4007,NONE,2025-07-01T00:56:53Z,2026-11-19T23:41:33Z,0,
+accepted,3000..9999,xberg-io/xberg,2293,https://github.com/xberg-io/xberg/issues/2293,CONTRIBUTOR,2026-10-27T14:10:05Z,2026-10-28T02:55:46Z,0,
+accepted,3000..9999,xberg-io/xberg,1944,https://github.com/xberg-io/xberg/issues/1944,NONE,2026-09-28T18:56:31Z,2026-09-30T08:46:36Z,0,bug
+accepted,3000..9999,xberg-io/xberg,2103,https://github.com/xberg-io/xberg/issues/2103,NONE,2026-10-12T09:52:57Z,2026-10-12T14:37:48Z,0,bug
+rejected,3000..9999,xberg-io/xberg,618,https://github.com/xberg-io/xberg/issues/618,NONE,2026-03-30T16:46:30Z,2026-03-30T17:10:17Z,0,
+rejected,3000..9999,xberg-io/xberg,286,https://github.com/xberg-io/xberg/issues/286,NONE,2026-01-13T04:56:04Z,2026-01-13T05:59:57Z,0,
+accepted,3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,2547,https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2547,NONE,2026-10-02T03:30:41Z,2026-12-09T12:19:40Z,0,
+accepted,3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,2221,https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2221,NONE,2026-02-13T12:10:23Z,2026-05-03T08:30:24Z,0,
+accepted,3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,1830,https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/1830,NONE,2025-08-23T08:32:10Z,2026-01-22T09:00:24Z,0,
+rejected,3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,1585,https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/1585,NONE,2025-01-06T15:45:45Z,2025-01-06T15:59:06Z,1,
+rejected,3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,2421,https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2421,NONE,2026-07-07T17:22:50Z,2026-07-08T11:34:00Z,0,
+rejected,3000..9999,LibreHardwareMonitor/LibreHardwareMonitor,2225,https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2225,NONE,2026-02-15T11:05:13Z,2026-02-22T12:38:32Z,0,
+accepted,10000..49999,pingcap/tidb,71542,https://github.com/pingcap/tidb/issues/71542,CONTRIBUTOR,2026-09-23T03:02:46Z,2026-11-04T14:10:48Z,0,type/enhancement;component/dumpling;affects-26.9
+accepted,10000..49999,pingcap/tidb,71395,https://github.com/pingcap/tidb/issues/71395,CONTRIBUTOR,2026-09-20T09:26:10Z,2026-09-28T06:07:33Z,0,type/bug;severity/moderate;component/ddl;affects-9.0
+accepted,10000..49999,pingcap/tidb,72516,https://github.com/pingcap/tidb/issues/72516,NONE,2026-10-29T17:29:24Z,2026-11-10T12:51:23Z,1,type/bug;contribution;sig/sql-infra;severity/moderate
+rejected,10000..49999,pingcap/tidb,61341,https://github.com/pingcap/tidb/issues/61341,NONE,2025-05-27T03:54:02Z,2025-05-28T03:51:10Z,0,type/feature-request
+rejected,10000..49999,pingcap/tidb,61517,https://github.com/pingcap/tidb/issues/61517,NONE,2025-06-05T07:18:57Z,2025-06-05T09:24:59Z,0,type/bug;component/charset;sig/sql-infra;severity/moderate
+rejected,10000..49999,pingcap/tidb,65440,https://github.com/pingcap/tidb/issues/65440,NONE,2026-01-06T08:47:08Z,2026-10-19T21:23:37Z,1,type/bug;contribution;sig/sql-infra;severity/moderate
+accepted,10000..49999,HKUDS/LightRAG,3499,https://github.com/HKUDS/LightRAG/issues/3499,NONE,2026-07-28T01:36:59Z,2026-07-30T11:10:10Z,0,bug
+accepted,10000..49999,HKUDS/LightRAG,4203,https://github.com/HKUDS/LightRAG/issues/4203,CONTRIBUTOR,2026-10-08T15:38:42Z,2026-11-18T15:52:38Z,1,
+accepted,10000..49999,HKUDS/LightRAG,3673,https://github.com/HKUDS/LightRAG/issues/3673,CONTRIBUTOR,2026-08-19T07:02:54Z,2026-08-20T03:09:29Z,0,
+rejected,10000..49999,HKUDS/LightRAG,4247,https://github.com/HKUDS/LightRAG/issues/4247,NONE,2026-10-20T06:40:30Z,2026-11-17T14:34:15Z,1,
+rejected,10000..49999,HKUDS/LightRAG,2800,https://github.com/HKUDS/LightRAG/issues/2800,NONE,2026-03-19T14:20:26Z,2026-06-25T22:57:10Z,0,question;Stale
+rejected,10000..49999,HKUDS/LightRAG,2828,https://github.com/HKUDS/LightRAG/issues/2828,NONE,2026-03-23T14:52:44Z,2026-06-30T22:54:17Z,0,question;Stale
+accepted,10000..49999,facebookresearch/faiss,5333,https://github.com/facebookresearch/faiss/issues/5333,NONE,2026-06-20T05:08:09Z,2026-07-16T23:28:35Z,0,
+accepted,10000..49999,facebookresearch/faiss,4160,https://github.com/facebookresearch/faiss/issues/4160,CONTRIBUTOR,2025-01-31T05:44:52Z,2025-02-07T00:16:38Z,0,install;unconfirmed-bug
+accepted,10000..49999,facebookresearch/faiss,4927,https://github.com/facebookresearch/faiss/issues/4927,CONTRIBUTOR,2026-03-14T23:11:34Z,2026-04-15T02:27:08Z,0,
+rejected,10000..49999,facebookresearch/faiss,5762,https://github.com/facebookresearch/faiss/issues/5762,NONE,2026-10-21T09:44:29Z,2026-11-02T08:08:11Z,0,backlog
+accepted,10000..49999,ToolJet/ToolJet,12765,https://github.com/ToolJet/ToolJet/issues/12765,NONE,2025-04-30T17:42:36Z,2026-04-30T05:34:03Z,0,plugins
+accepted,10000..49999,ToolJet/ToolJet,13977,https://github.com/ToolJet/ToolJet/issues/13977,NONE,2025-09-04T11:28:35Z,2025-10-24T04:42:58Z,1,enhancement;plugins
+accepted,10000..49999,ToolJet/ToolJet,13046,https://github.com/ToolJet/ToolJet/issues/13046,NONE,2025-06-19T08:16:47Z,2025-08-11T09:37:31Z,0,feature request;plugins
+rejected,10000..49999,ToolJet/ToolJet,12983,https://github.com/ToolJet/ToolJet/issues/12983,NONE,2025-06-04T16:40:19Z,2025-06-10T05:24:26Z,0,feature request
+rejected,10000..49999,ToolJet/ToolJet,12079,https://github.com/ToolJet/ToolJet/issues/12079,CONTRIBUTOR,2025-02-28T16:04:01Z,2025-03-03T07:45:16Z,0,bug;workflows
+rejected,10000..49999,ToolJet/ToolJet,12057,https://github.com/ToolJet/ToolJet/issues/12057,NONE,2025-02-27T00:41:25Z,2025-03-03T07:12:17Z,0,bug
+accepted,10000..49999,tinyhumansai/openhuman,8497,https://github.com/tinyhumansai/openhuman/issues/8497,NONE,2026-10-29T01:59:22Z,2026-11-13T14:26:45Z,0,priority: p2
+accepted,10000..49999,tinyhumansai/openhuman,8081,https://github.com/tinyhumansai/openhuman/issues/8081,CONTRIBUTOR,2026-10-18T12:19:31Z,2026-10-21T12:08:17Z,0,P1;priority: p1
+accepted,10000..49999,tinyhumansai/openhuman,8328,https://github.com/tinyhumansai/openhuman/issues/8328,CONTRIBUTOR,2026-10-23T16:10:27Z,2026-11-02T17:04:56Z,0,priority: p2
+rejected,10000..49999,tinyhumansai/openhuman,8072,https://github.com/tinyhumansai/openhuman/issues/8072,NONE,2026-10-18T07:37:32Z,2026-10-19T11:54:35Z,0,P1;priority: p2
+accepted,10000..49999,php/php-src,24257,https://github.com/php/php-src/issues/24257,CONTRIBUTOR,2026-10-11T09:13:12Z,2026-10-13T17:18:03Z,1,Bug;Status: Needs Triage
+accepted,10000..49999,php/php-src,24397,https://github.com/php/php-src/issues/24397,CONTRIBUTOR,2026-10-18T06:27:38Z,2026-10-31T13:31:42Z,0,Category: JIT;Status: Verified
+accepted,10000..49999,php/php-src,24050,https://github.com/php/php-src/issues/24050,NONE,2026-10-01T16:14:36Z,2026-10-02T10:18:40Z,1,Bug;Category: Engine;Status: Verified
+rejected,10000..49999,php/php-src,21284,https://github.com/php/php-src/issues/21284,NONE,2026-02-24T03:34:29Z,2026-02-24T09:23:53Z,0,Bug;Status: Needs Triage
+rejected,10000..49999,php/php-src,22777,https://github.com/php/php-src/issues/22777,NONE,2026-07-16T23:56:33Z,2026-08-01T21:42:04Z,1,Feature;Status: Requires RFC
+rejected,10000..49999,php/php-src,22900,https://github.com/php/php-src/issues/22900,NONE,2026-07-27T12:42:11Z,2026-07-27T13:15:41Z,1,Status: Spam
+accepted,10000..49999,psf/black,4950,https://github.com/psf/black/issues/4950,NONE,2026-01-10T05:58:58Z,2026-01-16T04:32:18Z,0,T: bug
+accepted,10000..49999,psf/black,5328,https://github.com/psf/black/issues/5328,CONTRIBUTOR,2026-08-20T11:21:51Z,2026-09-24T21:21:22Z,0,T: bug
+accepted,10000..49999,psf/black,4677,https://github.com/psf/black/issues/4677,NONE,2025-06-03T01:08:25Z,2025-06-30T01:55:30Z,0,T: bug;C: unstable formatting;F: strings
+rejected,10000..49999,psf/black,4641,https://github.com/psf/black/issues/4641,NONE,2025-04-01T12:30:28Z,2025-04-01T14:48:13Z,1,T: bug
+rejected,10000..49999,psf/black,4761,https://github.com/psf/black/issues/4761,NONE,2025-09-21T12:28:29Z,2025-09-21T12:37:33Z,0,spam / ai
+rejected,10000..49999,psf/black,5160,https://github.com/psf/black/issues/5160,NONE,2026-05-31T10:31:54Z,2026-06-02T14:55:46Z,0,T: bug
+accepted,10000..49999,saadeghi/daisyui,4455,https://github.com/saadeghi/daisyui/issues/4455,NONE,2026-03-07T18:59:18Z,2026-06-25T22:30:10Z,1,5.6
+accepted,10000..49999,saadeghi/daisyui,4506,https://github.com/saadeghi/daisyui/issues/4506,NONE,2026-04-21T20:54:30Z,2026-06-25T22:30:07Z,0,5.6
+accepted,10000..49999,saadeghi/daisyui,4192,https://github.com/saadeghi/daisyui/issues/4192,NONE,2025-10-16T13:41:53Z,2025-10-16T17:10:48Z,0,
+rejected,10000..49999,saadeghi/daisyui,3834,https://github.com/saadeghi/daisyui/issues/3834,CONTRIBUTOR,2025-04-30T23:29:26Z,2025-04-30T23:32:30Z,0,
+rejected,10000..49999,saadeghi/daisyui,3842,https://github.com/saadeghi/daisyui/issues/3842,NONE,2025-05-03T08:01:27Z,2025-05-03T17:18:19Z,0,
+rejected,10000..49999,saadeghi/daisyui,4151,https://github.com/saadeghi/daisyui/issues/4151,NONE,2025-10-05T09:26:02Z,2025-10-18T16:35:02Z,0,
+accepted,10000..49999,pola-rs/polars,30185,https://github.com/pola-rs/polars/issues/30185,NONE,2026-10-22T05:01:05Z,2026-10-22T09:50:36Z,0,
+accepted,10000..49999,pola-rs/polars,30079,https://github.com/pola-rs/polars/issues/30079,NONE,2026-10-20T03:07:19Z,2026-10-21T06:37:27Z,0,bug;python;accepted;P-high;A-optimizer
+accepted,10000..49999,pola-rs/polars,29925,https://github.com/pola-rs/polars/issues/29925,CONTRIBUTOR,2026-10-13T23:07:04Z,2026-10-14T11:56:35Z,1,bug;python;regression;needs triage
+rejected,10000..49999,pola-rs/polars,25643,https://github.com/pola-rs/polars/issues/25643,NONE,2025-12-05T13:50:02Z,2026-10-23T14:15:14Z,1,bug;python;performance;needs triage
+rejected,10000..49999,pola-rs/polars,25985,https://github.com/pola-rs/polars/issues/25985,NONE,2026-01-07T13:32:58Z,2026-01-07T14:20:15Z,0,invalid;python
+rejected,10000..49999,pola-rs/polars,27728,https://github.com/pola-rs/polars/issues/27728,CONTRIBUTOR,2026-05-23T14:26:52Z,2026-05-28T08:29:01Z,0,enhancement
+accepted,10000..49999,lfnovo/open-notebook,1363,https://github.com/lfnovo/open-notebook/issues/1363,CONTRIBUTOR,2026-09-19T13:00:35Z,2026-10-04T08:59:36Z,0,ready;released
+accepted,10000..49999,lfnovo/open-notebook,1478,https://github.com/lfnovo/open-notebook/issues/1478,NONE,2026-10-05T19:28:58Z,2026-11-08T01:09:51Z,0,enhancement;area: sources;released
+accepted,10000..49999,lfnovo/open-notebook,1494,https://github.com/lfnovo/open-notebook/issues/1494,CONTRIBUTOR,2026-10-11T20:29:27Z,2026-11-13T18:15:48Z,0,bug;ready;area: ui;released
+rejected,10000..49999,lfnovo/open-notebook,1388,https://github.com/lfnovo/open-notebook/issues/1388,NONE,2026-10-02T08:58:23Z,2026-10-03T00:42:25Z,0,
+rejected,10000..49999,lfnovo/open-notebook,692,https://github.com/lfnovo/open-notebook/issues/692,NONE,2026-03-26T12:47:28Z,2026-04-01T15:51:31Z,0,enhancement
+rejected,10000..49999,lfnovo/open-notebook,700,https://github.com/lfnovo/open-notebook/issues/700,NONE,2026-03-27T13:51:32Z,2026-04-01T13:54:36Z,0,installation
+accepted,10000..49999,storytold/artcraft,1008,https://github.com/storytold/artcraft/issues/1008,CONTRIBUTOR,2026-01-24T23:16:52Z,2026-03-10T00:37:56Z,0,
+accepted,10000..49999,storytold/artcraft,2253,https://github.com/storytold/artcraft/issues/2253,NONE,2026-10-13T11:56:53Z,2026-10-18T11:18:40Z,0,
+accepted,10000..49999,storytold/artcraft,2250,https://github.com/storytold/artcraft/issues/2250,NONE,2026-10-13T11:56:51Z,2026-10-18T11:18:50Z,0,
+rejected,10000..49999,storytold/artcraft,2444,https://github.com/storytold/artcraft/issues/2444,NONE,2026-10-17T20:07:40Z,2026-10-17T20:11:51Z,0,
+rejected,10000..49999,storytold/artcraft,2013,https://github.com/storytold/artcraft/issues/2013,NONE,2026-10-09T07:19:59Z,2026-10-09T07:29:14Z,1,
+rejected,10000..49999,storytold/artcraft,1980,https://github.com/storytold/artcraft/issues/1980,NONE,2026-10-07T07:57:52Z,2026-10-07T08:01:31Z,0,
+accepted,10000..49999,duckdb/duckdb,27961,https://github.com/duckdb/duckdb/issues/27961,NONE,2026-10-27T16:07:16Z,2026-12-06T16:47:44Z,0,reproduced
+accepted,10000..49999,duckdb/duckdb,27704,https://github.com/duckdb/duckdb/issues/27704,CONTRIBUTOR,2026-10-22T19:06:21Z,2026-11-17T16:59:40Z,0,reproduced
+accepted,10000..49999,duckdb/duckdb,28033,https://github.com/duckdb/duckdb/issues/28033,CONTRIBUTOR,2026-10-28T16:34:08Z,2026-12-06T16:47:55Z,0,reproduced
+rejected,10000..49999,duckdb/duckdb,17526,https://github.com/duckdb/duckdb/issues/17526,CONTRIBUTOR,2025-05-18T07:59:18Z,2026-06-18T01:27:24Z,1,under review;stale
+rejected,10000..49999,duckdb/duckdb,17440,https://github.com/duckdb/duckdb/issues/17440,NONE,2025-05-11T09:33:29Z,2026-07-31T00:56:12Z,1,reproduced;stale
+rejected,10000..49999,duckdb/duckdb,17965,https://github.com/duckdb/duckdb/issues/17965,NONE,2025-06-18T13:49:35Z,2026-07-21T00:54:21Z,0,under review;stale
+accepted,>=50000,MHSanaei/3x-ui,6935,https://github.com/MHSanaei/3x-ui/issues/6935,CONTRIBUTOR,2026-10-25T18:42:17Z,2026-11-02T14:10:30Z,0,bug
+accepted,>=50000,MHSanaei/3x-ui,7027,https://github.com/MHSanaei/3x-ui/issues/7027,NONE,2026-10-30T06:40:50Z,2026-11-02T14:39:02Z,0,documentation
+accepted,>=50000,MHSanaei/3x-ui,6906,https://github.com/MHSanaei/3x-ui/issues/6906,NONE,2026-10-23T05:45:52Z,2026-11-24T16:25:58Z,0,enhancement
+rejected,>=50000,MHSanaei/3x-ui,6563,https://github.com/MHSanaei/3x-ui/issues/6563,NONE,2026-09-16T03:41:13Z,2026-09-16T03:49:20Z,0,duplicate;question
+rejected,>=50000,MHSanaei/3x-ui,6416,https://github.com/MHSanaei/3x-ui/issues/6416,NONE,2026-09-04T23:01:34Z,2026-09-04T23:39:36Z,0,question
+rejected,>=50000,MHSanaei/3x-ui,6400,https://github.com/MHSanaei/3x-ui/issues/6400,NONE,2026-09-03T18:19:33Z,2026-11-29T11:44:25Z,0,question;clarification needed
+accepted,>=50000,google/guava,8088,https://github.com/google/guava/issues/8088,CONTRIBUTOR,2025-11-11T18:18:28Z,2025-11-17T22:50:52Z,0,type=defect;P3
+accepted,>=50000,google/guava,8345,https://github.com/google/guava/issues/8345,NONE,2026-04-15T17:44:55Z,2026-04-16T21:51:03Z,1,type=defect;package=cache;P2
+accepted,>=50000,google/guava,8165,https://github.com/google/guava/issues/8165,NONE,2026-01-22T15:47:53Z,2026-09-23T19:26:28Z,0,type=defect;P3
+accepted,>=50000,jekyll/jekyll,9783,https://github.com/jekyll/jekyll/issues/9783,NONE,2025-02-27T17:36:52Z,2025-04-08T15:09:46Z,1,has-pull-request;frozen-due-to-age;bug
+accepted,>=50000,jekyll/jekyll,9775,https://github.com/jekyll/jekyll/issues/9775,CONTRIBUTOR,2025-02-15T05:03:45Z,2025-06-05T14:51:05Z,1,feature;has-pull-request;frozen-due-to-age
+accepted,>=50000,jekyll/jekyll,9761,https://github.com/jekyll/jekyll/issues/9761,NONE,2025-01-28T14:31:17Z,2025-01-29T12:31:41Z,0,has-pull-request;frozen-due-to-age
+rejected,>=50000,jekyll/jekyll,9873,https://github.com/jekyll/jekyll/issues/9873,NONE,2025-09-08T18:58:53Z,2025-09-08T20:04:27Z,0,frozen-due-to-age
+rejected,>=50000,jekyll/jekyll,9990,https://github.com/jekyll/jekyll/issues/9990,NONE,2026-05-29T11:09:43Z,2026-05-29T22:31:03Z,0,documentation
+rejected,>=50000,jekyll/jekyll,9977,https://github.com/jekyll/jekyll/issues/9977,NONE,2026-05-05T14:58:28Z,2026-05-05T17:40:20Z,0,feature
+accepted,>=50000,run-llama/llama_index,22772,https://github.com/run-llama/llama_index/issues/22772,NONE,2026-08-21T15:41:08Z,2026-08-27T15:01:10Z,0,
+accepted,>=50000,run-llama/llama_index,20814,https://github.com/run-llama/llama_index/issues/20814,NONE,2026-02-27T19:10:30Z,2026-03-01T17:50:35Z,0,bug;triage
+accepted,>=50000,run-llama/llama_index,21408,https://github.com/run-llama/llama_index/issues/21408,NONE,2026-04-17T17:15:40Z,2026-05-04T15:16:23Z,0,bug;triage
+rejected,>=50000,run-llama/llama_index,20784,https://github.com/run-llama/llama_index/issues/20784,NONE,2026-02-23T16:01:38Z,2026-06-03T16:07:44Z,1,bug;triage
+rejected,>=50000,run-llama/llama_index,21393,https://github.com/run-llama/llama_index/issues/21393,NONE,2026-04-15T16:29:35Z,2026-04-27T20:41:02Z,0,
+rejected,>=50000,run-llama/llama_index,22979,https://github.com/run-llama/llama_index/issues/22979,NONE,2026-09-07T15:22:42Z,2026-09-07T15:34:17Z,0,enhancement;triage
+accepted,>=50000,calcom/cal.diy,29645,https://github.com/calcom/cal.diy/issues/29645,NONE,2026-06-25T15:35:29Z,2026-07-07T07:53:49Z,0,🐛 bug;⚡ Quick Wins;Low priority
+accepted,>=50000,calcom/cal.diy,29851,https://github.com/calcom/cal.diy/issues/29851,NONE,2026-07-26T01:37:18Z,2026-07-31T20:49:55Z,0,
+accepted,>=50000,calcom/cal.diy,30440,https://github.com/calcom/cal.diy/issues/30440,CONTRIBUTOR,2026-10-28T11:49:25Z,2026-11-03T19:58:25Z,1,🐛 bug
+rejected,>=50000,calcom/cal.diy,26499,https://github.com/calcom/cal.diy/issues/26499,CONTRIBUTOR,2026-01-06T11:25:09Z,2026-01-15T17:47:22Z,1,🐛 bug
+rejected,>=50000,calcom/cal.diy,25788,https://github.com/calcom/cal.diy/issues/25788,CONTRIBUTOR,2025-12-11T09:42:40Z,2026-01-16T10:56:34Z,1,ui;🚨 needs approval
+rejected,>=50000,calcom/cal.diy,24590,https://github.com/calcom/cal.diy/issues/24590,CONTRIBUTOR,2025-10-21T09:49:34Z,2025-12-12T11:54:42Z,0,
+accepted,>=50000,skylot/jadx,2778,https://github.com/skylot/jadx/issues/2778,NONE,2026-02-08T00:40:32Z,2026-10-07T23:15:11Z,0,bug;GUI
+accepted,>=50000,skylot/jadx,2870,https://github.com/skylot/jadx/issues/2870,CONTRIBUTOR,2026-05-09T14:26:29Z,2026-11-11T21:10:09Z,1,bug;GUI
+accepted,>=50000,skylot/jadx,2989,https://github.com/skylot/jadx/issues/2989,CONTRIBUTOR,2026-10-08T23:11:26Z,2026-10-10T22:24:27Z,0,enhancement;GUI;discussion
+rejected,>=50000,skylot/jadx,2451,https://github.com/skylot/jadx/issues/2451,NONE,2025-03-30T02:30:30Z,2025-03-30T02:31:38Z,0,new feature
+rejected,>=50000,skylot/jadx,2423,https://github.com/skylot/jadx/issues/2423,NONE,2025-03-03T14:28:23Z,2025-03-21T18:54:07Z,0,no-sample
+rejected,>=50000,skylot/jadx,2467,https://github.com/skylot/jadx/issues/2467,NONE,2025-04-25T20:16:27Z,2025-05-09T20:23:39Z,0,new feature
+accepted,>=50000,team-spotube/spotube,3183,https://github.com/team-spotube/spotube/issues/3183,NONE,2026-10-30T15:58:35Z,2026-11-09T12:12:27Z,1,bug
+accepted,>=50000,team-spotube/spotube,3182,https://github.com/team-spotube/spotube/issues/3182,NONE,2026-10-30T15:27:16Z,2026-12-07T11:43:32Z,1,
+accepted,>=50000,team-spotube/spotube,3193,https://github.com/team-spotube/spotube/issues/3193,NONE,2026-10-31T06:30:59Z,2026-11-09T12:12:29Z,0,bug
+rejected,>=50000,team-spotube/spotube,2894,https://github.com/team-spotube/spotube/issues/2894,NONE,2025-12-12T07:01:43Z,2026-10-30T13:59:44Z,0,bug
+rejected,>=50000,team-spotube/spotube,2789,https://github.com/team-spotube/spotube/issues/2789,NONE,2025-09-15T08:53:53Z,2025-09-18T16:29:22Z,1,bug
+rejected,>=50000,team-spotube/spotube,2837,https://github.com/team-spotube/spotube/issues/2837,NONE,2025-11-06T11:14:17Z,2026-10-30T13:35:46Z,1,bug
+accepted,>=50000,ClickHouse/ClickHouse,128424,https://github.com/ClickHouse/ClickHouse/issues/128424,CONTRIBUTOR,2026-10-31T23:59:21Z,2026-11-03T08:52:30Z,1,bug;comp-regular-function;external
+accepted,>=50000,ClickHouse/ClickHouse,127526,https://github.com/ClickHouse/ClickHouse/issues/127526,CONTRIBUTOR,2026-10-23T01:18:34Z,2026-10-25T17:40:17Z,1,comp-table-functions;ai_p3
+accepted,>=50000,ClickHouse/ClickHouse,127721,https://github.com/ClickHouse/ClickHouse/issues/127721,CONTRIBUTOR,2026-10-24T11:05:47Z,2026-10-30T08:12:04Z,1,comp-query-execution;ai_p2
+rejected,>=50000,ClickHouse/ClickHouse,123152,https://github.com/ClickHouse/ClickHouse/issues/123152,CONTRIBUTOR,2026-09-30T23:27:49Z,2026-10-05T19:49:31Z,0,performance;comp-text-index
+rejected,>=50000,ClickHouse/ClickHouse,124126,https://github.com/ClickHouse/ClickHouse/issues/124126,CONTRIBUTOR,2026-10-06T02:07:35Z,2026-10-06T18:10:23Z,0,performance;comp-aggregate-functions
+rejected,>=50000,ClickHouse/ClickHouse,120104,https://github.com/ClickHouse/ClickHouse/issues/120104,CONTRIBUTOR,2026-09-15T01:21:01Z,2026-09-15T06:57:59Z,0,comp-regular-function;ai_p2
+accepted,>=50000,DefinitelyTyped/DefinitelyTyped,74157,https://github.com/DefinitelyTyped/DefinitelyTyped/issues/74157,NONE,2025-11-28T07:34:50Z,2026-08-17T18:54:31Z,0,
+accepted,>=50000,DefinitelyTyped/DefinitelyTyped,73087,https://github.com/DefinitelyTyped/DefinitelyTyped/issues/73087,NONE,2025-06-23T06:00:14Z,2025-11-14T18:50:24Z,0,
+accepted,>=50000,DefinitelyTyped/DefinitelyTyped,73959,https://github.com/DefinitelyTyped/DefinitelyTyped/issues/73959,NONE,2025-10-24T16:05:46Z,2026-03-13T23:15:26Z,1,
+rejected,>=50000,DefinitelyTyped/DefinitelyTyped,73842,https://github.com/DefinitelyTyped/DefinitelyTyped/issues/73842,NONE,2025-10-05T00:13:05Z,2025-10-06T05:23:35Z,0,
+rejected,>=50000,DefinitelyTyped/DefinitelyTyped,71706,https://github.com/DefinitelyTyped/DefinitelyTyped/issues/71706,NONE,2025-01-20T20:10:54Z,2025-01-23T13:49:52Z,0,
+rejected,>=50000,DefinitelyTyped/DefinitelyTyped,73381,https://github.com/DefinitelyTyped/DefinitelyTyped/issues/73381,NONE,2025-08-01T12:01:23Z,2025-08-11T06:43:04Z,0,
+accepted,>=50000,apple/container,1833,https://github.com/apple/container/issues/1833,CONTRIBUTOR,2026-06-26T00:07:59Z,2026-07-03T00:30:33Z,0,build
+accepted,>=50000,apple/container,2405,https://github.com/apple/container/issues/2405,CONTRIBUTOR,2026-10-16T05:14:39Z,2026-10-28T22:25:44Z,0,facet/builder
+accepted,>=50000,apple/container,2169,https://github.com/apple/container/issues/2169,NONE,2026-08-27T20:21:55Z,2026-08-28T19:25:42Z,0,
+rejected,>=50000,apple/container,523,https://github.com/apple/container/issues/523,CONTRIBUTOR,2025-08-19T05:45:27Z,2026-08-05T00:24:14Z,0,facet/builder-native
+rejected,>=50000,apple/container,2281,https://github.com/apple/container/issues/2281,NONE,2026-09-16T15:04:21Z,2026-12-01T11:51:53Z,0,
+rejected,>=50000,apple/container,303,https://github.com/apple/container/issues/303,NONE,2025-07-07T04:57:39Z,2025-08-04T17:30:41Z,0,
+accepted,>=50000,nlohmann/json,5917,https://github.com/nlohmann/json/issues/5917,NONE,2026-10-25T12:47:23Z,2026-10-26T16:11:28Z,0,kind: bug;confirmed;solution: proposed fix
+accepted,>=50000,nlohmann/json,5865,https://github.com/nlohmann/json/issues/5865,NONE,2026-10-17T11:56:42Z,2026-10-19T20:00:33Z,0,kind: bug;solution: proposed fix
+accepted,>=50000,nlohmann/json,5753,https://github.com/nlohmann/json/issues/5753,CONTRIBUTOR,2026-10-03T23:42:15Z,2026-10-06T20:30:54Z,0,solution: proposed fix;aspect: binary formats
+rejected,>=50000,nlohmann/json,4650,https://github.com/nlohmann/json/issues/4650,NONE,2025-02-13T01:10:47Z,2025-02-15T14:05:16Z,0,kind: bug
+rejected,>=50000,nlohmann/json,5023,https://github.com/nlohmann/json/issues/5023,NONE,2025-12-03T12:02:24Z,2026-04-01T00:23:48Z,1,kind: bug;state: please discuss;solution: proposed fix;state: stale
+rejected,>=50000,nlohmann/json,5005,https://github.com/nlohmann/json/issues/5005,NONE,2025-11-20T09:28:12Z,2026-03-01T00:19:32Z,0,kind: bug;state: stale;state: needs more info
+accepted,>=50000,TanStack/query,10543,https://github.com/TanStack/query/issues/10543,NONE,2026-04-21T08:19:42Z,2026-08-20T08:24:35Z,0,
+accepted,>=50000,TanStack/query,11063,https://github.com/TanStack/query/issues/11063,NONE,2026-07-14T12:34:52Z,2026-08-17T12:44:55Z,1,
+accepted,>=50000,TanStack/query,11327,https://github.com/TanStack/query/issues/11327,CONTRIBUTOR,2026-08-29T11:35:45Z,2026-10-17T17:26:33Z,1,
+rejected,>=50000,TanStack/query,10156,https://github.com/TanStack/query/issues/10156,NONE,2026-02-20T07:07:49Z,2026-02-26T16:00:51Z,1,invalid;types;works as designed
+rejected,>=50000,TanStack/query,10814,https://github.com/TanStack/query/issues/10814,NONE,2026-05-28T05:05:45Z,2026-05-28T08:34:39Z,0,works as designed
+rejected,>=50000,TanStack/query,9437,https://github.com/TanStack/query/issues/9437,NONE,2025-07-15T14:49:41Z,2025-07-15T15:09:32Z,0,works as designed
