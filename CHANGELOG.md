@@ -17,7 +17,7 @@ unnecessary, meeting the pre-set bar. See `research/heldout_eval4_results.md`.
   helpful" and never cause a comment on their own.
 - `ask-on: inferred` keeps the v0.3.0 behaviour. CLI: `--ask-on inferred`.
 
-
+## [0.3.0] - 2026-12-10
 
 Fixes from the round-2 evaluation. On a third held-out sample, v0.3.0 comments on 21% of
 accepted issues (v0.2.0: 27%) and on 31% of rejected ones; 43% of its asks are still
@@ -35,7 +35,7 @@ unnecessary, so dry-run remains recommended. See `research/heldout_eval3_results
 - Language: reports whose own words are not English (for example Portuguese with English
   code) are not judged on English wording.
 
-
+## [0.2.0] - 2026-12-10
 
 Fixes from a held-out evaluation on 180 accepted issues, where v0.1.0 asked for information
 that was already present in 82% of its comments. On a new held-out sample, v0.2.0 comments on
@@ -58,7 +58,7 @@ dry-run remains recommended. See `research/heldout_eval2_results.md`.
 - Report kinds `documentation` and `task` (chores, refactors, CI, tests). They are not checked,
   and an explicit title prefix such as `[Docs]` or `chore:` overrides a template's `bug` label.
 
-
+## [0.1.0] - 2026-12-10
 
 First release.
 
