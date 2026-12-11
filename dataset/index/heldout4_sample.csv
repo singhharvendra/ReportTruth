@@ -1,0 +1,326 @@
+group,band,repo,number,url,author_association,created_at,closed_at,edited,labels
+accepted,500..999,petretiandrea/home-assistant-tapo-p100,935,https://github.com/petretiandrea/home-assistant-tapo-p100/issues/935,NONE,2026-03-05T00:27:52Z,2026-03-10T11:52:05Z,0,released;released on @dev
+accepted,500..999,petretiandrea/home-assistant-tapo-p100,825,https://github.com/petretiandrea/home-assistant-tapo-p100/issues/825,NONE,2025-01-04T09:08:27Z,2025-04-04T06:13:49Z,0,
+accepted,500..999,petretiandrea/home-assistant-tapo-p100,836,https://github.com/petretiandrea/home-assistant-tapo-p100/issues/836,NONE,2025-03-06T12:40:00Z,2025-04-04T06:16:50Z,0,
+rejected,500..999,petretiandrea/home-assistant-tapo-p100,877,https://github.com/petretiandrea/home-assistant-tapo-p100/issues/877,NONE,2025-08-03T03:00:20Z,2025-10-23T22:10:01Z,0,stale
+rejected,500..999,petretiandrea/home-assistant-tapo-p100,958,https://github.com/petretiandrea/home-assistant-tapo-p100/issues/958,NONE,2026-04-19T14:25:57Z,2026-09-16T23:58:04Z,0,stale
+rejected,500..999,petretiandrea/home-assistant-tapo-p100,866,https://github.com/petretiandrea/home-assistant-tapo-p100/issues/866,NONE,2025-06-26T16:33:44Z,2025-08-27T22:09:53Z,1,stale
+accepted,500..999,floci-io/floci-az,574,https://github.com/floci-io/floci-az/issues/574,NONE,2026-10-26T13:11:17Z,2026-11-18T03:23:31Z,0,bug;keyvault;container-apps;released
+accepted,500..999,floci-io/floci-az,340,https://github.com/floci-io/floci-az/issues/340,CONTRIBUTOR,2026-09-27T17:13:15Z,2026-10-03T19:44:18Z,0,bug;arm;released
+accepted,500..999,floci-io/floci-az,365,https://github.com/floci-io/floci-az/issues/365,CONTRIBUTOR,2026-10-04T05:21:12Z,2026-10-06T04:26:50Z,0,bug;blob;released
+rejected,500..999,floci-io/floci-az,514,https://github.com/floci-io/floci-az/issues/514,NONE,2026-10-22T12:27:17Z,2026-10-22T12:41:19Z,0,
+rejected,500..999,floci-io/floci-az,27,https://github.com/floci-io/floci-az/issues/27,CONTRIBUTOR,2026-05-20T06:15:46Z,2026-11-30T05:09:27Z,0,enhancement;vnet
+rejected,500..999,floci-io/floci-az,149,https://github.com/floci-io/floci-az/issues/149,CONTRIBUTOR,2026-07-29T21:30:30Z,2026-08-03T04:52:22Z,0,
+accepted,500..999,ofekashery/vertical-stack-in-card,173,https://github.com/ofekashery/vertical-stack-in-card/issues/173,NONE,2025-04-18T01:38:53Z,2026-07-31T13:21:58Z,0,
+accepted,500..999,ofekashery/vertical-stack-in-card,171,https://github.com/ofekashery/vertical-stack-in-card/issues/171,NONE,2025-02-04T06:05:37Z,2026-07-31T13:21:58Z,1,
+accepted,500..999,ofekashery/vertical-stack-in-card,174,https://github.com/ofekashery/vertical-stack-in-card/issues/174,NONE,2025-06-15T17:44:52Z,2026-07-31T13:21:58Z,0,
+accepted,500..999,getsentry/toolkit,1274,https://github.com/getsentry/toolkit/issues/1274,NONE,2026-08-28T10:13:19Z,2026-08-28T18:52:53Z,0,
+accepted,500..999,getsentry/toolkit,1157,https://github.com/getsentry/toolkit/issues/1157,NONE,2026-07-15T09:26:09Z,2026-07-17T18:13:06Z,0,enhancement;api;3. Medium
+accepted,500..999,getsentry/toolkit,939,https://github.com/getsentry/toolkit/issues/939,NONE,2026-05-08T15:41:11Z,2026-05-11T19:21:24Z,0,
+rejected,500..999,getsentry/toolkit,807,https://github.com/getsentry/toolkit/issues/807,NONE,2026-02-18T16:33:18Z,2026-02-18T17:38:16Z,0,
+rejected,500..999,getsentry/toolkit,771,https://github.com/getsentry/toolkit/issues/771,NONE,2026-02-04T01:49:16Z,2026-02-04T18:09:49Z,0,
+rejected,500..999,getsentry/toolkit,888,https://github.com/getsentry/toolkit/issues/888,NONE,2026-04-09T14:29:48Z,2026-04-09T14:47:56Z,0,
+accepted,500..999,rems-project/sail,877,https://github.com/rems-project/sail/issues/877,CONTRIBUTOR,2025-01-14T11:50:30Z,2025-01-24T04:27:55Z,0,
+accepted,500..999,rems-project/sail,1127,https://github.com/rems-project/sail/issues/1127,CONTRIBUTOR,2025-03-08T08:40:44Z,2025-03-10T14:16:55Z,0,
+accepted,500..999,rems-project/sail,853,https://github.com/rems-project/sail/issues/853,CONTRIBUTOR,2025-01-06T14:53:17Z,2025-01-20T14:16:37Z,0,
+accepted,500..999,FossifyOrg/Music-Player,258,https://github.com/FossifyOrg/Music-Player/issues/258,NONE,2025-09-28T08:44:23Z,2025-10-10T09:05:18Z,1,device/software specific;feature request
+accepted,500..999,FossifyOrg/Music-Player,121,https://github.com/FossifyOrg/Music-Player/issues/121,NONE,2025-02-17T20:49:21Z,2025-11-09T15:02:12Z,1,device/software specific;bug
+accepted,500..999,FossifyOrg/Music-Player,269,https://github.com/FossifyOrg/Music-Player/issues/269,NONE,2025-10-09T05:02:12Z,2025-10-09T07:09:19Z,1,device/software specific;bug
+rejected,500..999,FossifyOrg/Music-Player,111,https://github.com/FossifyOrg/Music-Player/issues/111,NONE,2025-01-17T18:48:03Z,2025-01-19T20:09:02Z,0,invalid
+rejected,500..999,FossifyOrg/Music-Player,239,https://github.com/FossifyOrg/Music-Player/issues/239,NONE,2025-09-05T14:42:16Z,2025-09-06T03:56:42Z,0,wontfix
+rejected,500..999,FossifyOrg/Music-Player,196,https://github.com/FossifyOrg/Music-Player/issues/196,NONE,2025-07-03T16:58:17Z,2025-07-04T10:34:05Z,0,wontfix
+accepted,500..999,auth0/auth0-react,1302,https://github.com/auth0/auth0-react/issues/1302,CONTRIBUTOR,2026-10-24T17:45:29Z,2026-10-26T10:42:24Z,1,
+accepted,500..999,auth0/auth0-react,1186,https://github.com/auth0/auth0-react/issues/1186,NONE,2026-07-31T14:58:22Z,2026-09-14T11:13:19Z,0,
+accepted,500..999,auth0/auth0-react,1037,https://github.com/auth0/auth0-react/issues/1037,NONE,2026-03-02T08:12:51Z,2026-03-20T13:56:09Z,1,enhancement
+rejected,500..999,auth0/auth0-react,940,https://github.com/auth0/auth0-react/issues/940,NONE,2025-11-20T14:35:45Z,2025-12-18T03:33:30Z,0,bug
+rejected,500..999,auth0/auth0-react,1115,https://github.com/auth0/auth0-react/issues/1115,NONE,2026-06-03T14:20:18Z,2026-08-28T12:01:39Z,0,bug
+rejected,500..999,auth0/auth0-react,1219,https://github.com/auth0/auth0-react/issues/1219,NONE,2026-08-28T10:37:18Z,2026-08-28T12:03:27Z,0,feature request
+accepted,500..999,prometheus/statsd_exporter,640,https://github.com/prometheus/statsd_exporter/issues/640,CONTRIBUTOR,2025-07-09T00:13:56Z,2026-03-03T04:48:52Z,0,
+accepted,500..999,prometheus/statsd_exporter,696,https://github.com/prometheus/statsd_exporter/issues/696,NONE,2026-05-17T03:20:57Z,2026-05-17T14:55:54Z,0,
+accepted,500..999,prometheus/statsd_exporter,637,https://github.com/prometheus/statsd_exporter/issues/637,NONE,2025-06-04T11:26:46Z,2026-11-11T11:18:30Z,0,enhancement;help wanted
+accepted,500..999,mtgred/netrunner,8751,https://github.com/mtgred/netrunner/issues/8751,CONTRIBUTOR,2026-06-01T20:21:08Z,2026-08-22T00:57:02Z,0,
+accepted,500..999,mtgred/netrunner,8566,https://github.com/mtgred/netrunner/issues/8566,NONE,2026-03-02T18:05:46Z,2026-03-05T05:28:53Z,0,
+accepted,500..999,mtgred/netrunner,8879,https://github.com/mtgred/netrunner/issues/8879,NONE,2026-10-13T14:05:12Z,2026-10-22T16:34:57Z,0,
+rejected,500..999,mtgred/netrunner,8087,https://github.com/mtgred/netrunner/issues/8087,NONE,2025-04-24T18:27:54Z,2025-04-24T19:54:14Z,0,
+rejected,500..999,mtgred/netrunner,8666,https://github.com/mtgred/netrunner/issues/8666,CONTRIBUTOR,2026-04-03T09:21:13Z,2026-04-06T13:39:45Z,0,
+rejected,500..999,mtgred/netrunner,8584,https://github.com/mtgred/netrunner/issues/8584,NONE,2026-03-04T19:48:42Z,2026-03-07T19:03:38Z,0,
+accepted,500..999,fal-ai/fal,1066,https://github.com/fal-ai/fal/issues/1066,NONE,2026-06-04T09:52:13Z,2026-06-05T17:33:33Z,0,
+accepted,500..999,fal-ai/fal,573,https://github.com/fal-ai/fal/issues/573,NONE,2025-07-11T12:34:49Z,2026-06-05T19:00:34Z,0,
+accepted,500..999,fal-ai/fal,1012,https://github.com/fal-ai/fal/issues/1012,NONE,2026-05-06T20:32:34Z,2026-06-05T14:06:59Z,0,
+rejected,500..999,fal-ai/fal,499,https://github.com/fal-ai/fal/issues/499,NONE,2025-05-08T05:09:23Z,2025-08-23T14:04:20Z,0,
+rejected,500..999,fal-ai/fal,378,https://github.com/fal-ai/fal/issues/378,NONE,2025-01-05T13:40:10Z,2025-08-23T14:10:28Z,0,
+rejected,500..999,fal-ai/fal,379,https://github.com/fal-ai/fal/issues/379,NONE,2025-01-07T20:21:22Z,2025-08-23T14:11:01Z,0,
+accepted,500..999,BaekjoonHub/BaekjoonHub,333,https://github.com/BaekjoonHub/BaekjoonHub/issues/333,NONE,2026-05-14T09:17:22Z,2026-05-20T13:37:29Z,0,bug
+accepted,500..999,BaekjoonHub/BaekjoonHub,309,https://github.com/BaekjoonHub/BaekjoonHub/issues/309,NONE,2025-09-29T08:10:41Z,2026-02-27T11:20:31Z,0,bug
+accepted,500..999,BaekjoonHub/BaekjoonHub,330,https://github.com/BaekjoonHub/BaekjoonHub/issues/330,NONE,2026-04-26T20:39:04Z,2026-04-28T10:19:33Z,1,bug
+rejected,500..999,BaekjoonHub/BaekjoonHub,315,https://github.com/BaekjoonHub/BaekjoonHub/issues/315,NONE,2026-02-23T07:28:17Z,2026-02-23T07:34:43Z,0,
+rejected,500..999,BaekjoonHub/BaekjoonHub,324,https://github.com/BaekjoonHub/BaekjoonHub/issues/324,NONE,2026-03-19T17:56:24Z,2026-03-20T00:26:31Z,1,bug
+accepted,500..999,translate/translate,5514,https://github.com/translate/translate/issues/5514,NONE,2025-03-04T08:34:55Z,2026-05-05T11:33:04Z,0,
+accepted,500..999,translate/translate,5517,https://github.com/translate/translate/issues/5517,NONE,2025-03-10T13:58:21Z,2025-11-06T15:13:33Z,0,
+accepted,500..999,translate/translate,6106,https://github.com/translate/translate/issues/6106,CONTRIBUTOR,2026-02-19T20:21:44Z,2026-02-20T07:22:17Z,0,
+rejected,500..999,translate/translate,5947,https://github.com/translate/translate/issues/5947,NONE,2026-01-02T10:58:47Z,2026-01-02T12:37:16Z,0,
+rejected,500..999,translate/translate,5588,https://github.com/translate/translate/issues/5588,NONE,2025-05-12T11:02:13Z,2025-05-12T11:31:18Z,1,
+rejected,500..999,translate/translate,5910,https://github.com/translate/translate/issues/5910,NONE,2025-12-08T16:39:51Z,2025-12-08T17:02:03Z,0,
+accepted,1000..2999,eProsima/Fast-DDS,6526,https://github.com/eProsima/Fast-DDS/issues/6526,NONE,2026-09-05T13:39:06Z,2026-10-19T06:12:17Z,0,
+accepted,1000..2999,eProsima/Fast-DDS,6364,https://github.com/eProsima/Fast-DDS/issues/6364,NONE,2026-04-11T04:06:48Z,2026-06-03T13:37:14Z,0,triage
+accepted,1000..2999,eProsima/Fast-DDS,6535,https://github.com/eProsima/Fast-DDS/issues/6535,NONE,2026-09-14T19:42:15Z,2026-10-30T11:16:56Z,1,
+rejected,1000..2999,eProsima/Fast-DDS,6187,https://github.com/eProsima/Fast-DDS/issues/6187,NONE,2025-11-23T15:51:13Z,2025-11-24T11:10:52Z,1,
+rejected,1000..2999,eProsima/Fast-DDS,6113,https://github.com/eProsima/Fast-DDS/issues/6113,NONE,2025-10-21T03:11:45Z,2025-10-24T08:46:39Z,1,triage
+accepted,1000..2999,vava-nessa/free-coding-models,98,https://github.com/vava-nessa/free-coding-models/issues/98,NONE,2026-05-25T04:45:30Z,2026-06-18T13:35:10Z,0,user testing required
+accepted,1000..2999,vava-nessa/free-coding-models,2,https://github.com/vava-nessa/free-coding-models/issues/2,NONE,2026-02-22T02:40:53Z,2026-02-23T13:03:41Z,0,
+accepted,1000..2999,vava-nessa/free-coding-models,41,https://github.com/vava-nessa/free-coding-models/issues/41,NONE,2026-03-13T20:20:22Z,2026-03-14T00:43:33Z,0,
+rejected,1000..2999,vava-nessa/free-coding-models,150,https://github.com/vava-nessa/free-coding-models/issues/150,NONE,2026-08-07T22:22:54Z,2026-08-07T22:26:41Z,0,
+rejected,1000..2999,vava-nessa/free-coding-models,101,https://github.com/vava-nessa/free-coding-models/issues/101,NONE,2026-05-28T15:40:11Z,2026-07-25T20:59:02Z,0,
+accepted,1000..2999,GoogleCloudPlatform/nodejs-docs-samples,4115,https://github.com/GoogleCloudPlatform/nodejs-docs-samples/issues/4115,NONE,2025-06-26T09:58:39Z,2025-06-27T21:10:06Z,0,type: bug;triage me;priority: p2;samples
+accepted,1000..2999,GoogleCloudPlatform/nodejs-docs-samples,4225,https://github.com/GoogleCloudPlatform/nodejs-docs-samples/issues/4225,CONTRIBUTOR,2026-02-13T22:47:35Z,2026-02-14T01:27:02Z,0,type: bug;triage me;priority: p2;samples
+accepted,1000..2999,GoogleCloudPlatform/nodejs-docs-samples,4152,https://github.com/GoogleCloudPlatform/nodejs-docs-samples/issues/4152,CONTRIBUTOR,2025-08-06T08:14:18Z,2026-07-30T17:09:58Z,0,type: bug;triage me;priority: p2;samples
+accepted,1000..2999,mlua-rs/mlua,622,https://github.com/mlua-rs/mlua/issues/622,NONE,2025-08-02T16:34:20Z,2026-07-05T16:36:34Z,1,
+accepted,1000..2999,mlua-rs/mlua,644,https://github.com/mlua-rs/mlua/issues/644,NONE,2025-09-26T06:25:43Z,2025-09-28T17:40:11Z,0,
+accepted,1000..2999,mlua-rs/mlua,581,https://github.com/mlua-rs/mlua/issues/581,NONE,2025-05-15T03:50:45Z,2025-06-12T12:46:08Z,1,
+rejected,1000..2999,mlua-rs/mlua,571,https://github.com/mlua-rs/mlua/issues/571,NONE,2025-05-02T02:13:04Z,2026-08-29T17:18:58Z,1,
+rejected,1000..2999,mlua-rs/mlua,589,https://github.com/mlua-rs/mlua/issues/589,NONE,2025-06-06T02:00:49Z,2025-09-28T22:34:46Z,0,
+rejected,1000..2999,mlua-rs/mlua,575,https://github.com/mlua-rs/mlua/issues/575,NONE,2025-05-05T11:35:01Z,2025-05-05T14:33:31Z,1,question
+accepted,1000..2999,PimpinPumpkin/Vela,344,https://github.com/PimpinPumpkin/Vela/issues/344,NONE,2026-09-07T02:17:09Z,2026-09-12T07:22:41Z,1,enhancement
+accepted,1000..2999,PimpinPumpkin/Vela,527,https://github.com/PimpinPumpkin/Vela/issues/527,NONE,2026-09-16T03:17:21Z,2026-09-16T04:12:01Z,0,bug
+accepted,1000..2999,PimpinPumpkin/Vela,435,https://github.com/PimpinPumpkin/Vela/issues/435,NONE,2026-09-14T14:17:05Z,2026-09-14T21:03:31Z,1,enhancement
+rejected,1000..2999,PimpinPumpkin/Vela,754,https://github.com/PimpinPumpkin/Vela/issues/754,NONE,2026-10-11T06:45:25Z,2026-10-11T20:55:12Z,1,enhancement
+rejected,1000..2999,PimpinPumpkin/Vela,634,https://github.com/PimpinPumpkin/Vela/issues/634,NONE,2026-09-30T19:39:38Z,2026-09-30T20:33:27Z,0,enhancement
+rejected,1000..2999,PimpinPumpkin/Vela,605,https://github.com/PimpinPumpkin/Vela/issues/605,NONE,2026-09-25T04:00:28Z,2026-09-25T08:41:58Z,0,bug;wontfix;incomplete
+accepted,1000..2999,espruino/Espruino,2753,https://github.com/espruino/Espruino/issues/2753,CONTRIBUTOR,2026-09-17T20:19:53Z,2026-09-18T08:10:06Z,1,
+accepted,1000..2999,espruino/Espruino,2741,https://github.com/espruino/Espruino/issues/2741,CONTRIBUTOR,2026-09-05T15:47:03Z,2026-09-08T13:30:42Z,0,
+accepted,1000..2999,espruino/Espruino,2644,https://github.com/espruino/Espruino/issues/2644,CONTRIBUTOR,2025-07-18T16:58:30Z,2025-07-21T07:36:33Z,0,
+accepted,1000..2999,swiftlang/swift-format,909,https://github.com/swiftlang/swift-format/issues/909,CONTRIBUTOR,2025-01-03T19:21:24Z,2025-01-05T21:05:21Z,1,
+accepted,1000..2999,swiftlang/swift-format,1087,https://github.com/swiftlang/swift-format/issues/1087,CONTRIBUTOR,2025-11-11T22:34:47Z,2025-11-14T18:33:38Z,0,
+accepted,1000..2999,swiftlang/swift-format,960,https://github.com/swiftlang/swift-format/issues/960,NONE,2025-03-13T13:16:24Z,2025-03-17T17:28:22Z,0,
+rejected,1000..2999,swiftlang/swift-format,991,https://github.com/swiftlang/swift-format/issues/991,CONTRIBUTOR,2025-04-10T16:03:16Z,2025-10-20T12:36:51Z,1,
+rejected,1000..2999,swiftlang/swift-format,1010,https://github.com/swiftlang/swift-format/issues/1010,NONE,2025-05-02T08:43:58Z,2025-05-05T12:20:47Z,0,
+rejected,1000..2999,swiftlang/swift-format,1084,https://github.com/swiftlang/swift-format/issues/1084,NONE,2025-11-02T17:50:38Z,2025-11-03T12:51:40Z,0,
+accepted,1000..2999,gem5/gem5,2043,https://github.com/gem5/gem5/issues/2043,NONE,2025-02-28T06:05:38Z,2025-05-14T01:41:55Z,0,bug;cpu-kvm;cpu-simple;arch-x86
+accepted,1000..2999,gem5/gem5,3192,https://github.com/gem5/gem5/issues/3192,CONTRIBUTOR,2026-05-21T16:51:53Z,2026-07-07T05:35:28Z,0,bug;sim
+accepted,1000..2999,gem5/gem5,2463,https://github.com/gem5/gem5/issues/2463,CONTRIBUTOR,2025-07-22T09:40:28Z,2025-08-04T02:28:46Z,1,bug
+rejected,1000..2999,gem5/gem5,2338,https://github.com/gem5/gem5/issues/2338,NONE,2025-06-04T05:18:22Z,2025-12-03T02:11:59Z,0,wontfix;needs details;arch-sparc;Stale
+rejected,1000..2999,gem5/gem5,2166,https://github.com/gem5/gem5/issues/2166,CONTRIBUTOR,2025-04-09T17:18:17Z,2026-09-01T21:25:32Z,1,enhancement;stdlib
+rejected,1000..2999,gem5/gem5,3161,https://github.com/gem5/gem5/issues/3161,CONTRIBUTOR,2026-05-11T09:11:52Z,2026-05-11T12:35:39Z,0,
+accepted,1000..2999,jsr-io/jsr,893,https://github.com/jsr-io/jsr/issues/893,NONE,2025-01-15T17:49:52Z,2026-03-12T17:50:24Z,0,
+accepted,1000..2999,jsr-io/jsr,902,https://github.com/jsr-io/jsr/issues/902,NONE,2025-01-22T02:23:16Z,2025-01-23T01:50:57Z,0,good first issue
+accepted,1000..2999,jsr-io/jsr,1312,https://github.com/jsr-io/jsr/issues/1312,NONE,2026-02-23T22:27:40Z,2026-06-05T06:05:22Z,1,
+rejected,1000..2999,jsr-io/jsr,1454,https://github.com/jsr-io/jsr/issues/1454,NONE,2026-06-11T20:00:11Z,2026-06-11T20:04:10Z,0,
+rejected,1000..2999,jsr-io/jsr,1000,https://github.com/jsr-io/jsr/issues/1000,NONE,2025-03-02T14:18:40Z,2025-03-04T15:40:09Z,0,
+rejected,1000..2999,jsr-io/jsr,1147,https://github.com/jsr-io/jsr/issues/1147,NONE,2025-06-26T15:03:28Z,2025-08-02T04:40:42Z,1,
+accepted,1000..2999,openclaw/wacli,31,https://github.com/openclaw/wacli/issues/31,NONE,2026-02-05T03:46:59Z,2026-05-04T22:07:10Z,0,
+accepted,1000..2999,openclaw/wacli,448,https://github.com/openclaw/wacli/issues/448,NONE,2026-09-28T00:04:26Z,2026-09-30T01:30:45Z,0,P2;issue-rating: 🦞 diamond lobster;clawsweeper:source-repro;clawsweeper:queueable-fix;clawsweeper:fix-shape-clear;impact:other;no-stale
+accepted,1000..2999,openclaw/wacli,268,https://github.com/openclaw/wacli/issues/268,NONE,2026-05-26T03:33:10Z,2026-06-10T09:52:39Z,0,P2;clawsweeper:no-new-fix-pr;impact:message-loss;issue-rating: 🐚 platinum hermit;clawsweeper:needs-live-repro;clawsweeper:needs-maintainer-review;clawsweeper:needs-product-decision
+rejected,1000..2999,openclaw/wacli,365,https://github.com/openclaw/wacli/issues/365,NONE,2026-08-17T15:39:59Z,2026-12-06T00:13:18Z,0,P2;impact:message-loss;issue-rating: 🦪 silver shellfish
+rejected,1000..2999,openclaw/wacli,542,https://github.com/openclaw/wacli/issues/542,NONE,2026-10-30T01:47:40Z,2026-12-06T00:18:38Z,0,issue-rating: 🦞 diamond lobster;clawsweeper:source-repro;clawsweeper:no-new-fix-pr;clawsweeper:needs-maintainer-review;clawsweeper:needs-product-decision;P3
+rejected,1000..2999,openclaw/wacli,406,https://github.com/openclaw/wacli/issues/406,NONE,2026-09-09T11:08:15Z,2026-12-09T02:46:48Z,0,clawsweeper:no-new-fix-pr;clawsweeper:needs-maintainer-review;clawsweeper:needs-product-decision;P3;issue-rating: 🌊 off-meta tidepool
+accepted,1000..2999,d12frosted/homebrew-emacs-plus,1039,https://github.com/d12frosted/homebrew-emacs-plus/issues/1039,NONE,2026-10-28T15:28:34Z,2026-10-31T10:23:49Z,0,
+accepted,1000..2999,d12frosted/homebrew-emacs-plus,1005,https://github.com/d12frosted/homebrew-emacs-plus/issues/1005,NONE,2026-09-05T18:48:46Z,2026-09-08T11:23:56Z,0,
+accepted,1000..2999,d12frosted/homebrew-emacs-plus,978,https://github.com/d12frosted/homebrew-emacs-plus/issues/978,NONE,2026-08-10T20:26:05Z,2026-08-12T08:22:50Z,0,
+rejected,1000..2999,d12frosted/homebrew-emacs-plus,1036,https://github.com/d12frosted/homebrew-emacs-plus/issues/1036,NONE,2026-10-24T20:10:13Z,2026-11-13T12:14:11Z,0,upsream issue: Emacs
+rejected,1000..2999,d12frosted/homebrew-emacs-plus,933,https://github.com/d12frosted/homebrew-emacs-plus/issues/933,NONE,2026-03-13T19:29:31Z,2026-03-25T07:08:57Z,1,
+rejected,1000..2999,d12frosted/homebrew-emacs-plus,846,https://github.com/d12frosted/homebrew-emacs-plus/issues/846,NONE,2025-11-10T23:48:18Z,2025-11-23T13:52:00Z,0,
+accepted,1000..2999,melpa/melpa,9779,https://github.com/melpa/melpa/issues/9779,CONTRIBUTOR,2026-01-10T18:40:26Z,2026-01-17T22:11:22Z,0,
+accepted,1000..2999,melpa/melpa,9729,https://github.com/melpa/melpa/issues/9729,CONTRIBUTOR,2025-12-17T18:16:14Z,2026-02-22T15:45:03Z,0,
+accepted,1000..2999,melpa/melpa,10200,https://github.com/melpa/melpa/issues/10200,CONTRIBUTOR,2026-09-03T17:02:59Z,2026-09-06T22:48:48Z,0,
+rejected,1000..2999,melpa/melpa,9790,https://github.com/melpa/melpa/issues/9790,CONTRIBUTOR,2026-01-20T22:25:26Z,2026-01-20T22:29:11Z,1,
+accepted,3000..9999,whatwg/html,12180,https://github.com/whatwg/html/issues/12180,CONTRIBUTOR,2026-02-19T20:46:08Z,2026-05-12T15:11:02Z,0,topic: navigation
+accepted,3000..9999,whatwg/html,12951,https://github.com/whatwg/html/issues/12951,NONE,2026-09-16T07:10:09Z,2026-10-09T08:27:45Z,1,document conformance
+accepted,3000..9999,whatwg/html,11842,https://github.com/whatwg/html/issues/11842,NONE,2025-10-28T16:38:04Z,2025-10-28T21:08:47Z,0,topic: navigation
+rejected,3000..9999,whatwg/html,12220,https://github.com/whatwg/html/issues/12220,NONE,2026-03-02T06:22:39Z,2026-03-02T07:29:59Z,1,
+rejected,3000..9999,whatwg/html,12009,https://github.com/whatwg/html/issues/12009,NONE,2025-12-11T12:12:56Z,2026-11-18T15:26:37Z,0,
+rejected,3000..9999,whatwg/html,12443,https://github.com/whatwg/html/issues/12443,NONE,2026-05-12T22:29:46Z,2026-05-13T05:05:20Z,1,addition/proposal;needs implementer interest
+accepted,3000..9999,saulpw/visidata,3234,https://github.com/saulpw/visidata/issues/3234,NONE,2026-10-03T19:54:09Z,2026-10-15T05:32:10Z,0,bug
+accepted,3000..9999,saulpw/visidata,3086,https://github.com/saulpw/visidata/issues/3086,CONTRIBUTOR,2026-05-16T17:41:58Z,2026-10-18T00:31:12Z,1,wishlist
+accepted,3000..9999,saulpw/visidata,2890,https://github.com/saulpw/visidata/issues/2890,NONE,2025-10-30T17:01:13Z,2026-03-14T08:22:39Z,0,bug
+rejected,3000..9999,saulpw/visidata,2767,https://github.com/saulpw/visidata/issues/2767,CONTRIBUTOR,2025-06-08T18:43:55Z,2026-10-22T18:13:17Z,0,wishlist
+accepted,3000..9999,cabaletta/baritone,5044,https://github.com/cabaletta/baritone/issues/5044,NONE,2026-06-03T02:14:21Z,2026-06-09T16:18:05Z,0,bug
+accepted,3000..9999,cabaletta/baritone,4715,https://github.com/cabaletta/baritone/issues/4715,NONE,2025-04-19T21:32:48Z,2026-08-11T15:41:45Z,0,enhancement
+accepted,3000..9999,cabaletta/baritone,4666,https://github.com/cabaletta/baritone/issues/4666,NONE,2025-03-06T23:49:51Z,2025-08-23T00:28:20Z,1,bug
+rejected,3000..9999,cabaletta/baritone,4765,https://github.com/cabaletta/baritone/issues/4765,NONE,2025-05-22T10:57:19Z,2026-04-10T12:24:16Z,0,bug
+rejected,3000..9999,cabaletta/baritone,5066,https://github.com/cabaletta/baritone/issues/5066,NONE,2026-07-01T13:40:30Z,2026-07-01T13:43:29Z,0,enhancement
+rejected,3000..9999,cabaletta/baritone,4630,https://github.com/cabaletta/baritone/issues/4630,NONE,2025-02-01T14:15:07Z,2025-02-05T17:23:27Z,1,question
+accepted,3000..9999,linuxserver/Heimdall,1604,https://github.com/linuxserver/Heimdall/issues/1604,CONTRIBUTOR,2026-09-08T23:56:33Z,2026-09-09T15:26:09Z,0,
+accepted,3000..9999,linuxserver/Heimdall,1582,https://github.com/linuxserver/Heimdall/issues/1582,NONE,2026-07-31T15:44:25Z,2026-08-03T14:52:05Z,0,
+accepted,3000..9999,linuxserver/Heimdall,1602,https://github.com/linuxserver/Heimdall/issues/1602,CONTRIBUTOR,2026-09-08T23:56:23Z,2026-09-09T15:26:14Z,0,
+rejected,3000..9999,linuxserver/Heimdall,1551,https://github.com/linuxserver/Heimdall/issues/1551,NONE,2026-04-01T07:14:50Z,2026-06-30T16:21:13Z,0,no-issue-activity;closed-issue-activity
+rejected,3000..9999,linuxserver/Heimdall,1539,https://github.com/linuxserver/Heimdall/issues/1539,NONE,2026-02-01T10:48:42Z,2026-05-02T15:50:21Z,0,no-issue-activity;closed-issue-activity
+rejected,3000..9999,linuxserver/Heimdall,1430,https://github.com/linuxserver/Heimdall/issues/1430,NONE,2025-02-13T10:28:17Z,2025-05-14T15:38:40Z,0,no-issue-activity;closed-issue-activity
+accepted,3000..9999,git-ecosystem/git-credential-manager,2473,https://github.com/git-ecosystem/git-credential-manager/issues/2473,NONE,2026-10-14T12:56:23Z,2026-10-15T09:58:36Z,0,bug;platform:linux;auth-issue
+accepted,3000..9999,git-ecosystem/git-credential-manager,2079,https://github.com/git-ecosystem/git-credential-manager/issues/2079,NONE,2025-10-16T12:06:03Z,2026-10-08T08:29:38Z,0,platform:osx;host:azure-repos;auth-issue
+accepted,3000..9999,git-ecosystem/git-credential-manager,2015,https://github.com/git-ecosystem/git-credential-manager/issues/2015,CONTRIBUTOR,2025-08-12T13:34:21Z,2025-09-22T13:21:17Z,0,
+rejected,3000..9999,git-ecosystem/git-credential-manager,2094,https://github.com/git-ecosystem/git-credential-manager/issues/2094,NONE,2025-10-30T11:44:28Z,2025-10-30T11:45:42Z,0,
+rejected,3000..9999,git-ecosystem/git-credential-manager,2314,https://github.com/git-ecosystem/git-credential-manager/issues/2314,NONE,2026-04-10T04:38:14Z,2026-04-11T09:29:07Z,1,
+rejected,3000..9999,git-ecosystem/git-credential-manager,2073,https://github.com/git-ecosystem/git-credential-manager/issues/2073,NONE,2025-10-07T23:19:32Z,2025-10-08T07:46:29Z,0,
+accepted,3000..9999,BetterDiscord/BetterDiscord,2170,https://github.com/BetterDiscord/BetterDiscord/issues/2170,NONE,2026-05-05T15:16:42Z,2026-05-30T20:33:02Z,1,bug
+accepted,3000..9999,BetterDiscord/BetterDiscord,2254,https://github.com/BetterDiscord/BetterDiscord/issues/2254,NONE,2026-09-09T23:20:14Z,2026-11-01T02:36:28Z,0,bug
+accepted,3000..9999,BetterDiscord/BetterDiscord,2147,https://github.com/BetterDiscord/BetterDiscord/issues/2147,NONE,2026-04-25T23:24:40Z,2026-07-18T19:15:39Z,1,bug
+rejected,3000..9999,BetterDiscord/BetterDiscord,2163,https://github.com/BetterDiscord/BetterDiscord/issues/2163,NONE,2026-05-03T19:30:37Z,2026-05-03T22:32:21Z,0,bug
+rejected,3000..9999,BetterDiscord/BetterDiscord,1895,https://github.com/BetterDiscord/BetterDiscord/issues/1895,NONE,2025-04-04T17:22:22Z,2025-04-05T00:17:16Z,1,bug
+rejected,3000..9999,BetterDiscord/BetterDiscord,2207,https://github.com/BetterDiscord/BetterDiscord/issues/2207,NONE,2026-07-28T10:09:35Z,2026-08-27T03:22:15Z,0,bug
+accepted,3000..9999,major/MySQLTuner-perl,1007,https://github.com/major/MySQLTuner-perl/issues/1007,NONE,2026-10-14T07:01:27Z,2026-11-16T22:21:39Z,0,bug
+accepted,3000..9999,major/MySQLTuner-perl,1010,https://github.com/major/MySQLTuner-perl/issues/1010,CONTRIBUTOR,2026-10-22T12:41:13Z,2026-11-16T22:21:38Z,0,bug
+accepted,3000..9999,major/MySQLTuner-perl,992,https://github.com/major/MySQLTuner-perl/issues/992,NONE,2026-08-25T07:39:46Z,2026-11-16T22:21:41Z,0,enhancement
+accepted,3000..9999,spyder-ide/spyder,25549,https://github.com/spyder-ide/spyder/issues/25549,NONE,2026-01-09T19:50:38Z,2026-01-22T21:25:55Z,0,type:Bug;component:Update manager
+accepted,3000..9999,spyder-ide/spyder,26309,https://github.com/spyder-ide/spyder/issues/26309,NONE,2026-08-31T19:02:03Z,2026-09-23T16:06:21Z,0,type:Bug;component:Editor;OS:MacOS;Package:PyQt
+accepted,3000..9999,spyder-ide/spyder,26284,https://github.com/spyder-ide/spyder/issues/26284,NONE,2026-08-24T06:07:08Z,2026-08-27T03:23:24Z,0,type:Bug;component:Main Window
+rejected,3000..9999,spyder-ide/spyder,26077,https://github.com/spyder-ide/spyder/issues/26077,NONE,2026-06-11T13:17:11Z,2026-06-11T15:11:34Z,0,
+rejected,3000..9999,spyder-ide/spyder,26157,https://github.com/spyder-ide/spyder/issues/26157,NONE,2026-07-09T00:03:48Z,2026-07-19T16:33:03Z,1,status:Awaiting Followup
+rejected,3000..9999,spyder-ide/spyder,26059,https://github.com/spyder-ide/spyder/issues/26059,CONTRIBUTOR,2026-05-26T20:23:25Z,2026-05-27T21:31:16Z,0,
+accepted,3000..9999,buefy/buefy,4295,https://github.com/buefy/buefy/issues/4295,CONTRIBUTOR,2026-02-02T14:37:48Z,2026-08-11T20:12:07Z,0,feature request
+accepted,3000..9999,buefy/buefy,4226,https://github.com/buefy/buefy/issues/4226,CONTRIBUTOR,2025-08-18T16:10:53Z,2025-09-03T00:31:17Z,0,bulma;need-investigation
+accepted,3000..9999,buefy/buefy,4286,https://github.com/buefy/buefy/issues/4286,CONTRIBUTOR,2026-01-10T21:46:44Z,2026-01-15T00:43:15Z,0,feature request
+rejected,3000..9999,buefy/buefy,4153,https://github.com/buefy/buefy/issues/4153,NONE,2025-06-30T07:03:01Z,2025-08-16T23:58:03Z,0,need more info;need-investigation
+accepted,3000..9999,rikkahub/rikkahub,604,https://github.com/rikkahub/rikkahub/issues/604,NONE,2025-11-06T07:00:54Z,2026-02-23T02:48:44Z,1,bug
+accepted,3000..9999,rikkahub/rikkahub,1574,https://github.com/rikkahub/rikkahub/issues/1574,CONTRIBUTOR,2026-07-25T17:35:33Z,2026-07-31T03:04:49Z,0,
+accepted,3000..9999,rikkahub/rikkahub,1604,https://github.com/rikkahub/rikkahub/issues/1604,CONTRIBUTOR,2026-07-28T08:01:16Z,2026-08-26T08:06:00Z,0,
+rejected,3000..9999,rikkahub/rikkahub,1608,https://github.com/rikkahub/rikkahub/issues/1608,CONTRIBUTOR,2026-07-29T16:01:41Z,2026-10-10T01:50:35Z,1,bug
+rejected,3000..9999,rikkahub/rikkahub,380,https://github.com/rikkahub/rikkahub/issues/380,NONE,2025-08-09T04:25:19Z,2025-08-09T04:25:56Z,0,
+rejected,3000..9999,rikkahub/rikkahub,848,https://github.com/rikkahub/rikkahub/issues/848,NONE,2026-02-22T09:01:04Z,2026-10-20T05:53:07Z,0,
+accepted,3000..9999,angr/angr,7226,https://github.com/angr/angr/issues/7226,NONE,2026-09-17T23:14:51Z,2026-10-20T21:58:41Z,0,bug
+accepted,3000..9999,angr/angr,5392,https://github.com/angr/angr/issues/5392,NONE,2025-04-02T08:19:54Z,2025-04-02T22:49:38Z,1,add to docs
+accepted,3000..9999,angr/angr,6224,https://github.com/angr/angr/issues/6224,CONTRIBUTOR,2026-03-11T14:34:39Z,2026-03-11T21:36:45Z,0,needs-triage
+rejected,3000..9999,angr/angr,5347,https://github.com/angr/angr/issues/5347,NONE,2025-03-06T09:05:00Z,2025-03-07T19:29:14Z,0,question
+rejected,3000..9999,angr/angr,5531,https://github.com/angr/angr/issues/5531,NONE,2025-06-16T09:05:34Z,2025-06-16T19:54:13Z,1,question
+accepted,3000..9999,canonical/microk8s,5543,https://github.com/canonical/microk8s/issues/5543,CONTRIBUTOR,2026-06-09T08:14:32Z,2026-07-01T07:28:09Z,1,
+accepted,3000..9999,canonical/microk8s,5280,https://github.com/canonical/microk8s/issues/5280,CONTRIBUTOR,2025-10-30T12:34:12Z,2025-12-08T07:45:27Z,1,
+accepted,3000..9999,canonical/microk8s,5302,https://github.com/canonical/microk8s/issues/5302,NONE,2025-11-19T09:35:39Z,2025-12-08T07:45:28Z,1,
+rejected,3000..9999,canonical/microk8s,5093,https://github.com/canonical/microk8s/issues/5093,NONE,2025-05-30T01:17:31Z,2026-06-13T00:28:42Z,0,inactive
+rejected,3000..9999,canonical/microk8s,4863,https://github.com/canonical/microk8s/issues/4863,NONE,2025-02-11T12:15:52Z,2026-05-28T00:20:26Z,0,inactive
+rejected,3000..9999,canonical/microk8s,4965,https://github.com/canonical/microk8s/issues/4965,NONE,2025-03-26T01:48:17Z,2026-03-23T00:06:42Z,1,inactive
+accepted,10000..49999,emmabostian/developer-portfolios,4351,https://github.com/emmabostian/developer-portfolios/issues/4351,NONE,2026-10-18T15:37:59Z,2026-10-18T20:20:02Z,0,
+accepted,10000..49999,emmabostian/developer-portfolios,3718,https://github.com/emmabostian/developer-portfolios/issues/3718,CONTRIBUTOR,2026-06-01T08:53:14Z,2026-06-01T10:47:47Z,0,
+accepted,10000..49999,emmabostian/developer-portfolios,3763,https://github.com/emmabostian/developer-portfolios/issues/3763,CONTRIBUTOR,2026-06-05T10:47:55Z,2026-06-11T15:31:37Z,0,
+rejected,10000..49999,emmabostian/developer-portfolios,2778,https://github.com/emmabostian/developer-portfolios/issues/2778,NONE,2025-10-06T14:01:49Z,2025-10-13T10:17:13Z,0,
+rejected,10000..49999,emmabostian/developer-portfolios,2465,https://github.com/emmabostian/developer-portfolios/issues/2465,NONE,2025-06-15T11:59:57Z,2025-10-03T16:29:45Z,0,
+rejected,10000..49999,emmabostian/developer-portfolios,1902,https://github.com/emmabostian/developer-portfolios/issues/1902,NONE,2025-01-15T23:56:26Z,2025-01-15T23:57:24Z,0,
+accepted,10000..49999,eyaltoledano/claude-task-master,1589,https://github.com/eyaltoledano/claude-task-master/issues/1589,CONTRIBUTOR,2026-01-16T17:45:55Z,2026-01-21T17:47:05Z,0,bug;duplicate;high-priority;area:cli
+accepted,10000..49999,eyaltoledano/claude-task-master,705,https://github.com/eyaltoledano/claude-task-master/issues/705,CONTRIBUTOR,2025-06-08T07:27:32Z,2025-06-22T09:29:57Z,0,enhancement
+accepted,10000..49999,eyaltoledano/claude-task-master,1021,https://github.com/eyaltoledano/claude-task-master/issues/1021,NONE,2025-07-20T21:23:32Z,2025-07-21T15:35:40Z,0,bug
+rejected,10000..49999,eyaltoledano/claude-task-master,738,https://github.com/eyaltoledano/claude-task-master/issues/738,NONE,2025-06-10T16:57:04Z,2025-06-18T14:05:48Z,0,enhancement
+rejected,10000..49999,eyaltoledano/claude-task-master,83,https://github.com/eyaltoledano/claude-task-master/issues/83,NONE,2025-04-02T08:02:26Z,2025-04-03T13:18:36Z,0,invalid
+rejected,10000..49999,eyaltoledano/claude-task-master,1524,https://github.com/eyaltoledano/claude-task-master/issues/1524,NONE,2025-12-16T06:59:29Z,2025-12-16T08:29:50Z,0,feedback;high-priority;area:mcp;area:permissions
+accepted,10000..49999,fastai/fastai,4068,https://github.com/fastai/fastai/issues/4068,NONE,2025-02-04T10:19:51Z,2025-03-29T18:28:27Z,0,
+accepted,10000..49999,fastai/fastai,4108,https://github.com/fastai/fastai/issues/4108,NONE,2025-07-11T09:53:06Z,2026-02-14T04:28:24Z,0,
+accepted,10000..49999,fastai/fastai,4129,https://github.com/fastai/fastai/issues/4129,NONE,2025-10-21T00:07:53Z,2025-10-26T23:04:40Z,0,
+accepted,10000..49999,earthtojake/text-to-cad,626,https://github.com/earthtojake/text-to-cad/issues/626,NONE,2026-10-14T17:02:26Z,2026-10-28T01:39:33Z,0,
+accepted,10000..49999,earthtojake/text-to-cad,17,https://github.com/earthtojake/text-to-cad/issues/17,NONE,2026-05-28T06:47:00Z,2026-05-31T05:22:31Z,0,
+accepted,10000..49999,earthtojake/text-to-cad,611,https://github.com/earthtojake/text-to-cad/issues/611,NONE,2026-10-12T18:49:46Z,2026-10-18T17:53:50Z,0,
+rejected,10000..49999,earthtojake/text-to-cad,389,https://github.com/earthtojake/text-to-cad/issues/389,NONE,2026-09-14T13:52:56Z,2026-09-16T15:42:08Z,0,
+rejected,10000..49999,earthtojake/text-to-cad,681,https://github.com/earthtojake/text-to-cad/issues/681,NONE,2026-10-25T04:42:43Z,2026-11-23T17:48:59Z,0,
+rejected,10000..49999,earthtojake/text-to-cad,95,https://github.com/earthtojake/text-to-cad/issues/95,NONE,2026-06-14T14:36:02Z,2026-07-03T16:53:16Z,0,
+accepted,10000..49999,tj/commander.js,2380,https://github.com/tj/commander.js/issues/2380,NONE,2025-06-18T07:45:36Z,2026-05-29T09:32:26Z,0,docs
+accepted,10000..49999,tj/commander.js,2530,https://github.com/tj/commander.js/issues/2530,NONE,2026-06-17T08:55:24Z,2026-11-07T03:05:07Z,1,
+accepted,10000..49999,tj/commander.js,2651,https://github.com/tj/commander.js/issues/2651,CONTRIBUTOR,2026-10-15T08:46:46Z,2026-11-10T01:45:11Z,0,bug
+rejected,10000..49999,tj/commander.js,2393,https://github.com/tj/commander.js/issues/2393,NONE,2025-07-01T14:26:33Z,2025-08-02T22:29:35Z,0,
+rejected,10000..49999,tj/commander.js,2340,https://github.com/tj/commander.js/issues/2340,NONE,2025-03-16T13:16:16Z,2026-01-13T06:11:39Z,0,docs
+rejected,10000..49999,tj/commander.js,2355,https://github.com/tj/commander.js/issues/2355,NONE,2025-04-09T07:16:30Z,2025-04-09T08:40:27Z,0,
+accepted,10000..49999,openwrt/openwrt,23112,https://github.com/openwrt/openwrt/issues/23112,CONTRIBUTOR,2026-04-27T02:06:28Z,2026-05-05T12:09:45Z,0,target/mpc85xx;bug;Official Image;Supported Device;release/24.10
+accepted,10000..49999,openwrt/openwrt,23430,https://github.com/openwrt/openwrt/issues/23430,CONTRIBUTOR,2026-05-18T13:28:10Z,2026-05-25T22:31:24Z,1,target/mediatek;bug;Official Image;SNAPSHOT;Supported Device
+accepted,10000..49999,openwrt/openwrt,22537,https://github.com/openwrt/openwrt/issues/22537,NONE,2026-03-20T23:41:35Z,2026-03-21T09:20:01Z,0,target/ipq40xx;bug;Official Image;release/25.12
+rejected,10000..49999,openwrt/openwrt,19996,https://github.com/openwrt/openwrt/issues/19996,CONTRIBUTOR,2025-09-09T06:57:05Z,2025-09-10T20:15:51Z,1,target/bcm27xx;bug;SNAPSHOT;Self Built Image
+rejected,10000..49999,openwrt/openwrt,20230,https://github.com/openwrt/openwrt/issues/20230,NONE,2025-09-28T20:29:29Z,2025-09-28T20:51:15Z,0,
+rejected,10000..49999,openwrt/openwrt,18589,https://github.com/openwrt/openwrt/issues/18589,NONE,2025-04-24T23:26:38Z,2025-04-25T08:02:33Z,0,target/mediatek;bug;Official Image;release/24.10
+accepted,10000..49999,GopeedLab/gopeed,1384,https://github.com/GopeedLab/gopeed/issues/1384,NONE,2026-05-20T22:26:01Z,2026-09-05T12:51:09Z,0,
+accepted,10000..49999,GopeedLab/gopeed,1235,https://github.com/GopeedLab/gopeed/issues/1235,NONE,2026-01-11T09:35:47Z,2026-01-14T01:47:46Z,0,
+accepted,10000..49999,GopeedLab/gopeed,1308,https://github.com/GopeedLab/gopeed/issues/1308,NONE,2026-03-11T11:49:06Z,2026-03-12T12:16:40Z,0,bug
+rejected,10000..49999,GopeedLab/gopeed,1280,https://github.com/GopeedLab/gopeed/issues/1280,NONE,2026-02-09T15:15:09Z,2026-02-11T09:27:38Z,0,
+rejected,10000..49999,GopeedLab/gopeed,1436,https://github.com/GopeedLab/gopeed/issues/1436,NONE,2026-08-13T01:21:02Z,2026-09-08T12:12:57Z,0,
+rejected,10000..49999,GopeedLab/gopeed,1294,https://github.com/GopeedLab/gopeed/issues/1294,NONE,2026-03-03T07:44:54Z,2026-03-20T13:06:27Z,1,
+accepted,10000..49999,promptfoo/promptfoo,11241,https://github.com/promptfoo/promptfoo/issues/11241,NONE,2026-09-27T14:23:27Z,2026-09-29T09:04:21Z,0,
+accepted,10000..49999,promptfoo/promptfoo,9458,https://github.com/promptfoo/promptfoo/issues/9458,NONE,2026-05-26T15:04:49Z,2026-05-28T22:07:33Z,0,
+accepted,10000..49999,promptfoo/promptfoo,10869,https://github.com/promptfoo/promptfoo/issues/10869,CONTRIBUTOR,2026-09-09T18:13:21Z,2026-09-09T20:19:11Z,0,
+rejected,10000..49999,promptfoo/promptfoo,3632,https://github.com/promptfoo/promptfoo/issues/3632,NONE,2025-04-08T21:19:53Z,2025-10-20T06:58:47Z,0,
+rejected,10000..49999,promptfoo/promptfoo,2934,https://github.com/promptfoo/promptfoo/issues/2934,NONE,2025-01-31T15:51:52Z,2025-01-31T16:13:00Z,1,
+rejected,10000..49999,promptfoo/promptfoo,2785,https://github.com/promptfoo/promptfoo/issues/2785,NONE,2025-01-22T00:38:45Z,2025-10-20T06:39:12Z,0,Open Source
+accepted,10000..49999,alibaba/spring-cloud-alibaba,4208,https://github.com/alibaba/spring-cloud-alibaba/issues/4208,NONE,2025-12-31T01:25:21Z,2026-01-13T10:56:35Z,1,good first issue;area/nacos
+accepted,10000..49999,alibaba/spring-cloud-alibaba,4343,https://github.com/alibaba/spring-cloud-alibaba/issues/4343,NONE,2026-06-16T03:10:43Z,2026-06-21T04:33:09Z,0,
+accepted,10000..49999,alibaba/spring-cloud-alibaba,4239,https://github.com/alibaba/spring-cloud-alibaba/issues/4239,NONE,2026-01-22T05:05:24Z,2026-02-09T08:19:02Z,0,good first issue;area/nacos
+rejected,10000..49999,alibaba/spring-cloud-alibaba,4357,https://github.com/alibaba/spring-cloud-alibaba/issues/4357,NONE,2026-06-28T03:31:03Z,2026-06-28T04:46:31Z,1,waiting-for-feedback
+accepted,10000..49999,JimLiu/baoyu-skills,215,https://github.com/JimLiu/baoyu-skills/issues/215,NONE,2026-09-23T09:51:19Z,2026-11-01T18:40:50Z,0,
+accepted,10000..49999,JimLiu/baoyu-skills,163,https://github.com/JimLiu/baoyu-skills/issues/163,NONE,2026-05-24T12:00:47Z,2026-05-24T23:57:12Z,0,
+accepted,10000..49999,JimLiu/baoyu-skills,216,https://github.com/JimLiu/baoyu-skills/issues/216,CONTRIBUTOR,2026-10-06T16:53:30Z,2026-11-01T18:40:50Z,0,
+rejected,10000..49999,JimLiu/baoyu-skills,219,https://github.com/JimLiu/baoyu-skills/issues/219,NONE,2026-10-09T21:09:18Z,2026-11-01T06:44:02Z,0,
+rejected,10000..49999,JimLiu/baoyu-skills,200,https://github.com/JimLiu/baoyu-skills/issues/200,NONE,2026-08-11T02:41:10Z,2026-11-01T06:44:04Z,0,
+accepted,10000..49999,hcengineering/platform,9064,https://github.com/hcengineering/platform/issues/9064,CONTRIBUTOR,2025-05-22T16:35:37Z,2026-11-02T05:27:20Z,0,
+accepted,10000..49999,hcengineering/platform,9746,https://github.com/hcengineering/platform/issues/9746,CONTRIBUTOR,2025-09-01T04:59:40Z,2025-09-01T08:07:23Z,0,
+accepted,10000..49999,hcengineering/platform,9158,https://github.com/hcengineering/platform/issues/9158,CONTRIBUTOR,2025-06-03T06:20:57Z,2025-06-10T02:44:15Z,0,
+rejected,10000..49999,hcengineering/platform,10420,https://github.com/hcengineering/platform/issues/10420,CONTRIBUTOR,2026-01-20T07:01:37Z,2026-02-09T09:52:25Z,0,
+rejected,10000..49999,hcengineering/platform,8714,https://github.com/hcengineering/platform/issues/8714,CONTRIBUTOR,2025-04-25T16:39:51Z,2025-09-10T15:44:11Z,0,
+rejected,10000..49999,hcengineering/platform,7616,https://github.com/hcengineering/platform/issues/7616,CONTRIBUTOR,2025-01-09T07:08:44Z,2025-10-15T14:45:17Z,1,
+accepted,10000..49999,OthmanAdi/planning-with-files,296,https://github.com/OthmanAdi/planning-with-files/issues/296,NONE,2026-09-26T01:15:50Z,2026-09-27T02:42:33Z,0,
+accepted,10000..49999,OthmanAdi/planning-with-files,306,https://github.com/OthmanAdi/planning-with-files/issues/306,NONE,2026-10-05T09:08:57Z,2026-10-06T16:31:16Z,0,
+accepted,10000..49999,OthmanAdi/planning-with-files,178,https://github.com/OthmanAdi/planning-with-files/issues/178,NONE,2026-05-29T06:52:21Z,2026-06-13T06:38:07Z,0,
+rejected,10000..49999,OthmanAdi/planning-with-files,173,https://github.com/OthmanAdi/planning-with-files/issues/173,NONE,2026-05-26T12:13:46Z,2026-06-13T07:04:15Z,0,
+rejected,10000..49999,OthmanAdi/planning-with-files,179,https://github.com/OthmanAdi/planning-with-files/issues/179,NONE,2026-05-29T08:16:11Z,2026-06-13T07:04:13Z,0,
+accepted,>=50000,prometheus/prometheus,19191,https://github.com/prometheus/prometheus/issues/19191,CONTRIBUTOR,2026-07-14T17:29:34Z,2026-07-21T11:05:56Z,0,
+accepted,>=50000,prometheus/prometheus,19897,https://github.com/prometheus/prometheus/issues/19897,NONE,2026-10-03T08:52:35Z,2026-10-07T16:11:06Z,0,
+accepted,>=50000,prometheus/prometheus,17950,https://github.com/prometheus/prometheus/issues/17950,CONTRIBUTOR,2026-01-28T07:52:15Z,2026-03-17T06:54:39Z,0,
+rejected,>=50000,prometheus/prometheus,17517,https://github.com/prometheus/prometheus/issues/17517,NONE,2025-11-12T06:06:23Z,2025-11-13T06:36:48Z,0,
+rejected,>=50000,prometheus/prometheus,18689,https://github.com/prometheus/prometheus/issues/18689,CONTRIBUTOR,2026-05-13T18:16:14Z,2026-07-14T11:47:35Z,0,
+rejected,>=50000,prometheus/prometheus,17719,https://github.com/prometheus/prometheus/issues/17719,NONE,2025-12-19T10:19:29Z,2026-03-10T11:32:56Z,1,
+accepted,>=50000,ai-job-search-dev/ai-job-search,389,https://github.com/ai-job-search-dev/ai-job-search/issues/389,CONTRIBUTOR,2026-08-28T19:36:22Z,2026-08-29T09:10:59Z,0,
+accepted,>=50000,ai-job-search-dev/ai-job-search,555,https://github.com/ai-job-search-dev/ai-job-search/issues/555,CONTRIBUTOR,2026-10-12T18:45:38Z,2026-10-15T09:56:26Z,0,
+accepted,>=50000,ai-job-search-dev/ai-job-search,553,https://github.com/ai-job-search-dev/ai-job-search/issues/553,CONTRIBUTOR,2026-10-12T18:41:45Z,2026-10-15T09:45:17Z,0,
+rejected,>=50000,ai-job-search-dev/ai-job-search,300,https://github.com/ai-job-search-dev/ai-job-search/issues/300,CONTRIBUTOR,2026-08-07T00:18:33Z,2026-08-07T06:25:55Z,0,
+rejected,>=50000,ai-job-search-dev/ai-job-search,372,https://github.com/ai-job-search-dev/ai-job-search/issues/372,NONE,2026-08-26T16:25:13Z,2026-08-26T18:04:18Z,0,
+rejected,>=50000,ai-job-search-dev/ai-job-search,604,https://github.com/ai-job-search-dev/ai-job-search/issues/604,NONE,2026-10-17T12:36:14Z,2026-10-17T17:10:53Z,0,
+accepted,>=50000,chartjs/Chart.js,12184,https://github.com/chartjs/Chart.js/issues/12184,NONE,2026-01-29T00:42:36Z,2026-11-27T23:05:53Z,1,type: bug
+accepted,>=50000,chartjs/Chart.js,12154,https://github.com/chartjs/Chart.js/issues/12154,CONTRIBUTOR,2025-11-18T18:15:27Z,2026-05-27T21:17:34Z,0,type: bug
+accepted,>=50000,chartjs/Chart.js,12256,https://github.com/chartjs/Chart.js/issues/12256,NONE,2026-05-21T06:28:39Z,2026-11-22T18:07:30Z,0,type: bug
+rejected,>=50000,chartjs/Chart.js,11987,https://github.com/chartjs/Chart.js/issues/11987,NONE,2025-01-03T05:15:22Z,2025-01-11T23:36:37Z,0,type: bug
+rejected,>=50000,chartjs/Chart.js,12093,https://github.com/chartjs/Chart.js/issues/12093,NONE,2025-06-16T05:48:57Z,2025-06-16T18:32:19Z,1,type: bug
+rejected,>=50000,chartjs/Chart.js,11996,https://github.com/chartjs/Chart.js/issues/11996,NONE,2025-01-13T09:04:10Z,2025-01-13T14:44:17Z,1,type: bug;status: duplicate
+accepted,>=50000,tw93/Mole,1775,https://github.com/tw93/Mole/issues/1775,CONTRIBUTOR,2026-10-18T17:03:00Z,2026-10-19T01:24:23Z,0,
+accepted,>=50000,tw93/Mole,1305,https://github.com/tw93/Mole/issues/1305,CONTRIBUTOR,2026-07-27T12:37:46Z,2026-07-31T13:48:09Z,0,
+accepted,>=50000,tw93/Mole,982,https://github.com/tw93/Mole/issues/982,NONE,2026-05-26T07:40:18Z,2026-05-28T01:44:43Z,1,
+rejected,>=50000,tw93/Mole,1239,https://github.com/tw93/Mole/issues/1239,NONE,2026-07-15T09:28:18Z,2026-07-17T15:36:08Z,0,enhancement
+rejected,>=50000,tw93/Mole,1183,https://github.com/tw93/Mole/issues/1183,NONE,2026-07-01T03:21:28Z,2026-07-04T10:50:29Z,0,bug
+rejected,>=50000,tw93/Mole,1831,https://github.com/tw93/Mole/issues/1831,NONE,2026-10-23T12:49:30Z,2026-10-24T07:57:33Z,0,
+accepted,>=50000,AppFlowy-IO/AppFlowy,8133,https://github.com/AppFlowy-IO/AppFlowy/issues/8133,CONTRIBUTOR,2025-07-23T09:54:17Z,2025-12-10T15:05:25Z,0,bug;database;Q4 25
+accepted,>=50000,AppFlowy-IO/AppFlowy,8691,https://github.com/AppFlowy-IO/AppFlowy/issues/8691,NONE,2026-05-02T15:27:06Z,2026-05-09T02:49:21Z,0,improvements;database;2026;Q2 26
+accepted,>=50000,AppFlowy-IO/AppFlowy,7781,https://github.com/AppFlowy-IO/AppFlowy/issues/7781,NONE,2025-04-18T08:21:25Z,2025-04-21T12:38:53Z,0,
+rejected,>=50000,AppFlowy-IO/AppFlowy,7176,https://github.com/AppFlowy-IO/AppFlowy/issues/7176,NONE,2025-01-08T18:46:21Z,2025-06-11T03:36:00Z,1,bug
+rejected,>=50000,AppFlowy-IO/AppFlowy,8959,https://github.com/AppFlowy-IO/AppFlowy/issues/8959,NONE,2026-08-19T10:12:34Z,2026-12-08T13:09:38Z,0,database
+rejected,>=50000,AppFlowy-IO/AppFlowy,7214,https://github.com/AppFlowy-IO/AppFlowy/issues/7214,NONE,2025-01-15T03:58:18Z,2025-01-25T03:58:03Z,1,bug;editor
+accepted,>=50000,2dust/v2rayNG,6291,https://github.com/2dust/v2rayNG/issues/6291,CONTRIBUTOR,2026-10-04T11:17:41Z,2026-10-06T06:41:31Z,0,
+accepted,>=50000,2dust/v2rayNG,4560,https://github.com/2dust/v2rayNG/issues/4560,NONE,2025-05-01T15:21:53Z,2025-05-03T00:40:26Z,0,
+accepted,>=50000,2dust/v2rayNG,6225,https://github.com/2dust/v2rayNG/issues/6225,CONTRIBUTOR,2026-09-13T07:46:33Z,2026-09-21T06:42:58Z,1,
+rejected,>=50000,2dust/v2rayNG,5997,https://github.com/2dust/v2rayNG/issues/5997,NONE,2026-08-01T15:14:09Z,2026-08-03T11:47:31Z,0,
+rejected,>=50000,2dust/v2rayNG,6310,https://github.com/2dust/v2rayNG/issues/6310,NONE,2026-10-11T23:58:53Z,2026-11-13T06:00:06Z,0,
+rejected,>=50000,2dust/v2rayNG,6100,https://github.com/2dust/v2rayNG/issues/6100,NONE,2026-08-17T21:25:25Z,2026-08-19T05:53:06Z,0,
+accepted,>=50000,openinterpreter/openinterpreter,1832,https://github.com/openinterpreter/openinterpreter/issues/1832,CONTRIBUTOR,2026-07-21T03:52:15Z,2026-07-27T05:24:37Z,0,
+accepted,>=50000,openinterpreter/openinterpreter,1900,https://github.com/openinterpreter/openinterpreter/issues/1900,NONE,2026-09-10T23:48:57Z,2026-09-13T16:34:58Z,0,
+accepted,>=50000,openinterpreter/openinterpreter,1839,https://github.com/openinterpreter/openinterpreter/issues/1839,NONE,2026-07-25T19:57:59Z,2026-07-27T10:34:02Z,1,
+rejected,>=50000,openinterpreter/openinterpreter,1694,https://github.com/openinterpreter/openinterpreter/issues/1694,NONE,2026-02-25T01:27:09Z,2026-07-28T04:41:31Z,0,Legacy Python
+rejected,>=50000,openinterpreter/openinterpreter,1600,https://github.com/openinterpreter/openinterpreter/issues/1600,NONE,2025-03-13T05:17:16Z,2026-07-28T04:40:51Z,0,Legacy Python
+rejected,>=50000,openinterpreter/openinterpreter,1595,https://github.com/openinterpreter/openinterpreter/issues/1595,NONE,2025-02-18T09:58:58Z,2026-07-28T04:40:49Z,0,Legacy Python
+accepted,>=50000,Eugeny/tabby,10648,https://github.com/Eugeny/tabby/issues/10648,NONE,2025-08-15T11:30:16Z,2026-04-22T18:19:47Z,0,
+accepted,>=50000,Eugeny/tabby,10500,https://github.com/Eugeny/tabby/issues/10500,NONE,2025-05-21T18:45:14Z,2025-05-24T13:10:05Z,0,T: Bug
+accepted,>=50000,Eugeny/tabby,10976,https://github.com/Eugeny/tabby/issues/10976,NONE,2026-01-19T12:32:14Z,2026-05-07T20:31:04Z,0,T: Bug
+rejected,>=50000,Eugeny/tabby,10646,https://github.com/Eugeny/tabby/issues/10646,NONE,2025-08-15T09:52:28Z,2026-11-24T10:18:09Z,0,T: Bug
+rejected,>=50000,Eugeny/tabby,11120,https://github.com/Eugeny/tabby/issues/11120,NONE,2026-03-29T15:16:05Z,2026-03-31T08:42:29Z,0,
+rejected,>=50000,Eugeny/tabby,11619,https://github.com/Eugeny/tabby/issues/11619,NONE,2026-08-24T05:21:00Z,2026-11-24T11:05:50Z,0,
+accepted,>=50000,usestrix/strix,573,https://github.com/usestrix/strix/issues/573,NONE,2026-06-17T11:14:45Z,2026-07-07T14:24:52Z,0,bug
+accepted,>=50000,usestrix/strix,1190,https://github.com/usestrix/strix/issues/1190,NONE,2026-08-28T18:15:38Z,2026-09-06T01:36:31Z,0,bug
+accepted,>=50000,usestrix/strix,492,https://github.com/usestrix/strix/issues/492,NONE,2026-05-20T02:39:21Z,2026-06-22T16:41:44Z,0,
+rejected,>=50000,usestrix/strix,146,https://github.com/usestrix/strix/issues/146,NONE,2025-11-27T01:06:21Z,2026-01-03T00:18:05Z,0,
+rejected,>=50000,usestrix/strix,107,https://github.com/usestrix/strix/issues/107,NONE,2025-11-16T15:26:35Z,2025-11-17T20:42:30Z,0,
+rejected,>=50000,usestrix/strix,337,https://github.com/usestrix/strix/issues/337,NONE,2026-03-01T23:46:16Z,2026-08-18T22:21:53Z,0,
+accepted,>=50000,protocolbuffers/protobuf,25759,https://github.com/protocolbuffers/protobuf/issues/25759,CONTRIBUTOR,2026-02-09T11:29:44Z,2026-03-11T18:32:48Z,0,untriaged
+accepted,>=50000,protocolbuffers/protobuf,23236,https://github.com/protocolbuffers/protobuf/issues/23236,NONE,2025-08-26T10:29:38Z,2025-09-09T22:43:51Z,0,
+accepted,>=50000,protocolbuffers/protobuf,26190,https://github.com/protocolbuffers/protobuf/issues/26190,NONE,2026-03-03T16:21:58Z,2026-03-03T22:17:52Z,0,help wanted
+rejected,>=50000,protocolbuffers/protobuf,26195,https://github.com/protocolbuffers/protobuf/issues/26195,NONE,2026-03-03T19:42:37Z,2026-06-16T11:49:56Z,1,inactive
+rejected,>=50000,protocolbuffers/protobuf,25136,https://github.com/protocolbuffers/protobuf/issues/25136,CONTRIBUTOR,2026-01-02T21:10:01Z,2026-04-28T10:45:11Z,1,inactive
+rejected,>=50000,protocolbuffers/protobuf,20838,https://github.com/protocolbuffers/protobuf/issues/20838,NONE,2025-03-26T04:00:25Z,2025-09-20T10:06:27Z,0,inactive
+accepted,>=50000,scrapy/scrapy,7743,https://github.com/scrapy/scrapy/issues/7743,CONTRIBUTOR,2026-07-16T18:49:53Z,2026-07-29T08:47:16Z,0,
+accepted,>=50000,scrapy/scrapy,7452,https://github.com/scrapy/scrapy/issues/7452,CONTRIBUTOR,2026-04-23T02:23:06Z,2026-04-23T08:03:10Z,1,
+accepted,>=50000,scrapy/scrapy,7505,https://github.com/scrapy/scrapy/issues/7505,NONE,2026-05-11T00:34:31Z,2026-05-12T13:22:33Z,0,
+rejected,>=50000,scrapy/scrapy,6932,https://github.com/scrapy/scrapy/issues/6932,NONE,2025-07-01T07:55:36Z,2025-07-01T08:02:27Z,0,spam
+rejected,>=50000,scrapy/scrapy,6830,https://github.com/scrapy/scrapy/issues/6830,NONE,2025-05-28T02:48:43Z,2025-11-25T08:12:20Z,0,needs more info
+rejected,>=50000,scrapy/scrapy,7542,https://github.com/scrapy/scrapy/issues/7542,NONE,2026-05-22T09:04:22Z,2026-05-22T09:15:04Z,0,spam
+accepted,>=50000,rust-lang/rustlings,2235,https://github.com/rust-lang/rustlings/issues/2235,NONE,2025-04-10T06:55:12Z,2026-05-13T12:43:20Z,0,
+accepted,>=50000,rust-lang/rustlings,2272,https://github.com/rust-lang/rustlings/issues/2272,NONE,2025-08-09T18:52:46Z,2026-08-05T15:49:35Z,0,
+accepted,>=50000,rust-lang/rustlings,2264,https://github.com/rust-lang/rustlings/issues/2264,CONTRIBUTOR,2025-07-21T09:43:32Z,2025-08-21T21:26:30Z,0,
+rejected,>=50000,rust-lang/rustlings,2241,https://github.com/rust-lang/rustlings/issues/2241,NONE,2025-04-30T21:31:41Z,2026-05-16T21:34:04Z,0,
+rejected,>=50000,rust-lang/rustlings,2230,https://github.com/rust-lang/rustlings/issues/2230,NONE,2025-04-02T11:54:45Z,2026-05-12T20:48:27Z,0,
+rejected,>=50000,rust-lang/rustlings,2450,https://github.com/rust-lang/rustlings/issues/2450,NONE,2026-09-18T05:09:39Z,2026-09-18T06:30:31Z,0,

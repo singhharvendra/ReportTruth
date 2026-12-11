@@ -3,7 +3,21 @@
 All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/).
 
-## [0.3.0] - 2026-12-10
+## [0.4.0] - 2026-12-10
+
+A new posting policy. Three rounds of held-out tests showed that guessing from free text what a
+report lacks is wrong in 40–80% of asks. v0.4.0 asks only on explicit evidence. On a fourth
+held-out sample it commented on 3.3% of accepted and 8.3% of rejected issues, with 3 of 18 asks
+unnecessary, meeting the pre-set bar. See `research/heldout_eval4_results.md`.
+
+### Changed
+- New input `ask-on`, default `blank-fields`: ask only when the report is near-empty, or a
+  required item is not found and its template field was left blank (`_No response_`, empty
+  heading, `N/A`, empty numbered steps). Other items that look missing are listed as "also
+  helpful" and never cause a comment on their own.
+- `ask-on: inferred` keeps the v0.3.0 behaviour. CLI: `--ask-on inferred`.
+
+
 
 Fixes from the round-2 evaluation. On a third held-out sample, v0.3.0 comments on 21% of
 accepted issues (v0.2.0: 27%) and on 31% of rejected ones; 43% of its asks are still
@@ -64,6 +78,7 @@ First release.
 - No code path closes, locks or deletes issues; a test enforces this.
 - Only labels with the `reporttruth/` prefix are ever changed.
 
+[0.4.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.4.0
 [0.3.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.3.0
 [0.2.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.2.0
 [0.1.0]: https://github.com/singhharvendra/ReportTruth/releases/tag/v0.1.0

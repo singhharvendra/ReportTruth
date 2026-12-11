@@ -21,14 +21,16 @@ jobs:
       - uses: singhharvendra/ReportTruth/tool@b3ce42c5c18d8df997f80da0846a51cae05ec825 # v0.3.0
         with:
           dry-run: "false"          # "true" = only log what it would post
+          # ask-on: "inferred"      # also ask for items that only look missing (more asks, more wrong)
           # require-repro-link: "true"
           # label-prefix: "reporttruth/"
 ```
 
 What it does on each new or edited issue:
 - **Complete report** → says nothing.
-- **Missing required info** → one comment listing exactly what to add, and the label
-  `reporttruth/needs-info`. When the reporter edits the issue, the same comment is updated.
+- **Missing required info, with a template field for it left blank** → one comment listing
+  what to add, and the label `reporttruth/needs-info`. Other items that look missing are listed
+  as "also helpful", but never cause a comment on their own (unless `ask-on: inferred`). When the reporter edits the issue, the same comment is updated.
   Once the issue is complete, the comment says so and the label is removed.
 - **Empty report** (only template text) → asks for a description, label `reporttruth/empty`.
 - **Security claim** → also asks for a proof of concept and points to private reporting,

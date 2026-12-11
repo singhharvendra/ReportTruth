@@ -41,5 +41,5 @@ runs:
   using: docker
   # Prebuilt, versioned image with signed build provenance (see .github/workflows/release.yml).
   # Building from source instead: change this to "Dockerfile".
-  image: docker://ghcr.io/singhharvendra/reporttruth:0.3.0
+  image: docker://ghcr.io/singhharvendra/reporttruth:0.4.0
   args: ["action"]

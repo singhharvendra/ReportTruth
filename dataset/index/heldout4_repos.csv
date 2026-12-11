@@ -1,0 +1,132 @@
+band,repo,status
+500..999,zj-unicom-ai/UniEmployee,skipped (0 eligible accepted)
+500..999,0xRadikal/Free-v2ray-Configs,skipped (0 eligible accepted)
+500..999,petretiandrea/home-assistant-tapo-p100,"used (3 accepted, 3 rejected)"
+500..999,flybrainlabs/node,skipped (0 eligible accepted)
+500..999,floci-io/floci-az,"used (3 accepted, 3 rejected)"
+500..999,Unity-Technologies/UnityPlayground,skipped (0 eligible accepted)
+500..999,heroku/heroku-buildpack-python,skipped (2 eligible accepted)
+500..999,f0e/blur,skipped (0 eligible accepted)
+500..999,alienzhou/web-highlighter,skipped (1 eligible accepted)
+500..999,Systems-Modeling/SysML-v2-Release,skipped (1 eligible accepted)
+500..999,0xPugal/fuzz4bounty,skipped (0 eligible accepted)
+500..999,atenreiro/opensquat,skipped (0 eligible accepted)
+500..999,ningbainb/deepseek-harness-desktop,skipped (0 eligible accepted)
+500..999,ofekashery/vertical-stack-in-card,"used (3 accepted, 0 rejected)"
+500..999,getsentry/toolkit,"used (3 accepted, 3 rejected)"
+500..999,rems-project/sail,"used (3 accepted, 0 rejected)"
+500..999,fpgasystems/fpga-network-stack,skipped (0 eligible accepted)
+500..999,FossifyOrg/Music-Player,"used (3 accepted, 3 rejected)"
+500..999,qarmin/szyszka,skipped (0 eligible accepted)
+500..999,v2fly/geoip,skipped (0 eligible accepted)
+500..999,beautifulrem/tower,skipped (0 eligible accepted)
+500..999,microsoft/vswhere,skipped (0 eligible accepted)
+500..999,aspnet/AspNetKatana,skipped (1 eligible accepted)
+500..999,auth0/auth0-react,"used (3 accepted, 3 rejected)"
+500..999,cioraneanu/firefly-pico,skipped (1 eligible accepted)
+500..999,prometheus/statsd_exporter,"used (3 accepted, 0 rejected)"
+500..999,Tejas-TA/predikit,skipped (0 eligible accepted)
+500..999,mtgred/netrunner,"used (3 accepted, 3 rejected)"
+500..999,fal-ai/fal,"used (3 accepted, 3 rejected)"
+500..999,huawei-bayerlab/marigold-v2,skipped (0 eligible accepted)
+500..999,AnyChart/GraphicsJS,skipped (0 eligible accepted)
+500..999,BaekjoonHub/BaekjoonHub,"used (3 accepted, 2 rejected)"
+500..999,webLiang/Pornhub-Video-Downloader-Plugin-v3,skipped (1 eligible accepted)
+500..999,translate/translate,"used (3 accepted, 3 rejected)"
+1000..2999,alexreardon/memoize-one,skipped (0 eligible accepted)
+1000..2999,Licoy/wordpress-theme-puock,skipped (1 eligible accepted)
+1000..2999,sakai135/wsl-vpnkit,skipped (1 eligible accepted)
+1000..2999,eProsima/Fast-DDS,"used (3 accepted, 2 rejected)"
+1000..2999,docsy/docsy,excluded (development set)
+1000..2999,vava-nessa/free-coding-models,"used (3 accepted, 2 rejected)"
+1000..2999,FWGS/xash3d-fwgs,excluded (development set)
+1000..2999,jscottsmith/react-scroll-parallax,skipped (0 eligible accepted)
+1000..2999,Eanya-Tonic/CCTV_Viewer,skipped (0 eligible accepted)
+1000..2999,iisu-network/iiSU,skipped (0 eligible accepted)
+1000..2999,datawhalechina/whale-quant,skipped (0 eligible accepted)
+1000..2999,GoogleCloudPlatform/nodejs-docs-samples,"used (3 accepted, 0 rejected)"
+1000..2999,mlua-rs/mlua,"used (3 accepted, 3 rejected)"
+1000..2999,agda/agda,excluded (development set)
+1000..2999,PimpinPumpkin/Vela,"used (3 accepted, 3 rejected)"
+1000..2999,boredazfcuk/docker-icloudpd,excluded (development set)
+1000..2999,mrexodia/TitanHide,skipped (0 eligible accepted)
+1000..2999,aljazceru/awesome-nostr,excluded (development set)
+1000..2999,Dark-Xploit/CypherX,skipped (0 eligible accepted)
+1000..2999,roryclear/clearcam,skipped (0 eligible accepted)
+1000..2999,linux-can/can-utils,skipped (2 eligible accepted)
+1000..2999,paulpacifico/shutter-encoder,skipped (1 eligible accepted)
+1000..2999,pass-with-high-score/blockads-android,excluded (development set)
+1000..2999,dictcp/awesome-git,skipped (0 eligible accepted)
+1000..2999,JamesCJ60/Universal-x86-Tuning-Utility,skipped (1 eligible accepted)
+1000..2999,thymeleaf/thymeleaf,skipped (2 eligible accepted)
+1000..2999,mmcloughlin/avo,skipped (0 eligible accepted)
+1000..2999,sunsmarterjie/yolov12,skipped (2 eligible accepted)
+1000..2999,larashero3-dotcom/lieflat-gongwen,skipped (0 eligible accepted)
+1000..2999,TeamUltroid/Ultroid,skipped (0 eligible accepted)
+1000..2999,espruino/Espruino,"used (3 accepted, 0 rejected)"
+1000..2999,swiftlang/swift-format,"used (3 accepted, 3 rejected)"
+1000..2999,madler/pigz,excluded (development set)
+1000..2999,gem5/gem5,"used (3 accepted, 3 rejected)"
+1000..2999,duty1g/x64dbg-mcp-server,skipped (1 eligible accepted)
+1000..2999,jsr-io/jsr,"used (3 accepted, 3 rejected)"
+1000..2999,openclaw/wacli,"used (3 accepted, 3 rejected)"
+1000..2999,bytenode/bytenode,skipped (1 eligible accepted)
+1000..2999,d12frosted/homebrew-emacs-plus,"used (3 accepted, 3 rejected)"
+1000..2999,archiverjs/node-archiver,skipped (0 eligible accepted)
+1000..2999,melpa/melpa,"used (3 accepted, 1 rejected)"
+3000..9999,berty/berty,skipped (1 eligible accepted)
+3000..9999,whatwg/html,"used (3 accepted, 3 rejected)"
+3000..9999,missive/emoji-mart,skipped (0 eligible accepted)
+3000..9999,cloudflare/vinext,excluded (development set)
+3000..9999,saulpw/visidata,"used (3 accepted, 1 rejected)"
+3000..9999,cabaletta/baritone,"used (3 accepted, 3 rejected)"
+3000..9999,unclebob/ub-mode,skipped (0 eligible accepted)
+3000..9999,linuxserver/Heimdall,"used (3 accepted, 3 rejected)"
+3000..9999,git-ecosystem/git-credential-manager,"used (3 accepted, 3 rejected)"
+3000..9999,BetterDiscord/BetterDiscord,"used (3 accepted, 3 rejected)"
+3000..9999,tidain/YunX-Desktop,skipped (2 eligible accepted)
+3000..9999,major/MySQLTuner-perl,"used (3 accepted, 0 rejected)"
+3000..9999,spyder-ide/spyder,"used (3 accepted, 3 rejected)"
+3000..9999,jiangrui1994/CloudSaver,skipped (0 eligible accepted)
+3000..9999,buefy/buefy,"used (3 accepted, 1 rejected)"
+3000..9999,henrypp/simplewall,skipped (0 eligible accepted)
+3000..9999,firebase/quickstart-android,skipped (0 eligible accepted)
+3000..9999,rikkahub/rikkahub,"used (3 accepted, 3 rejected)"
+3000..9999,angr/angr,"used (3 accepted, 2 rejected)"
+3000..9999,canonical/microk8s,"used (3 accepted, 3 rejected)"
+10000..49999,emmabostian/developer-portfolios,"used (3 accepted, 3 rejected)"
+10000..49999,eyaltoledano/claude-task-master,"used (3 accepted, 3 rejected)"
+10000..49999,Loyalsoldier/clash-rules,skipped (1 eligible accepted)
+10000..49999,fastai/fastai,"used (3 accepted, 0 rejected)"
+10000..49999,earthtojake/text-to-cad,"used (3 accepted, 3 rejected)"
+10000..49999,tj/commander.js,"used (3 accepted, 3 rejected)"
+10000..49999,openwrt/openwrt,"used (3 accepted, 3 rejected)"
+10000..49999,GopeedLab/gopeed,"used (3 accepted, 3 rejected)"
+10000..49999,promptfoo/promptfoo,"used (3 accepted, 3 rejected)"
+10000..49999,alibaba/spring-cloud-alibaba,"used (3 accepted, 1 rejected)"
+10000..49999,JimLiu/baoyu-skills,"used (3 accepted, 2 rejected)"
+10000..49999,hcengineering/platform,"used (3 accepted, 3 rejected)"
+10000..49999,hwdsl2/setup-ipsec-vpn,skipped (0 eligible accepted)
+10000..49999,OthmanAdi/planning-with-files,"used (3 accepted, 2 rejected)"
+>=50000,prometheus/prometheus,"used (3 accepted, 3 rejected)"
+>=50000,ai-job-search-dev/ai-job-search,"used (3 accepted, 3 rejected)"
+>=50000,chartjs/Chart.js,"used (3 accepted, 3 rejected)"
+>=50000,tw93/Mole,"used (3 accepted, 3 rejected)"
+>=50000,AppFlowy-IO/AppFlowy,"used (3 accepted, 3 rejected)"
+>=50000,2dust/v2rayNG,"used (3 accepted, 3 rejected)"
+>=50000,Nutlope/hallmark,skipped (2 eligible accepted)
+>=50000,juliangarnier/anime,excluded (development set)
+>=50000,openinterpreter/openinterpreter,"used (3 accepted, 3 rejected)"
+>=50000,Eugeny/tabby,"used (3 accepted, 3 rejected)"
+>=50000,usestrix/strix,"used (3 accepted, 3 rejected)"
+>=50000,python/cpython,excluded (development set)
+>=50000,code-yeongyu/oh-my-openagent,excluded (development set)
+>=50000,alacritty/alacritty,excluded (development set)
+>=50000,shanraisshan/claude-code-best-practice,skipped (2 eligible accepted)
+>=50000,vuejs/awesome-vue,skipped (1 eligible accepted)
+>=50000,asgeirtj/system_prompts_leaks,skipped (2 eligible accepted)
+>=50000,openbq-org/OpenBB,excluded (development set)
+>=50000,protocolbuffers/protobuf,"used (3 accepted, 3 rejected)"
+>=50000,scrapy/scrapy,"used (3 accepted, 3 rejected)"
+>=50000,hindsightai/hindsight,excluded (development set)
+>=50000,rust-lang/rustlings,"used (3 accepted, 3 rejected)"

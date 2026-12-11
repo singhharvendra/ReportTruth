@@ -19,27 +19,31 @@ volunteer time. ReportTruth has two parts:
 > **Safety rule:** ReportTruth never closes, locks or deletes anything, and it never labels a
 > report "AI-generated" or "invalid". It asks for evidence. **A maintainer always decides.**
 
-**Status: early (v0.3).** The tool works, but held-out tests show it still asks too often on
-good reports; use dry-run for now. The dataset is at the pilot stage. See
+**Status: early (v0.4).** On a held-out test it commented on 3% of good reports, and most of
+its comments asked for something that was really missing. It now asks only when a report is
+near-empty or the reporter left a template field blank. The dataset is at the pilot stage. See
 [Limitations](#limitations).
 
 ## Example
 
-A real test on this repository: [issue #9](https://github.com/singhharvendra/ReportTruth/issues/9).
+The output below is from the tool itself (`reporttruth triage`) on an illustrative report.
 
-**1. Someone reports a bug:**
+**1. Someone fills in a bug-report form and leaves two fields blank:**
 
 > **Export to PDF crashes**
 >
-> When I export a document with images to PDF, the app crashes and closes immediately. It
-> happens every time.
+> **What happened?** When I export a document with images to PDF, the app crashes and closes
+> immediately. It happens every time.
+>
+> **Version:** _No response_
+>
+> **Steps to reproduce:** _No response_
 
-**2. About 10 seconds later, ReportTruth replies:**
+**2. ReportTruth replies once, asking only for what is really missing:**
 
 > Thanks for the report. To help the maintainers reproduce it, could you add:
 >
 > - **Affected version:** the exact version you are using (and whether it still happens on the latest release)
-> - **Steps to reproduce:** minimal steps or a code sample that reproduces the problem
 >
 > Also helpful, if available:
 > - Error output or logs
@@ -54,14 +58,19 @@ waiting on the reporter.
 
 | Check | Result | Why |
 |---|---|---|
-| Affected version | ❌ missing | No version number or commit found |
-| Steps to reproduce | ❌ missing | No steps, code sample or reproduction link found |
+| Affected version | ❌ missing | No version found, and the "Version" field was left blank |
+| Steps to reproduce | ✅ found | The blank field doesn't matter: "When I export a document with images to PDF…" describes them |
 | Expected vs actual | ✅ found | A crash implies what was expected (evidence: "crashes") |
 | Error output | ➖ optional | No error message or log found |
 | Environment | ➖ optional | No operating system found |
 
-**4. The reporter edits the issue** to add the version and steps. ReportTruth checks again,
-updates the **same** comment to say thanks, and removes the label.
+**4. The reporter edits the issue** to add the version. ReportTruth checks again, updates the
+**same** comment to say thanks, and removes the label.
+
+**When it stays silent:** the same report written as free text, with no form, gets no comment.
+The rules can't be sure what free text leaves out, so they don't ask (see
+[Limitations](#limitations)). A live run of an earlier version on this repository is in
+[issue #9](https://github.com/singhharvendra/ReportTruth/issues/9).
 
 The issue stays open throughout. A maintainer decides what happens next.
 
@@ -81,7 +90,7 @@ or `reopened` issue event.
 
 | Step | Component | What it does |
 |---|---|---|
-| 1. Read | `ActionRunner` ([ReportTruth.GitHub](tool/src/ReportTruth.GitHub)) | Reads the event payload and action inputs (`label-prefix`, `require-repro-link`, `add-labels`, `dry-run`) |
+| 1. Read | `ActionRunner` ([ReportTruth.GitHub](tool/src/ReportTruth.GitHub)) | Reads the event payload and action inputs (`label-prefix`, `require-repro-link`, `ask-on`, `add-labels`, `dry-run`) |
 | 2. Clean | `IssueText` ([ReportTruth.Core](tool/src/ReportTruth.Core)) | Removes issue-template text: HTML comments, unfilled fields, `_No response_`, checklists and headings |
 | 3. Classify | `Triage` | Labels the report as bug, security, feature or question. Features and questions are not checked. |
 | 4. Check | `Triage` | Runs rule-based checks: affected version, steps to reproduce, expected vs actual behaviour, error output, environment, and, for security claims, proof of concept and impact. Each finding records its reason and the evidence. |
@@ -126,11 +135,11 @@ jobs:
     steps:
       - uses: singhharvendra/ReportTruth/tool@b3ce42c5c18d8df997f80da0846a51cae05ec825 # v0.3.0
         with:
-          dry-run: "true"    # start here: logs what it would post, posts nothing
+          # dry-run: "true"   # optional: log what it would post, post nothing
 ```
 
-**Try it safely:** with `dry-run: "true"` nothing is posted. Read the workflow logs for a few
-days, then set it to `"false"`.
+**Try it first if you like:** with `dry-run: "true"` nothing is posted; the workflow logs show
+what it would have done.
 
 **Why it's safe to add:**
 - **Pinned and immutable.** The line above pins a full commit SHA, so new commits to this
@@ -213,13 +222,18 @@ dotnet test
 
 ## Limitations
 
-- **Measured on accepted issues from repositories it had never seen, it still asks too often.**
-  The share of good issues that get a comment fell from 42% (v0.1.0) to 27% (v0.2.0) to 21%
-  (v0.3.0), and v0.3.0 now comments less on good issues than on rejected ones (21% vs 31%).
-  But about 4 in 10 of its asks are for something already in the report
-  ([round 1](research/heldout_eval_results.md), [round 2](research/heldout_eval2_results.md),
-  [round 3](research/heldout_eval3_results.md)). Use `dry-run: "true"` until it meets the
-  pre-set bar: at most 20% asks, at most 25% of them unnecessary.
+- **It asks rarely, by design.** Guessing from free text what a report lacks was wrong too
+  often: v0.1.0–v0.3.0 commented on 42%, 27% and 21% of good issues, and 4–8 in 10 of those
+  asks were for something already there. v0.4.0 asks only on explicit evidence (a near-empty
+  report or a blank template field). On 60 repositories it had never seen, it commented on
+  3.3% of accepted and 8.3% of rejected issues, and 3 of its 18 asks were unnecessary
+  ([results](research/heldout_eval4_results.md); earlier rounds:
+  [1](research/heldout_eval_results.md), [2](research/heldout_eval2_results.md),
+  [3](research/heldout_eval3_results.md)). That is few asks, so the uncertainty is wide, and
+  the audit was not done by a human.
+- **It misses many incomplete reports.** A report written as free text that leaves out the
+  version or steps gets no comment unless a template field was left blank. `ask-on: inferred`
+  restores the older behaviour (about 20% of good issues get a comment, many unnecessary).
 - The checks are rule-based. They can't tell whether a complete report is correct.
 - Completeness checking for issues also exists elsewhere (see
   [name_and_overlap_2026-12-10.md](research/name_and_overlap_2026-12-10.md)). ReportTruth adds
