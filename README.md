@@ -22,6 +22,48 @@ volunteer time. ReportTruth has two parts:
 **Status: early (v0.1).** The tool works and is tested. The dataset is at the pilot stage. See
 [Limitations](#limitations).
 
+## Example
+
+A real test on this repository: [issue #9](https://github.com/singhharvendra/ReportTruth/issues/9).
+
+**1. Someone reports a bug:**
+
+> **Export to PDF crashes**
+>
+> When I export a document with images to PDF, the app crashes and closes immediately. It
+> happens every time.
+
+**2. About 10 seconds later, ReportTruth replies:**
+
+> Thanks for the report. To help the maintainers reproduce it, could you add:
+>
+> - **Affected version:** the exact version you are using (and whether it still happens on the latest release)
+> - **Steps to reproduce:** minimal steps or a code sample that reproduces the problem
+>
+> Also helpful, if available:
+> - Error output or logs
+> - Environment: your operating system and runtime
+>
+> You can edit the issue directly. This check runs again when you do.
+
+It also adds the label `reporttruth/needs-info`, so the maintainer can see the report is
+waiting on the reporter.
+
+**3. What was checked** (shown in the comment, so everyone can see why):
+
+| Check | Result | Why |
+|---|---|---|
+| Affected version | ❌ missing | No version number or commit found |
+| Steps to reproduce | ❌ missing | No steps, code sample or reproduction link found |
+| Expected vs actual | ✅ found | A crash implies what was expected (evidence: "crashes") |
+| Error output | ➖ optional | No error message or log found |
+| Environment | ➖ optional | No operating system found |
+
+**4. The reporter edits the issue** to add the version and steps. ReportTruth checks again,
+updates the **same** comment to say thanks, and removes the label.
+
+The issue stays open throughout. A maintainer decides what happens next.
+
 ---
 
 ## Architecture
@@ -116,13 +158,7 @@ No configuration, no AI key and no account needed. What happens on each new or e
 Every comment includes a **"What was checked"** table with the reason and evidence for each
 check. The Action only touches labels that start with `reporttruth/`.
 
-An example of the comment it posts:
-
-> Thanks for the report. To help the maintainers reproduce it, could you add:
-> - **Affected version:** the exact version you are using (and whether it still happens on the latest release)
-> - **Steps to reproduce:** minimal steps or a code sample that reproduces the problem
->
-> <sub>Automated completeness check by ReportTruth. It does not judge whether the problem is real, and it never closes issues. A maintainer decides.</sub>
+See the [Example](#example) above for a real comment.
 
 Details, options and the command-line tool: [tool/README.md](tool/README.md).
 
