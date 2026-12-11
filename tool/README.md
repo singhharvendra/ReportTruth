@@ -18,7 +18,7 @@ jobs:
   triage:
     runs-on: ubuntu-latest
     steps:
-      - uses: singhharvendra/ReportTruth/tool@b3ce42c5c18d8df997f80da0846a51cae05ec825 # v0.3.0
+      - uses: singhharvendra/ReportTruth/tool@5748f1c7a096f8d01a512514d075d1309c2775ec # v0.4.0
         with:
           dry-run: "false"          # "true" = only log what it would post
           # ask-on: "inferred"      # also ask for items that only look missing (more asks, more wrong)
